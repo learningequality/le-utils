@@ -35,9 +35,9 @@ def spec(**overrides):
     return base
 
 
-def assert_spec_raises(tmp_path, invalid_spec):
+def assert_spec_raises(tmp_path, invalid_spec, match=None):
     output_file = str(tmp_path / "formats.py")
-    with pytest.raises(ValueError):
+    with pytest.raises(ValueError, match=match):
         generate_from_specs.write_namedtuple_python_file(output_file, "FileFormats", invalid_spec)
     assert not os.path.exists(output_file)
 
@@ -155,6 +155,44 @@ def test_record_constant_shadowing_namedtuple_field_constant_raises(tmp_path):
     assert_spec_raises(tmp_path, spec(namedtuple=namedtuple, records=records, choices_order=["MP4_READABLE", "MP4"]))
 
 
+WEBM = {"id": "webm", "mimetype": "video/webm"}
+
+
+def test_record_without_constant_with_field_constants_raises(tmp_path):
+    assert_spec_raises(tmp_path, spec(records=[mp4_record(), dict(WEBM, field_constants=["mimetype"])]))
+
+
+def test_record_without_constant_with_namedtuple_field_constants_raises(tmp_path):
+    namedtuple = dict(spec()["namedtuple"], field_constants={"mimetype": "TYPE"})
+    assert_spec_raises(tmp_path, spec(namedtuple=namedtuple, records=[mp4_record(), WEBM]))
+
+
+def test_record_without_constant_in_choices_order_raises(tmp_path):
+    assert_spec_raises(tmp_path, spec(records=[mp4_record(), WEBM], choices_order=["MP4", "webm"]))
+
+
+def ext_spec(records, properties={"id": "self.ext"}):
+    namedtuple = {"name": "Format", "fields": ["mimetype", "ext"], "properties": properties, "getter": "getformat"}
+    return {"namedtuple": namedtuple, "records": records}
+
+
+EXT_RECORD = {"id": "mp4", "mimetype": "video/mp4", "ext": "mp4"}
+
+
+def test_record_id_differing_from_id_property_raises(tmp_path):
+    assert_spec_raises(tmp_path, ext_spec([EXT_RECORD, dict(EXT_RECORD, id="m4v", ext="webm")]), match="m4v")
+
+
+def test_record_without_id_raises(tmp_path):
+    record = dict(EXT_RECORD)
+    del record["id"]
+    assert_spec_raises(tmp_path, ext_spec([record]), match="no id")
+
+
+def test_id_neither_field_nor_property_raises(tmp_path):
+    assert_spec_raises(tmp_path, ext_spec([EXT_RECORD], properties={}))
+
+
 def test_sequence_name_already_defined_raises(tmp_path):
     (tmp_path / "valid").mkdir()
     names = set(write_and_exec(tmp_path / "valid", spec())) - {"__builtins__"}
@@ -267,6 +305,19 @@ def test_extension_without_spec_raises(tmp_path, output_dirs):
         generate_from_specs.write_constants_src_files({}, {}, {"Languages": "COPY = 1\n"})
 
 
+def test_record_without_constant_is_listed_without_a_constant(tmp_path):
+    namespace = write_and_exec(tmp_path, spec(records=[mp4_record(), WEBM]))
+    assert namespace["FORMATLIST"][1] == namespace["Format"](**WEBM)
+    assert {name for name in namespace if name.isupper() and not name.startswith("_")} == {"MP4", "MP4_MIMETYPE", "FORMATLIST"}
+
+
+def test_id_property_records_are_written_without_generate_list(tmp_path):
+    namespace = write_and_exec(tmp_path, ext_spec([EXT_RECORD]))
+    assert namespace["FORMATLIST"] == [namespace["Format"](mimetype="video/mp4", ext="mp4")]
+    assert namespace["getformat"]("mp4") is namespace["FORMATLIST"][0]
+    assert "generate_list" not in namespace
+
+
 def test_constant_field_sets_record_constant_value(tmp_path):
     namespace = write_and_exec(tmp_path, spec(namedtuple=dict(spec()["namedtuple"], constant_field="mimetype")))
     assert namespace["MP4"] == "video/mp4"
@@ -339,6 +390,19 @@ def test_js_exports_constants_and_records(tmp_path):
     constants, records = import_js(tmp_path, spec(constants={"AVI": "avi"}), "constants, { FORMATLIST }", "[constants, FORMATLIST]")
     assert list(constants.items()) == [("MP4", "mp4"), ("MP4_MIMETYPE", "video/mp4"), ("AVI", "avi")]
     assert records == [{"id": "mp4", "mimetype": "video/mp4"}]
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="node is not installed")
+def test_js_lists_record_without_constant(tmp_path):
+    constants, records = import_js(tmp_path, spec(records=[mp4_record(), WEBM]), "constants, { FORMATLIST }", "[constants, FORMATLIST]")
+    assert list(constants) == ["MP4", "MP4_MIMETYPE"]
+    assert records == [{"id": "mp4", "mimetype": "video/mp4"}, WEBM]
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="node is not installed")
+def test_js_records_lead_with_id_property(tmp_path):
+    records = import_js(tmp_path, ext_spec([EXT_RECORD]), "{ FORMATLIST }", "FORMATLIST")
+    assert [list(record.items()) for record in records] == [[("id", "mp4"), ("mimetype", "video/mp4"), ("ext", "mp4")]]
 
 
 @pytest.mark.skipif(shutil.which("node") is None, reason="node is not installed")

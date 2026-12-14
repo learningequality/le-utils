@@ -232,26 +232,48 @@ def define_constant(constants, constant, value):
     constants[constant] = value
 
 
+def record_name(record):
+    return record.get("constant", record.get("id"))
+
+
 def check_record_fields(record, fields):
     for field in fields:
         if field not in record:
-            raise ValueError("Record {} has no field {}".format(record["constant"], field))
+            raise ValueError("Record {} has no field {}".format(record_name(record), field))
+
+
+def check_records(spec):
+    fields = spec["namedtuple"]["fields"]
+    record_class = namedtuple_class(spec)
+    if "id" not in fields and "id" not in spec["namedtuple"].get("properties", {}):
+        raise ValueError("id is neither a field nor a property")
+    ids = set()
+    for record in spec["records"]:
+        check_record_fields(record, fields)
+        if "id" not in record:
+            raise ValueError("A record has no id: {!r}".format(record))
+        if record["id"] in ids:
+            raise ValueError("Record id {} is defined twice".format(record["id"]))
+        ids.add(record["id"])
+        property_id = record_class(**{field: record[field] for field in fields}).id
+        if property_id != record["id"]:
+            raise ValueError("Record id {} differs from its id property {}".format(record["id"], property_id))
 
 
 def namedtuple_constants(spec):
+    check_records(spec)
     constants = OrderedDict()
-    ids = set()
     values = set()
     fields = spec["namedtuple"]["fields"]
     constant_field = spec["namedtuple"].get("constant_field", "id")
     field_constant_suffixes = spec["namedtuple"].get("field_constants", {})
-    if constant_field not in fields:
-        raise ValueError("constant_field {} is not a field".format(constant_field))
     for record in spec["records"]:
-        check_record_fields(record, fields)
-        if record["id"] in ids:
-            raise ValueError("Record id {} is defined twice".format(record["id"]))
-        ids.add(record["id"])
+        if "constant" not in record:
+            if field_constant_suffixes or record.get("field_constants"):
+                raise ValueError("Record {} has field constants but no constant".format(record["id"]))
+            continue
+        if constant_field not in fields:
+            raise ValueError("constant_field {} is not a field".format(constant_field))
         if record[constant_field] in values:
             raise ValueError("Record {} {} is defined twice".format(constant_field, record[constant_field]))
         values.add(record[constant_field])
@@ -318,7 +340,7 @@ def namedtuple_mappings(spec, constants, defined_names):
 def namedtuple_choices(spec):
     if "choices_order" not in spec:
         return None
-    labels = {record["constant"]: record["label"] for record in spec["records"]}
+    labels = {record["constant"]: record["label"] for record in spec["records"] if "constant" in record}
     if len(set(spec["choices_order"])) != len(spec["choices_order"]):
         raise ValueError("choices_order repeats a record")
     for constant in spec["choices_order"]:
@@ -349,11 +371,12 @@ def write_python_records(f, spec):
         f.write("\n")
     if not properties:
         f.write("    pass\n")
-    f.write("\n")
-    f.write("\n")
-    f.write("def generate_list(constantlist):\n")
-    f.write("    for id, record in constantlist.items():\n")
-    f.write("        yield {}(id=id, **record)\n".format(type_name))
+    if "id" in fields:
+        f.write("\n")
+        f.write("\n")
+        f.write("def generate_list(constantlist):\n")
+        f.write("    for id, record in constantlist.items():\n")
+        f.write("        yield {}(id=id, **record)\n".format(type_name))
     f.write("\n")
     f.write("\n")
     f.write("{}LIST = [\n".format(type_name.upper()))
@@ -402,7 +425,6 @@ def write_namedtuple_python_file(output_file, name, spec, extension=None):
     sequences, defined_names = namedtuple_sequences(spec, constants)
     mappings = namedtuple_mappings(spec, constants, defined_names)
     choices = namedtuple_choices(spec)
-    namedtuple_class(spec)
     with io.open(output_file, "w", encoding="utf-8") as f:
         write_python_header(f)
         f.write("from collections import namedtuple\n")
@@ -444,6 +466,8 @@ def write_js_mappings(f, mappings, constants):
 
 def write_namedtuple_js_file(output_file, name, spec):
     fields = spec["namedtuple"]["fields"]
+    if "id" not in fields:
+        fields = ["id"] + fields
     constants = namedtuple_constants(spec)
     _, defined_names = namedtuple_sequences(spec, constants)
     mappings = namedtuple_mappings(spec, constants, defined_names)
