@@ -12,6 +12,7 @@ import re
 import string
 import subprocess
 import sys
+from collections import namedtuple
 from collections import OrderedDict
 from glob import glob
 from hashlib import md5
@@ -147,6 +148,14 @@ def read_constants_specs(spec_dir=default_spec_dir):
                 # assume it's a list and convert to an OrderedDict
                 constants_outputs[key] = OrderedDict([(a.upper(), a) for a in sorted(constants_spec)])
     return constants_outputs
+
+
+def read_constants_extensions(spec_dir=default_spec_dir):
+    extensions = {}
+    for extension_file in glob(os.path.join(spec_dir, "constants-*.py")):
+        with io.open(extension_file, encoding="utf-8") as f:
+            extensions[spec_key(extension_file)] = f.read()
+    return extensions
 
 
 def read_schema_specs():
@@ -331,8 +340,15 @@ def write_python_choices(f, choices):
 def write_python_records(f, spec):
     type_name = spec["namedtuple"]["name"]
     fields = spec["namedtuple"]["fields"]
+    properties = spec["namedtuple"].get("properties", {})
     f.write("class {name}(namedtuple({name!r}, {fields!r})):\n".format(name=type_name, fields=fields))
-    f.write("    pass\n")
+    for property_name, expression in properties.items():
+        f.write("    @property\n")
+        f.write("    def {}(self):\n".format(property_name))
+        f.write("        return {}\n".format(expression))
+        f.write("\n")
+    if not properties:
+        f.write("    pass\n")
     f.write("\n")
     f.write("\n")
     f.write("def generate_list(constantlist):\n")
@@ -366,11 +382,27 @@ def write_python_getter(f, spec):
     f.write("    return _{}LOOKUP.get(id, default)\n".format(upper))
 
 
-def write_namedtuple_python_file(output_file, name, spec):
+def namedtuple_class(spec):
+    name = spec["namedtuple"]["name"]
+    fields = spec["namedtuple"]["fields"]
+    properties = {}
+    for property_name, expression in spec["namedtuple"].get("properties", {}).items():
+        if property_name in fields:
+            raise ValueError("Property {} is already a field".format(property_name))
+        try:
+            compile(expression, "<spec>", "eval")
+        except SyntaxError as e:
+            raise ValueError("Property {} expression does not compile: {}".format(property_name, e))
+        properties[property_name] = property(eval("lambda self: (" + expression + ")"))
+    return type(name, (namedtuple(name, fields),), properties)
+
+
+def write_namedtuple_python_file(output_file, name, spec, extension=None):
     constants = namedtuple_constants(spec)
     sequences, defined_names = namedtuple_sequences(spec, constants)
     mappings = namedtuple_mappings(spec, constants, defined_names)
     choices = namedtuple_choices(spec)
+    namedtuple_class(spec)
     with io.open(output_file, "w", encoding="utf-8") as f:
         write_python_header(f)
         f.write("from collections import namedtuple\n")
@@ -391,6 +423,10 @@ def write_namedtuple_python_file(output_file, name, spec):
         write_python_records(f, spec)
         if "getter" in spec["namedtuple"]:
             write_python_getter(f, spec)
+        if extension is not None:
+            f.write("\n")
+            f.write("\n")
+            f.write(extension)
 
 
 def js_object(pairs):
@@ -440,8 +476,11 @@ def write_labels_src_files(label_outputs):
     return output_files
 
 
-def write_constants_src_files(constants_outputs, schemas):
+def write_constants_src_files(constants_outputs, schemas, extensions):
     output_files = []
+    orphans = sorted(set(extensions) - set(constants_outputs))
+    if orphans:
+        raise ValueError("No spec for constants-{}.py".format(pascal_to_snake(orphans[0])))
     keys = set(list(constants_outputs.keys()) + list(schemas.keys()))
 
     for key in keys:
@@ -451,8 +490,10 @@ def write_constants_src_files(constants_outputs, schemas):
         py_output_file = os.path.join(py_output_dir, "{}.py".format(pascal_to_snake(key)))
         js_output_file = os.path.join(js_output_dir, "{}.js".format(key))
         if "namedtuple" in constant_outputs:
-            write_namedtuple_python_file(py_output_file, key, constant_outputs)
+            write_namedtuple_python_file(py_output_file, key, constant_outputs, extension=extensions.get(key))
             write_namedtuple_js_file(js_output_file, key, constant_outputs)
+        elif key in extensions:
+            raise ValueError("constants-{}.py extends a spec without a namedtuple".format(pascal_to_snake(key)))
         else:
             write_python_file(py_output_file, key, constant_outputs, schema=schema)
             write_js_file(js_output_file, key, constant_outputs, schema=schema)
@@ -460,10 +501,11 @@ def write_constants_src_files(constants_outputs, schemas):
     return output_files
 
 
-if __name__ == "__main__":
+def build():
     labels_to_write = read_labels_specs()
 
     constants_to_write = read_constants_specs()
+    extensions_to_write = read_constants_extensions()
 
     schemas_to_write, schema_constants_to_write = read_schema_specs()
     constants_to_write.update(schema_constants_to_write)
@@ -472,8 +514,13 @@ if __name__ == "__main__":
 
     output_files += write_labels_src_files(labels_to_write)
 
-    output_files += write_constants_src_files(constants_to_write, schemas_to_write)
+    output_files += write_constants_src_files(constants_to_write, schemas_to_write, extensions_to_write)
 
     py_files = [f for f in output_files if f.endswith(".py")]
     subprocess.call(["ruff", "check", "--fix"] + py_files)
     subprocess.call(["ruff", "format"] + py_files)
+    return output_files
+
+
+if __name__ == "__main__":
+    build()
