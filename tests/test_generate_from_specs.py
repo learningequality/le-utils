@@ -2,10 +2,12 @@
 from __future__ import unicode_literals
 
 import importlib.util
+import io
 import json
 import os
 import shutil
 import subprocess
+import sys
 from collections import OrderedDict
 
 import pytest
@@ -168,8 +170,12 @@ def test_tuple_and_list_with_same_name_raises(tmp_path):
 def write_and_exec(tmp_path, valid_spec):
     output_file = str(tmp_path / "formats.py")
     generate_from_specs.write_namedtuple_python_file(output_file, "FileFormats", valid_spec)
+    return exec_file(output_file)
+
+
+def exec_file(output_file):
     namespace = {}
-    with open(output_file) as f:
+    with io.open(output_file, encoding="utf-8") as f:
         exec(f.read(), namespace)
     return namespace
 
@@ -218,6 +224,31 @@ def test_constant_field_sets_record_constant_value(tmp_path):
 def test_namedtuple_field_constants_set_suffixed_constants(tmp_path):
     namespace = write_and_exec(tmp_path, spec(namedtuple=dict(spec()["namedtuple"], field_constants={"label": "READABLE"})))
     assert namespace["MP4_READABLE"] == "MP4 Video"
+
+
+ASCII_LOCALE_SCRIPT = """
+import importlib.util
+import sys
+
+_script = importlib.util.spec_from_file_location("generate_from_specs", sys.argv[1])
+generate_from_specs = importlib.util.module_from_spec(_script)
+_script.loader.exec_module(generate_from_specs)
+specs = generate_from_specs.read_constants_specs(sys.argv[2])
+generate_from_specs.write_namedtuple_python_file(sys.argv[3], "FileFormats", specs["FileFormats"])
+"""
+
+
+def test_non_ascii_specs_round_trip_under_ascii_locale(tmp_path):
+    value = "vidéo/mp4 – 视频"
+    valid_spec = spec(records=[mp4_record(mimetype=value)])
+    spec_dir = tmp_path / "spec"
+    spec_dir.mkdir()
+    with io.open(str(spec_dir / "constants-file_formats.json"), "w", encoding="utf-8") as f:
+        f.write(json.dumps(valid_spec, ensure_ascii=False))
+    output_file = str(tmp_path / "formats.py")
+    env = dict(os.environ, LC_ALL="C", PYTHONUTF8="0", PYTHONCOERCECLOCALE="0")
+    subprocess.check_output([sys.executable, "-c", ASCII_LOCALE_SCRIPT, generate_from_specs.__file__, str(spec_dir), output_file], env=env)
+    assert exec_file(output_file)["FORMATLIST"][0].mimetype == value
 
 
 def import_js(tmp_path, valid_spec, imports, value):

@@ -5,6 +5,7 @@ Builds or rebuilds the labels py files assigning ids to the labels
 
 from __future__ import unicode_literals
 
+import io
 import json
 import os
 import re
@@ -37,6 +38,8 @@ js_labels_output_dir = os.path.join(js_output_dir, "labels")
 py_output_dir = os.path.join(os.path.dirname(__file__), "..", "le_utils", "constants")
 
 py_labels_output_dir = os.path.join(py_output_dir, "labels")
+
+default_spec_dir = os.path.join(os.path.dirname(__file__), "..", "spec")
 
 
 def pascal_to_snake(name):
@@ -110,17 +113,10 @@ def handle_object(element, namespace, previous=None):
 
 
 def read_labels_specs():  # noqa C901
-    labels_spec_files = glob(
-        os.path.join(
-            os.path.dirname(__file__),
-            "..",
-            "spec",
-            "labels-*.json",
-        )
-    )
+    labels_spec_files = glob(os.path.join(default_spec_dir, "labels-*.json"))
     label_outputs = OrderedDict()
     for labels_spec_file in labels_spec_files:
-        with open(labels_spec_file) as json_labels_spec_file:
+        with io.open(labels_spec_file, encoding="utf-8") as json_labels_spec_file:
             labels_spec = json.load(json_labels_spec_file)
             for label_type, labels in sorted(labels_spec.items(), key=lambda t: t[0]):
                 handler = handle_object if isinstance(labels, dict) else handle_array
@@ -134,20 +130,17 @@ def read_labels_specs():  # noqa C901
     return label_outputs
 
 
-def read_constants_specs():
-    constants_spec_files = glob(
-        os.path.join(
-            os.path.dirname(__file__),
-            "..",
-            "spec",
-            "constants-*.json",
-        )
-    )
+def spec_key(spec_file):
+    return snake_to_pascal(spec_file.split("-")[-1].split(".")[0])
+
+
+def read_constants_specs(spec_dir=default_spec_dir):
+    constants_spec_files = glob(os.path.join(spec_dir, "constants-*.json"))
     constants_outputs = {}
     for constants_spec_file in constants_spec_files:
-        with open(constants_spec_file) as json_constants_spec_file:
+        with io.open(constants_spec_file, encoding="utf-8") as json_constants_spec_file:
             constants_spec = json.load(json_constants_spec_file)
-            key = snake_to_pascal(constants_spec_file.split("-")[-1].split(".")[0])
+            key = spec_key(constants_spec_file)
             if isinstance(constants_spec, dict):
                 constants_outputs[key] = constants_spec
             else:
@@ -157,19 +150,12 @@ def read_constants_specs():
 
 
 def read_schema_specs():
-    schema_spec_files = glob(
-        os.path.join(
-            os.path.dirname(__file__),
-            "..",
-            "spec",
-            "schema-*.json",
-        )
-    )
+    schema_spec_files = glob(os.path.join(default_spec_dir, "schema-*.json"))
     schema_outputs = {}
     constants_outputs = {}
     for schema_spec_file in schema_spec_files:
-        with open(schema_spec_file) as json_schema_spec_file:
-            key = snake_to_pascal(schema_spec_file.split("-")[-1].split(".")[0])
+        with io.open(schema_spec_file, encoding="utf-8") as json_schema_spec_file:
+            key = spec_key(schema_spec_file)
             schema_outputs[key] = json_schema_spec_file.read()
 
         json_schema = json.loads(schema_outputs[key])
@@ -190,7 +176,7 @@ def write_python_header(f):
 
 
 def write_python_file(output_file, name, ordered_output, schema=None):
-    with open(output_file, "w") as f:
+    with io.open(output_file, "w", encoding="utf-8") as f:
         write_python_header(f)
         f.write("# {}\n".format(name))
         f.write("\n")
@@ -217,7 +203,7 @@ def write_js_header(f):
 
 
 def write_js_file(output_file, name, ordered_output, schema=None):
-    with open(output_file, "w") as f:
+    with io.open(output_file, "w", encoding="utf-8") as f:
         write_js_header(f)
         f.write("// {}\n".format(name))
         f.write("\n")
@@ -385,7 +371,7 @@ def write_namedtuple_python_file(output_file, name, spec):
     sequences, defined_names = namedtuple_sequences(spec, constants)
     mappings = namedtuple_mappings(spec, constants, defined_names)
     choices = namedtuple_choices(spec)
-    with open(output_file, "w") as f:
+    with io.open(output_file, "w", encoding="utf-8") as f:
         write_python_header(f)
         f.write("from collections import namedtuple\n")
         f.write("\n")
@@ -425,7 +411,7 @@ def write_namedtuple_js_file(output_file, name, spec):
     constants = namedtuple_constants(spec)
     _, defined_names = namedtuple_sequences(spec, constants)
     mappings = namedtuple_mappings(spec, constants, defined_names)
-    with open(output_file, "w") as f:
+    with io.open(output_file, "w", encoding="utf-8") as f:
         write_js_header(f)
         f.write("// {}\n".format(name))
         f.write("\n")
