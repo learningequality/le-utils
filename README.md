@@ -23,9 +23,13 @@ constant-defining file, the JSON-file, and any associated tests.
 
 Languages
 ---------
-The file [le_utils/constants/languages.py](./le_utils/constants/languages.py) and
-the lookup table in [le_utils/resources/languagelookup.json](./le_utils/resources/languagelookup.json)
-define the internal representation for languages codes used by Ricecooker, Kolibri,
+Languages are defined in
+[spec/constants-languages.json](https://github.com/learningequality/le-utils/blob/main/spec/constants-languages.json),
+and their lookup functions in
+[spec/constants-languages.py](https://github.com/learningequality/le-utils/blob/main/spec/constants-languages.py),
+from which [constants/languages.py](https://github.com/learningequality/le-utils/blob/main/le_utils/constants/languages.py)
+and [js/Languages.js](https://github.com/learningequality/le-utils/blob/main/js/Languages.js) are generated.
+They define the internal representation for languages codes used by Ricecooker, Kolibri,
 and Kolibri Studio to identify educational content in different languages.
 
 The internal representation uses a mixture of two-letter codes (e.g. `en`),

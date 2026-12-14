@@ -2,8 +2,6 @@
 from __future__ import unicode_literals
 
 import contextlib
-import json
-import pkgutil
 import uuid
 
 import pytest
@@ -11,6 +9,7 @@ import pytest
 from le_utils.constants import completion_criteria
 from le_utils.constants import embed_content_request
 from le_utils.constants import embed_topics_request
+from le_utils.constants import languages
 from le_utils.constants import learning_objectives
 from le_utils.constants import mastery_criteria
 
@@ -58,10 +57,8 @@ def _validate_completion_criteria(data):
 
 
 def _load_language_codes():
-    """Return all language codes from languagelookup.json."""
-    data = pkgutil.get_data("le_utils", "resources/languagelookup.json")
-    codes = list(json.loads(data).keys())
-    assert len(codes) > 0, "languagelookup.json should not be empty"
+    codes = [lang.code for lang in languages.LANGUAGELIST]
+    assert len(codes) > 0, "LANGUAGELIST should not be empty"
     return codes
 
 
@@ -476,8 +473,8 @@ def test_embed__topics__missing_channel_id():
 
 
 @skip_if_jsonschema_unavailable
-def test_embed__topics__all_languagelookup_codes_valid():
-    """Every language code in languagelookup.json must be accepted by the topics schema.
+def test_embed__topics__all_language_codes_valid():
+    """Every language code in languages.LANGUAGELIST must be accepted by the topics schema.
 
     Regression test for https://github.com/learningequality/le-utils/issues/209
     where codes like zh-Hans-CN were rejected.
@@ -725,8 +722,8 @@ def test_embed__content__invalid_preset_files():
 
 
 @skip_if_jsonschema_unavailable
-def test_embed__content__all_languagelookup_codes_valid():
-    """Every language code in languagelookup.json must be accepted by the content schema.
+def test_embed__content__all_language_codes_valid():
+    """Every language code in languages.LANGUAGELIST must be accepted by the content schema.
 
     Regression test for https://github.com/learningequality/le-utils/issues/209
     where codes like zh-Hans-CN were rejected.

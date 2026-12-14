@@ -21,6 +21,10 @@ Unreleased
   - Added `kolibri-constants/ContentKinds`
   - Removed `resources/presetlookup.json`; use `format_presets.PRESETLIST`
   - Added `kolibri-constants/FormatPresets`
+  - Added `kolibri-constants/Languages`
+  - Removed `resources/languagelookup.json`; use `languages.LANGUAGELIST`
+  - `languages.generate_list` still takes the old code-keyed dict
+  - `languages` no longer sets the `le_utils` logger to INFO on import
 
 
 0.2.17 Apr 13, 2026

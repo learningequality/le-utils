@@ -17,7 +17,7 @@ export const SCHEMA = {
     },
     "language": {
       "type": "string",
-      "description": "Language code from https://github.com/learningequality/le-utils/blob/main/le_utils/resources/languagelookup.json",
+      "description": "Language code from https://github.com/learningequality/le-utils/blob/main/spec/constants-languages.json",
       "pattern": "^[a-z]{2,3}(?:-[a-zA-Z]+)*$"
     },
     "url": {
