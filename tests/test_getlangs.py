@@ -1,9 +1,31 @@
 # -*- coding: utf-8 -*-
 from __future__ import unicode_literals
 
+import io
+import json
+import os
+
 import pytest
 
 from le_utils.constants import languages
+
+PINNED_LOOKUPS_PATH = os.path.join(os.path.dirname(__file__), "pinned_language_lookups.json")
+
+with io.open(PINNED_LOOKUPS_PATH, encoding="utf-8") as f:
+    PINNED_LOOKUPS = json.load(f)
+
+
+@pytest.mark.parametrize("function_name", sorted(PINNED_LOOKUPS))
+def test_lookups_match_pinned_codes(function_name):
+    lookup = getattr(languages, function_name)
+    mismatches = {}
+    for query, code in PINNED_LOOKUPS[function_name].items():
+        lang = lookup(query)
+        actual = lang.code if lang is not None else None
+        if actual != code:
+            mismatches[query] = (code, actual)
+    assert mismatches == {}
+
 
 # getlang ==> Internal representation code lookup
 ################################################################################
