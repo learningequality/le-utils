@@ -37,4 +37,5 @@ release-npm: clean build
 	cd js && npm publish
 
 add-language:
-	uv run python scripts/add_language.py
+	uv run --with 'langcodes[data]' --with pycountry python scripts/add_language.py
+	uv run python scripts/generate_from_specs.py

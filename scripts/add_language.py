@@ -8,33 +8,26 @@ from typing import Any
 from typing import Dict
 from typing import Optional
 
-try:
-    import langcodes
-    import pycountry
-except ImportError:
-    print("Required libraries not found. Installing them now...")
-    import subprocess
+import langcodes
+import pycountry
 
-    subprocess.check_call([sys.executable, "-m", "pip", "install", "langcodes[data]", "pycountry"])
-    import langcodes
-    import pycountry
+from le_utils.constants.languages import generate_list
+
+SPEC_PATH = os.path.join(os.path.dirname(__file__), "..", "spec", "constants-languages.json")
 
 
-def load_json_file(file_path: str) -> Dict[str, Any]:
-    """Load JSON data from a file."""
+def load_spec(path: str) -> Dict[str, Any]:
     try:
-        with open(file_path, "r", encoding="utf-8") as file:
+        with open(path, "r", encoding="utf-8") as file:
             return json.load(file)
-    except (FileNotFoundError, json.JSONDecodeError) as e:
-        print(f"Error loading file: {e}")
-        return {}
+    except (OSError, ValueError) as e:
+        sys.exit(f"Error loading {path}: {e}")
 
 
-def save_json_file(data: Dict[str, Any], file_path: str) -> None:
-    """Save JSON data to a file with proper formatting."""
-    with open(file_path, "w", encoding="utf-8") as file:
-        json.dump(data, file, ensure_ascii=False, indent=2, sort_keys=True)
-    print(f"JSON data saved to {file_path}")
+def save_spec(spec: Dict[str, Any], path: str) -> None:
+    with open(path, "w", encoding="utf-8") as file:
+        file.write(json.dumps(spec, indent=4, ensure_ascii=False) + "\n")
+    print(f"Spec saved to {path}")
 
 
 def _get_pycountry_language(code):
@@ -58,9 +51,12 @@ def get_language_info(query: str) -> Optional[Dict[str, str]]:
     # Try to parse as a language code first
     data = {}
     try:
-        lang = langcodes.get(query) or langcodes.find(query)
-    except LookupError:
-        lang = None
+        lang = langcodes.get(query)
+    except ValueError:
+        try:
+            lang = langcodes.find(query)
+        except LookupError:
+            lang = None
     if not lang:
         return _get_pycountry_language(query) or None
 
@@ -86,13 +82,8 @@ def get_language_info(query: str) -> Optional[Dict[str, str]]:
     return data
 
 
-def add_language(data, query, confirm=False):
-    """Look up a language and add it to the data dict.
-
-    Args:
-        data: language dictionary to update
-        query: language name or code to look up
-        confirm: if True, prompt the user before adding
+def add_language(spec, query, confirm=False):
+    """Look up a language and add its record to the spec.
 
     Returns True if the language was added, False otherwise.
     """
@@ -107,23 +98,24 @@ def add_language(data, query, confirm=False):
 
     print(f"\nFound language: {code} - {name} ({native_name})")
 
-    if code in data:
-        print(f"Warning: '{code}' already exists: {data[code].get('name')} ({data[code].get('native_name')})")
+    existing = next((record for record in spec["records"] if record["id"] == code), None)
+    if existing:
+        print(f"Warning: '{code}' already exists: {existing['name']} ({existing['native_name']})")
 
     if confirm and input("Add this language? (Y/N): ").lower() != "y":
         print("Language not added.")
         return False
 
-    entry = {"name": name, "native_name": native_name}
-    if language_info.get("rtl"):
-        entry["rtl"] = True
-    data[code] = entry
+    (language,) = generate_list({code: {"name": name, "native_name": native_name, "rtl": bool(language_info.get("rtl"))}})
+    records = [record for record in spec["records"] if record["id"] != code]
+    records.append({"id": code, **language._asdict()})
+    spec["records"] = sorted(records, key=lambda record: record["id"])
     print(f"Added language: {name}")
     return True
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Add languages to le_utils languagelookup.json")
+    parser = argparse.ArgumentParser(description="Add languages to spec/constants-languages.json")
     parser.add_argument(
         "languages",
         nargs="*",
@@ -131,43 +123,35 @@ def main():
     )
     args = parser.parse_args()
 
-    # Get file path
-    file_path = os.path.join(os.path.dirname(__file__), "../le_utils/resources/languagelookup.json")
-
-    # Load existing data
-    data = load_json_file(file_path)
-    if not data:
-        print("Starting with an empty language dictionary.")
-        data = {}
-    else:
-        print(f"Loaded {len(data)} language entries.")
+    spec = load_spec(SPEC_PATH)
+    print(f"Loaded {len(spec['records'])} language records.")
 
     added = 0
     if args.languages:
         # Non-interactive: add all specified languages and save
         for query in args.languages:
-            if add_language(data, query):
+            if add_language(spec, query):
                 added += 1
     else:
         while True:
             query = input("\nEnter language name or code to add (or press Enter to finish): ")
             if not query:
                 break
-            if add_language(data, query, confirm=True):
+            if add_language(spec, query, confirm=True):
                 added += 1
 
-        if input("\nSave changes to the JSON file? (Y/N): ").lower() != "y":
+        if input("\nSave changes to the spec? (Y/N): ").lower() != "y":
             return
 
     if added:
-        save_json_file(data, file_path)
+        save_spec(spec, SPEC_PATH)
         print(f"\nAdded {added} language(s).")
     else:
         print("\nNo languages were added.")
 
 
 if __name__ == "__main__":
-    print("Language Manager: Add new languages to your JSON file")
+    print("Language Manager: Add new languages to spec/constants-languages.json")
     print("---------------------------------------------------")
     main()
     print("Program finished.")
