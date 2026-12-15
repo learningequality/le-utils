@@ -72,6 +72,8 @@ KPUB_ZIP = "kpub"
 KPUB_ZIP_READABLE = "Kolibri HTML5 Article"
 QTI_V2 = "qti_v2"
 QTI_V2_READABLE = "QTI v2 Zip"
+PERSEUS_ARTICLE = "perseus_article"
+PERSEUS_ARTICLE_READABLE = "Perseus Article"
 VIDEO_VECTOR = "vector_video"
 VIDEO_VECTOR_READABLE = "Vectorized"
 
@@ -95,6 +97,7 @@ RENDERABLE_PRESETS_ORDER = [
     BLOOMPUB,
     KPUB_ZIP,
     QTI_V2,
+    PERSEUS_ARTICLE,
 ]
 
 choices = (
@@ -131,6 +134,7 @@ choices = (
     (BLOOMPUB, "Bloom Document"),
     (KPUB_ZIP, "Kolibri HTML5 Article"),
     (QTI_V2, "QTI v2 Zip"),
+    (PERSEUS_ARTICLE, "Perseus Article"),
 )
 
 
@@ -588,6 +592,19 @@ PRESETLIST = [
         order=0,
         kind="exercise",
         allowed_formats=["zip"],
+        convertible_formats=[],
+    ),
+    Preset(
+        id="perseus_article",
+        readable_name="Perseus Article",
+        multi_language=False,
+        supplementary=False,
+        thumbnail=False,
+        subtitle=False,
+        display=True,
+        order=1,
+        kind="document",
+        allowed_formats=["perseus"],
         convertible_formats=[],
     ),
 ]

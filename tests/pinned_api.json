@@ -2693,9 +2693,67 @@
           ],
           "namedtuple": "Preset",
           "properties": {}
+        },
+        {
+          "fields": [
+            [
+              "id",
+              "perseus_article"
+            ],
+            [
+              "readable_name",
+              "Perseus Article"
+            ],
+            [
+              "multi_language",
+              false
+            ],
+            [
+              "supplementary",
+              false
+            ],
+            [
+              "thumbnail",
+              false
+            ],
+            [
+              "subtitle",
+              false
+            ],
+            [
+              "display",
+              true
+            ],
+            [
+              "order",
+              1
+            ],
+            [
+              "kind",
+              "document"
+            ],
+            [
+              "allowed_formats",
+              {
+                "list": [
+                  "perseus"
+                ]
+              }
+            ],
+            [
+              "convertible_formats",
+              {
+                "list": []
+              }
+            ]
+          ],
+          "namedtuple": "Preset",
+          "properties": {}
         }
       ]
     },
+    "PERSEUS_ARTICLE": "perseus_article",
+    "PERSEUS_ARTICLE_READABLE": "Perseus Article",
     "Preset": {
       "fields": [
         "id",
@@ -2738,7 +2796,8 @@
         "slideshow_manifest",
         "bloompub",
         "kpub",
-        "qti_v2"
+        "qti_v2",
+        "perseus_article"
       ]
     },
     "SLIDESHOW_IMAGE": "slideshow_image",
@@ -2963,6 +3022,12 @@
           "tuple": [
             "qti_v2",
             "QTI v2 Zip"
+          ]
+        },
+        {
+          "tuple": [
+            "perseus_article",
+            "Perseus Article"
           ]
         }
       ]

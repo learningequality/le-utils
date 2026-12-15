@@ -26,6 +26,7 @@ Unreleased
   - `languages.generate_list` still takes the old code-keyed dict
   - `languages` no longer sets the `le_utils` logger to INFO on import
   - Added `format_presets.QTI_V2` (`qti_v2`)
+  - Added `format_presets.PERSEUS_ARTICLE` (`perseus_article`)
 
 
 0.2.17 Apr 13, 2026

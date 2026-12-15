@@ -499,6 +499,21 @@
             "kind": "exercise",
             "allowed_formats": ["zip"],
             "convertible_formats": []
+        },
+        {
+            "constant": "PERSEUS_ARTICLE",
+            "label": "Perseus Article",
+            "id": "perseus_article",
+            "readable_name": "Perseus Article",
+            "multi_language": false,
+            "supplementary": false,
+            "thumbnail": false,
+            "subtitle": false,
+            "display": true,
+            "order": 1,
+            "kind": "document",
+            "allowed_formats": ["perseus"],
+            "convertible_formats": []
         }
     ],
     "constants": {
@@ -525,7 +540,8 @@
             "SLIDESHOW_MANIFEST",
             "BLOOMPUB",
             "KPUB_ZIP",
-            "QTI_V2"
+            "QTI_V2",
+            "PERSEUS_ARTICLE"
         ]
     },
     "choices_order": [
@@ -561,6 +577,7 @@
         "IMSCP_ZIP",
         "BLOOMPUB",
         "KPUB_ZIP",
-        "QTI_V2"
+        "QTI_V2",
+        "PERSEUS_ARTICLE"
     ]
 }

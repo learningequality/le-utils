@@ -69,6 +69,8 @@ export default {
     KPUB_ZIP_READABLE: "Kolibri HTML5 Article",
     QTI_V2: "qti_v2",
     QTI_V2_READABLE: "QTI v2 Zip",
+    PERSEUS_ARTICLE: "perseus_article",
+    PERSEUS_ARTICLE_READABLE: "Perseus Article",
     VIDEO_VECTOR: "vector_video",
     VIDEO_VECTOR_READABLE: "Vectorized",
 };
@@ -107,4 +109,5 @@ export const PRESETLIST = [
     { id: "bloompub", readable_name: "Bloom Document", multi_language: false, supplementary: false, thumbnail: false, subtitle: false, display: true, order: 3, kind: "document", allowed_formats: ["bloompub", "bloomd"], convertible_formats: [] },
     { id: "kpub", readable_name: "Kolibri HTML5 Article", multi_language: false, supplementary: false, thumbnail: false, subtitle: false, display: true, order: 1, kind: "document", allowed_formats: ["kpub"], convertible_formats: [] },
     { id: "qti_v2", readable_name: "QTI v2", multi_language: false, supplementary: false, thumbnail: false, subtitle: false, display: false, order: 0, kind: "exercise", allowed_formats: ["zip"], convertible_formats: [] },
+    { id: "perseus_article", readable_name: "Perseus Article", multi_language: false, supplementary: false, thumbnail: false, subtitle: false, display: true, order: 1, kind: "document", allowed_formats: ["perseus"], convertible_formats: [] },
 ];

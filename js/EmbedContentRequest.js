@@ -59,7 +59,8 @@ export const SCHEMA = {
         "slideshow_manifest",
         "imscp_zip",
         "bloompub",
-        "qti_v2"
+        "qti_v2",
+        "perseus_article"
       ]
     },
     "file": {
