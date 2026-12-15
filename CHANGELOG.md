@@ -25,6 +25,7 @@ Unreleased
   - Removed `resources/languagelookup.json`; use `languages.LANGUAGELIST`
   - `languages.generate_list` still takes the old code-keyed dict
   - `languages` no longer sets the `le_utils` logger to INFO on import
+  - Added `format_presets.QTI_V2` (`qti_v2`)
 
 
 0.2.17 Apr 13, 2026

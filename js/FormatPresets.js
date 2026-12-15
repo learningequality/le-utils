@@ -67,6 +67,8 @@ export default {
     BLOOMPUB_READABLE: "Bloom Document",
     KPUB_ZIP: "kpub",
     KPUB_ZIP_READABLE: "Kolibri HTML5 Article",
+    QTI_V2: "qti_v2",
+    QTI_V2_READABLE: "QTI v2 Zip",
     VIDEO_VECTOR: "vector_video",
     VIDEO_VECTOR_READABLE: "Vectorized",
 };
@@ -104,4 +106,5 @@ export const PRESETLIST = [
     { id: "slideshow_manifest", readable_name: "Slideshow Manifest", multi_language: false, supplementary: false, thumbnail: false, subtitle: false, display: false, order: 1, kind: "slideshow", allowed_formats: ["json"], convertible_formats: [] },
     { id: "bloompub", readable_name: "Bloom Document", multi_language: false, supplementary: false, thumbnail: false, subtitle: false, display: true, order: 3, kind: "document", allowed_formats: ["bloompub", "bloomd"], convertible_formats: [] },
     { id: "kpub", readable_name: "Kolibri HTML5 Article", multi_language: false, supplementary: false, thumbnail: false, subtitle: false, display: true, order: 1, kind: "document", allowed_formats: ["kpub"], convertible_formats: [] },
+    { id: "qti_v2", readable_name: "QTI v2", multi_language: false, supplementary: false, thumbnail: false, subtitle: false, display: false, order: 0, kind: "exercise", allowed_formats: ["zip"], convertible_formats: [] },
 ];

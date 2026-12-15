@@ -484,6 +484,21 @@
             "kind": "document",
             "allowed_formats": ["kpub"],
             "convertible_formats": []
+        },
+        {
+            "constant": "QTI_V2",
+            "label": "QTI v2 Zip",
+            "id": "qti_v2",
+            "readable_name": "QTI v2",
+            "multi_language": false,
+            "supplementary": false,
+            "thumbnail": false,
+            "subtitle": false,
+            "display": false,
+            "order": 0,
+            "kind": "exercise",
+            "allowed_formats": ["zip"],
+            "convertible_formats": []
         }
     ],
     "constants": {
@@ -509,7 +524,8 @@
             "SLIDESHOW_IMAGE",
             "SLIDESHOW_MANIFEST",
             "BLOOMPUB",
-            "KPUB_ZIP"
+            "KPUB_ZIP",
+            "QTI_V2"
         ]
     },
     "choices_order": [
@@ -544,6 +560,7 @@
         "SLIDESHOW_MANIFEST",
         "IMSCP_ZIP",
         "BLOOMPUB",
-        "KPUB_ZIP"
+        "KPUB_ZIP",
+        "QTI_V2"
     ]
 }

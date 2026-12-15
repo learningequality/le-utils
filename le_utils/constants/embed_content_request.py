@@ -62,6 +62,7 @@ SCHEMA = {
                 "slideshow_manifest",
                 "imscp_zip",
                 "bloompub",
+                "qti_v2",
             ],
         },
         "file": {

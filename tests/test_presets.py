@@ -29,3 +29,14 @@ def test_RENDERABLE_PRESETS_ORDER_index_is_stable():
     assert format_presets.RENDERABLE_PRESETS_ORDER.index("video_dependency") == 2
     assert format_presets.RENDERABLE_PRESETS_ORDER.index("qti") == 13
     assert format_presets.RENDERABLE_PRESETS_ORDER.index("kpub") == 17
+    assert format_presets.RENDERABLE_PRESETS_ORDER.index("qti_v2") == 18
+
+
+def test_QTI_V2_preset():
+    presets = {preset.id: preset for preset in format_presets.PRESETLIST}
+    qti_v2 = presets[format_presets.QTI_V2]
+    assert format_presets.QTI_V2 == "qti_v2"
+    assert qti_v2.kind == "exercise"
+    assert qti_v2.allowed_formats == ["zip"]
+    assert qti_v2.supplementary is False
+    assert qti_v2.order < presets["exercise"].order

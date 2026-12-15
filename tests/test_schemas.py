@@ -543,6 +543,10 @@ def test_embed__content__valid_with_files():
                                 "preset": "video_thumbnail",
                             },
                             {
+                                "url": "http://localhost:8000/media/1234.zip",
+                                "preset": "qti_v2",
+                            },
+                            {
                                 "url": "https://storage.cloud.google.com/test.appspot.com/test/test.mp4",
                                 "preset": "high_res_video",
                                 "language": "en",

@@ -70,6 +70,8 @@ BLOOMPUB = "bloompub"
 BLOOMPUB_READABLE = "Bloom Document"
 KPUB_ZIP = "kpub"
 KPUB_ZIP_READABLE = "Kolibri HTML5 Article"
+QTI_V2 = "qti_v2"
+QTI_V2_READABLE = "QTI v2 Zip"
 VIDEO_VECTOR = "vector_video"
 VIDEO_VECTOR_READABLE = "Vectorized"
 
@@ -92,6 +94,7 @@ RENDERABLE_PRESETS_ORDER = [
     SLIDESHOW_MANIFEST,
     BLOOMPUB,
     KPUB_ZIP,
+    QTI_V2,
 ]
 
 choices = (
@@ -127,6 +130,7 @@ choices = (
     (IMSCP_ZIP, "IMSCP Zip"),
     (BLOOMPUB, "Bloom Document"),
     (KPUB_ZIP, "Kolibri HTML5 Article"),
+    (QTI_V2, "QTI v2 Zip"),
 )
 
 
@@ -571,6 +575,19 @@ PRESETLIST = [
         order=1,
         kind="document",
         allowed_formats=["kpub"],
+        convertible_formats=[],
+    ),
+    Preset(
+        id="qti_v2",
+        readable_name="QTI v2",
+        multi_language=False,
+        supplementary=False,
+        thumbnail=False,
+        subtitle=False,
+        display=False,
+        order=0,
+        kind="exercise",
+        allowed_formats=["zip"],
         convertible_formats=[],
     ),
 ]
