@@ -58,7 +58,8 @@ export const SCHEMA = {
         "slideshow_thumbnail",
         "slideshow_manifest",
         "imscp_zip",
-        "bloompub"
+        "bloompub",
+        "qti_v2"
       ]
     },
     "file": {

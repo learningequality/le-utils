@@ -2637,6 +2637,62 @@
           ],
           "namedtuple": "Preset",
           "properties": {}
+        },
+        {
+          "fields": [
+            [
+              "id",
+              "qti_v2"
+            ],
+            [
+              "readable_name",
+              "QTI v2"
+            ],
+            [
+              "multi_language",
+              false
+            ],
+            [
+              "supplementary",
+              false
+            ],
+            [
+              "thumbnail",
+              false
+            ],
+            [
+              "subtitle",
+              false
+            ],
+            [
+              "display",
+              false
+            ],
+            [
+              "order",
+              0
+            ],
+            [
+              "kind",
+              "exercise"
+            ],
+            [
+              "allowed_formats",
+              {
+                "list": [
+                  "zip"
+                ]
+              }
+            ],
+            [
+              "convertible_formats",
+              {
+                "list": []
+              }
+            ]
+          ],
+          "namedtuple": "Preset",
+          "properties": {}
         }
       ]
     },
@@ -2658,6 +2714,8 @@
     },
     "QTI_THUMBNAIL": "qti_thumbnail",
     "QTI_THUMBNAIL_READABLE": "QTI Thumbnail",
+    "QTI_V2": "qti_v2",
+    "QTI_V2_READABLE": "QTI v2 Zip",
     "QTI_ZIP": "qti",
     "QTI_ZIP_READABLE": "QTI Zip",
     "RENDERABLE_PRESETS_ORDER": {
@@ -2679,7 +2737,8 @@
         "slideshow_image",
         "slideshow_manifest",
         "bloompub",
-        "kpub"
+        "kpub",
+        "qti_v2"
       ]
     },
     "SLIDESHOW_IMAGE": "slideshow_image",
@@ -2898,6 +2957,12 @@
           "tuple": [
             "kpub",
             "Kolibri HTML5 Article"
+          ]
+        },
+        {
+          "tuple": [
+            "qti_v2",
+            "QTI v2 Zip"
           ]
         }
       ]
