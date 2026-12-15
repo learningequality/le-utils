@@ -27,6 +27,8 @@ Unreleased
   - `languages` no longer sets the `le_utils` logger to INFO on import
   - Added `format_presets.QTI_V2` (`qti_v2`)
   - Added `format_presets.PERSEUS_ARTICLE` (`perseus_article`)
+  - Added `languages.Language` fields `alt_names` and `alt_native_names`
+  - `languages.Language` is no longer hashable
 
 
 0.2.17 Apr 13, 2026

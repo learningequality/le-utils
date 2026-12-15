@@ -10,6 +10,8 @@ def generate_list(constantlist):
         lang["primary_code"] = parts[0]
         lang["subcode"] = None if len(parts) == 1 else parts[1]
         lang["text_direction"] = RTL_LANGUAGE if lang.pop("rtl", False) else LTR_LANGUAGE
+        lang.setdefault("alt_names", [])
+        lang.setdefault("alt_native_names", [])
 
         yield Language(**lang)
 
@@ -46,7 +48,9 @@ def getlang(code, default=None):
 #        "primary_code": "<code before its first '-'>",
 #        "subcode": "<code after its first '-'>" or null,
 # 3.     "name": "EnglishName, variant; AlternativeName",
-#        "text_direction": "ltr" or "rtl"
+#        "text_direction": "ltr" or "rtl",
+#        "alt_names": [],
+#        "alt_native_names": []
 #       }
 #
 # 1. <code> can be two letter code, three letter code, or <code>-<locale> string

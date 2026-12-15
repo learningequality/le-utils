@@ -3060,6 +3060,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3090,6 +3102,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3120,6 +3144,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3150,6 +3186,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3180,6 +3228,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3210,6 +3270,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3240,6 +3312,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3270,6 +3354,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3300,6 +3396,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3330,6 +3438,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3360,6 +3480,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3390,6 +3522,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3420,6 +3564,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3450,6 +3606,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3480,6 +3648,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3510,6 +3690,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3540,6 +3732,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3570,6 +3774,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3600,6 +3816,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3630,6 +3858,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3660,6 +3900,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3690,6 +3942,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3720,6 +3984,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3750,6 +4026,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3780,6 +4068,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3810,6 +4110,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3840,6 +4152,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3870,6 +4194,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3900,6 +4236,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3930,6 +4278,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3960,6 +4320,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -3990,6 +4362,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4020,6 +4404,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4050,6 +4446,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4080,6 +4488,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4110,6 +4530,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4140,6 +4572,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4170,6 +4614,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4200,6 +4656,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4230,6 +4698,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4260,6 +4740,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4290,6 +4782,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4320,6 +4824,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4350,6 +4866,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4380,6 +4908,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4410,6 +4950,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4440,6 +4992,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4470,6 +5034,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4500,6 +5076,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4530,6 +5118,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4560,6 +5160,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4590,6 +5202,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4620,6 +5244,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4650,6 +5286,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4680,6 +5328,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4710,6 +5370,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4740,6 +5412,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4770,6 +5454,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4800,6 +5496,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4830,6 +5538,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4860,6 +5580,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4890,6 +5622,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4920,6 +5664,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4950,6 +5706,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -4980,6 +5748,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5010,6 +5790,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5040,6 +5832,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5070,6 +5874,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5100,6 +5916,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5130,6 +5958,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5160,6 +6000,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5190,6 +6042,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5220,6 +6084,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5250,6 +6126,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5280,6 +6168,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5310,6 +6210,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5340,6 +6252,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5370,6 +6294,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5400,6 +6336,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5430,6 +6378,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5460,6 +6420,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5490,6 +6462,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5520,6 +6504,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5550,6 +6546,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5580,6 +6588,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5610,6 +6630,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5640,6 +6672,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5670,6 +6714,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5700,6 +6756,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5730,6 +6798,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5760,6 +6840,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5790,6 +6882,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5820,6 +6924,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5850,6 +6966,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5880,6 +7008,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5910,6 +7050,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5940,6 +7092,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -5970,6 +7134,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6000,6 +7176,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6030,6 +7218,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6060,6 +7260,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6090,6 +7302,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6120,6 +7344,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6150,6 +7386,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6180,6 +7428,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6210,6 +7470,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6240,6 +7512,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6270,6 +7554,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6300,6 +7596,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6330,6 +7638,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6360,6 +7680,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6390,6 +7722,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6420,6 +7764,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6450,6 +7806,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6480,6 +7848,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6510,6 +7890,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6540,6 +7932,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6570,6 +7974,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6600,6 +8016,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6630,6 +8058,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6660,6 +8100,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6690,6 +8142,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6720,6 +8184,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6750,6 +8226,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6780,6 +8268,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6810,6 +8310,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6840,6 +8352,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6870,6 +8394,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6900,6 +8436,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6930,6 +8478,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6960,6 +8520,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -6990,6 +8562,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7020,6 +8604,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7050,6 +8646,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7080,6 +8688,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7110,6 +8730,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7140,6 +8772,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7170,6 +8814,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7200,6 +8856,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7230,6 +8898,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7260,6 +8940,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7290,6 +8982,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7320,6 +9024,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7350,6 +9066,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7380,6 +9108,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7410,6 +9150,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7440,6 +9192,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7470,6 +9234,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7500,6 +9276,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7530,6 +9318,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7560,6 +9360,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7590,6 +9402,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7620,6 +9444,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7650,6 +9486,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7680,6 +9528,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7710,6 +9570,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7740,6 +9612,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7770,6 +9654,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7800,6 +9696,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7830,6 +9738,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7860,6 +9780,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7890,6 +9822,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7920,6 +9864,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7950,6 +9906,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -7980,6 +9948,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8010,6 +9990,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8040,6 +10032,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8070,6 +10074,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8100,6 +10116,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8130,6 +10158,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8160,6 +10200,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8190,6 +10242,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8220,6 +10284,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8250,6 +10326,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8280,6 +10368,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8310,6 +10410,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8340,6 +10452,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8370,6 +10494,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8400,6 +10536,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8430,6 +10578,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8460,6 +10620,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8490,6 +10662,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8520,6 +10704,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8550,6 +10746,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8580,6 +10788,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8610,6 +10830,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8640,6 +10872,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8670,6 +10914,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8700,6 +10956,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8730,6 +10998,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8760,6 +11040,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8790,6 +11082,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8820,6 +11124,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8850,6 +11166,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8880,6 +11208,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8910,6 +11250,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8940,6 +11292,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -8970,6 +11334,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9000,6 +11376,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9030,6 +11418,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9060,6 +11460,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9090,6 +11502,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9120,6 +11544,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9150,6 +11586,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9180,6 +11628,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9210,6 +11670,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9240,6 +11712,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9270,6 +11754,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9300,6 +11796,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9330,6 +11838,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9360,6 +11880,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9390,6 +11922,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9420,6 +11964,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9450,6 +12006,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9480,6 +12048,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9510,6 +12090,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9540,6 +12132,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9570,6 +12174,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9600,6 +12216,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9630,6 +12258,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9660,6 +12300,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9690,6 +12342,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9720,6 +12384,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9750,6 +12426,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9780,6 +12468,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9810,6 +12510,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9840,6 +12552,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9870,6 +12594,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9900,6 +12636,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9930,6 +12678,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9960,6 +12720,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -9990,6 +12762,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10020,6 +12804,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10050,6 +12846,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10080,6 +12888,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10110,6 +12930,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10140,6 +12972,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10170,6 +13014,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10200,6 +13056,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10230,6 +13098,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10260,6 +13140,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10290,6 +13182,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10320,6 +13224,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10350,6 +13266,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10380,6 +13308,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10410,6 +13350,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10440,6 +13392,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10470,6 +13434,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10500,6 +13476,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10530,6 +13518,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10560,6 +13560,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10590,6 +13602,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10620,6 +13644,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10650,6 +13686,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10680,6 +13728,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10710,6 +13770,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10740,6 +13812,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10770,6 +13854,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10800,6 +13896,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10830,6 +13938,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10860,6 +13980,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10890,6 +14022,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10920,6 +14064,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10950,6 +14106,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -10980,6 +14148,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11010,6 +14190,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11040,6 +14232,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11070,6 +14274,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11100,6 +14316,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11130,6 +14358,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11160,6 +14400,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11190,6 +14442,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11220,6 +14484,18 @@
             [
               "text_direction",
               "rtl"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11250,6 +14526,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11280,6 +14568,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11310,6 +14610,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11340,6 +14652,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11370,6 +14694,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11400,6 +14736,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11430,6 +14778,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11460,6 +14820,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11490,6 +14862,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11520,6 +14904,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11550,6 +14946,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11580,6 +14988,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11610,6 +15030,18 @@
             [
               "text_direction",
               "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": []
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
             ]
           ],
           "namedtuple": "Language",
@@ -11644,7 +15076,9 @@
         "primary_code",
         "subcode",
         "name",
-        "text_direction"
+        "text_direction",
+        "alt_names",
+        "alt_native_names"
       ],
       "namedtuple_class": "Language"
     },

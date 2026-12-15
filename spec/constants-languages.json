@@ -6,7 +6,9 @@
             "primary_code",
             "subcode",
             "name",
-            "text_direction"
+            "text_direction",
+            "alt_names",
+            "alt_native_names"
         ],
         "properties": {
             "code": "self.primary_code + \"-\" + self.subcode if self.subcode else self.primary_code",
@@ -25,7 +27,9 @@
             "primary_code": "aa",
             "subcode": null,
             "name": "Afar",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ab",
@@ -33,7 +37,9 @@
             "primary_code": "ab",
             "subcode": null,
             "name": "Abkhaz",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ach",
@@ -41,7 +47,9 @@
             "primary_code": "ach",
             "subcode": null,
             "name": "Acholi; Acooli; Akoli",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ae",
@@ -49,7 +57,9 @@
             "primary_code": "ae",
             "subcode": null,
             "name": "Avestan",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "af",
@@ -57,7 +67,9 @@
             "primary_code": "af",
             "subcode": null,
             "name": "Afrikaans",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ak",
@@ -65,7 +77,9 @@
             "primary_code": "ak",
             "subcode": null,
             "name": "Akan",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "aka",
@@ -73,7 +87,9 @@
             "primary_code": "aka",
             "subcode": null,
             "name": "Akan",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "am",
@@ -81,7 +97,9 @@
             "primary_code": "am",
             "subcode": null,
             "name": "Amharic",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "an",
@@ -89,7 +107,9 @@
             "primary_code": "an",
             "subcode": null,
             "name": "Aragonese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ar",
@@ -97,7 +117,9 @@
             "primary_code": "ar",
             "subcode": null,
             "name": "Arabic",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "arq",
@@ -105,7 +127,9 @@
             "primary_code": "arq",
             "subcode": null,
             "name": "Algerian; Darja",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "as",
@@ -113,7 +137,9 @@
             "primary_code": "as",
             "subcode": null,
             "name": "Assamese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "av",
@@ -121,7 +147,9 @@
             "primary_code": "av",
             "subcode": null,
             "name": "Avaric",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "awa",
@@ -129,7 +157,9 @@
             "primary_code": "awa",
             "subcode": null,
             "name": "Awadhi",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ay",
@@ -137,7 +167,9 @@
             "primary_code": "ay",
             "subcode": null,
             "name": "Aymara",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "az",
@@ -145,7 +177,9 @@
             "primary_code": "az",
             "subcode": null,
             "name": "Azerbaijani",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ba",
@@ -153,7 +187,9 @@
             "primary_code": "ba",
             "subcode": null,
             "name": "Bashkir",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bcc",
@@ -161,7 +197,9 @@
             "primary_code": "bcc",
             "subcode": null,
             "name": "Southern Balochi",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "be",
@@ -169,7 +207,9 @@
             "primary_code": "be",
             "subcode": null,
             "name": "Belarusian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "be-tarask",
@@ -177,7 +217,9 @@
             "primary_code": "be",
             "subcode": "tarask",
             "name": "Belarusian, Classical Orthography",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bg",
@@ -185,7 +227,9 @@
             "primary_code": "bg",
             "subcode": null,
             "name": "Bulgarian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bh",
@@ -193,7 +237,9 @@
             "primary_code": "bh",
             "subcode": null,
             "name": "Bihari",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bho",
@@ -201,7 +247,9 @@
             "primary_code": "bho",
             "subcode": null,
             "name": "Bhojpuri; Bajpuri; Bhojapuri",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bi",
@@ -209,7 +257,9 @@
             "primary_code": "bi",
             "subcode": null,
             "name": "Bislama",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bm",
@@ -217,7 +267,9 @@
             "primary_code": "bm",
             "subcode": null,
             "name": "Bambara",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bma",
@@ -225,7 +277,9 @@
             "primary_code": "bma",
             "subcode": null,
             "name": "Lame",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bn",
@@ -233,7 +287,9 @@
             "primary_code": "bn",
             "subcode": null,
             "name": "Bengali",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bo",
@@ -241,7 +297,9 @@
             "primary_code": "bo",
             "subcode": null,
             "name": "Tibetan Standard; Tibetan, Central",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bog",
@@ -249,7 +307,9 @@
             "primary_code": "bog",
             "subcode": null,
             "name": "Bamako Sign Language",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "br",
@@ -257,7 +317,9 @@
             "primary_code": "br",
             "subcode": null,
             "name": "Breton",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "brh",
@@ -265,7 +327,9 @@
             "primary_code": "brh",
             "subcode": null,
             "name": "Brahui",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bs",
@@ -273,7 +337,9 @@
             "primary_code": "bs",
             "subcode": null,
             "name": "Bosnian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bug",
@@ -281,7 +347,9 @@
             "primary_code": "bug",
             "subcode": null,
             "name": "Buginese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "bxk",
@@ -289,7 +357,9 @@
             "primary_code": "bxk",
             "subcode": null,
             "name": "Bukusu",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ca",
@@ -297,7 +367,9 @@
             "primary_code": "ca",
             "subcode": null,
             "name": "Catalan; Valencian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ce",
@@ -305,7 +377,9 @@
             "primary_code": "ce",
             "subcode": null,
             "name": "Chechen",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ceb",
@@ -313,7 +387,9 @@
             "primary_code": "ceb",
             "subcode": null,
             "name": "Cebuano",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ch",
@@ -321,7 +397,9 @@
             "primary_code": "ch",
             "subcode": null,
             "name": "Chamorro",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "cho",
@@ -329,7 +407,9 @@
             "primary_code": "cho",
             "subcode": null,
             "name": "Choctaw",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "co",
@@ -337,7 +417,9 @@
             "primary_code": "co",
             "subcode": null,
             "name": "Corsican",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "cr",
@@ -345,7 +427,9 @@
             "primary_code": "cr",
             "subcode": null,
             "name": "Cree",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "cs",
@@ -353,7 +437,9 @@
             "primary_code": "cs",
             "subcode": null,
             "name": "Czech",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "csx",
@@ -361,7 +447,9 @@
             "primary_code": "csx",
             "subcode": null,
             "name": "Cambodian Sign Language",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "cu",
@@ -369,7 +457,9 @@
             "primary_code": "cu",
             "subcode": null,
             "name": "Old Church Slavonic; Church Slavic; Church Slavonic; Old Bulgarian; Old Slavonic",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "cv",
@@ -377,7 +467,9 @@
             "primary_code": "cv",
             "subcode": null,
             "name": "Chuvash",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "cy",
@@ -385,7 +477,9 @@
             "primary_code": "cy",
             "subcode": null,
             "name": "Welsh",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "da",
@@ -393,7 +487,9 @@
             "primary_code": "da",
             "subcode": null,
             "name": "Danish",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "de",
@@ -401,7 +497,9 @@
             "primary_code": "de",
             "subcode": null,
             "name": "German",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "dty",
@@ -409,7 +507,9 @@
             "primary_code": "dty",
             "subcode": null,
             "name": "Dotyali",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "dv",
@@ -417,7 +517,9 @@
             "primary_code": "dv",
             "subcode": null,
             "name": "Divehi; Dhivehi; Maldivian",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ee",
@@ -425,7 +527,9 @@
             "primary_code": "ee",
             "subcode": null,
             "name": "Ewe",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "efi",
@@ -433,7 +537,9 @@
             "primary_code": "efi",
             "subcode": null,
             "name": "Efik",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "el",
@@ -441,7 +547,9 @@
             "primary_code": "el",
             "subcode": null,
             "name": "Greek, Modern",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "en",
@@ -449,7 +557,9 @@
             "primary_code": "en",
             "subcode": null,
             "name": "English",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "en-GB",
@@ -457,7 +567,9 @@
             "primary_code": "en",
             "subcode": "GB",
             "name": "English, Britain",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "en-PT",
@@ -465,7 +577,9 @@
             "primary_code": "en",
             "subcode": "PT",
             "name": "English, Pirate",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "enq",
@@ -473,7 +587,9 @@
             "primary_code": "enq",
             "subcode": null,
             "name": "Enga",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "eo",
@@ -481,7 +597,9 @@
             "primary_code": "eo",
             "subcode": null,
             "name": "Esperanto",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "es",
@@ -489,7 +607,9 @@
             "primary_code": "es",
             "subcode": null,
             "name": "Spanish",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "es-AR",
@@ -497,7 +617,9 @@
             "primary_code": "es",
             "subcode": "AR",
             "name": "Spanish, Argentina",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "es-ES",
@@ -505,7 +627,9 @@
             "primary_code": "es",
             "subcode": "ES",
             "name": "Spanish, Spain; Castilian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "es-MX",
@@ -513,7 +637,9 @@
             "primary_code": "es",
             "subcode": "MX",
             "name": "Spanish, Mexico",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "es-NI",
@@ -521,7 +647,9 @@
             "primary_code": "es",
             "subcode": "NI",
             "name": "Spanish, Nicaragua",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "et",
@@ -529,7 +657,9 @@
             "primary_code": "et",
             "subcode": null,
             "name": "Estonian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "eu",
@@ -537,7 +667,9 @@
             "primary_code": "eu",
             "subcode": null,
             "name": "Basque",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "fa",
@@ -545,7 +677,9 @@
             "primary_code": "fa",
             "subcode": null,
             "name": "Persian",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ff",
@@ -553,7 +687,9 @@
             "primary_code": "ff",
             "subcode": null,
             "name": "Fula; Fulah; Pulaar; Pular",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "fi",
@@ -561,7 +697,9 @@
             "primary_code": "fi",
             "subcode": null,
             "name": "Finnish",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "fil",
@@ -569,7 +707,9 @@
             "primary_code": "fil",
             "subcode": null,
             "name": "Filipino",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "fj",
@@ -577,7 +717,9 @@
             "primary_code": "fj",
             "subcode": null,
             "name": "Fijian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "fo",
@@ -585,7 +727,9 @@
             "primary_code": "fo",
             "subcode": null,
             "name": "Faroese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "fr",
@@ -593,7 +737,9 @@
             "primary_code": "fr",
             "subcode": null,
             "name": "French",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "fr-CA",
@@ -601,7 +747,9 @@
             "primary_code": "fr",
             "subcode": "CA",
             "name": "French, Canada",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ful",
@@ -609,7 +757,9 @@
             "primary_code": "ful",
             "subcode": null,
             "name": "Fula; Fulah",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "fuv",
@@ -617,7 +767,9 @@
             "primary_code": "fuv",
             "subcode": null,
             "name": "Fulfulde Mbororo; Fulfulde Mbororoore",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "fy",
@@ -625,7 +777,9 @@
             "primary_code": "fy",
             "subcode": null,
             "name": "Western Frisian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "fy-NL",
@@ -633,7 +787,9 @@
             "primary_code": "fy",
             "subcode": "NL",
             "name": "Frisian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ga",
@@ -641,7 +797,9 @@
             "primary_code": "ga",
             "subcode": null,
             "name": "Irish",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "gd",
@@ -649,7 +807,9 @@
             "primary_code": "gd",
             "subcode": null,
             "name": "Scottish Gaelic; Gaelic",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "gl",
@@ -657,7 +817,9 @@
             "primary_code": "gl",
             "subcode": null,
             "name": "Galician",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "gn",
@@ -665,7 +827,9 @@
             "primary_code": "gn",
             "subcode": null,
             "name": "Guaraní",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "gu",
@@ -673,7 +837,9 @@
             "primary_code": "gu",
             "subcode": null,
             "name": "Gujarati",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "guz",
@@ -681,7 +847,9 @@
             "primary_code": "guz",
             "subcode": null,
             "name": "Gusii",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "gv",
@@ -689,7 +857,9 @@
             "primary_code": "gv",
             "subcode": null,
             "name": "Manx",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ha",
@@ -697,7 +867,9 @@
             "primary_code": "ha",
             "subcode": null,
             "name": "Hausa",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "hau",
@@ -705,7 +877,9 @@
             "primary_code": "hau",
             "subcode": null,
             "name": "Hausa",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "hdy",
@@ -713,7 +887,9 @@
             "primary_code": "hdy",
             "subcode": null,
             "name": "Hadiyya; Hadiya; Adea; Adiya; Hadia",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "he",
@@ -721,7 +897,9 @@
             "primary_code": "he",
             "subcode": null,
             "name": "Hebrew (modern)",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "hi",
@@ -729,7 +907,9 @@
             "primary_code": "hi",
             "subcode": null,
             "name": "Hindi",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ho",
@@ -737,7 +917,9 @@
             "primary_code": "ho",
             "subcode": null,
             "name": "Hiri Motu",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "hr",
@@ -745,7 +927,9 @@
             "primary_code": "hr",
             "subcode": null,
             "name": "Croatian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "hrx",
@@ -753,7 +937,9 @@
             "primary_code": "hrx",
             "subcode": null,
             "name": "Hunsrik",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ht",
@@ -761,7 +947,9 @@
             "primary_code": "ht",
             "subcode": null,
             "name": "Haitian; Haitian Creole",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "hu",
@@ -769,7 +957,9 @@
             "primary_code": "hu",
             "subcode": null,
             "name": "Hungarian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "hy",
@@ -777,7 +967,9 @@
             "primary_code": "hy",
             "subcode": null,
             "name": "Armenian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "hz",
@@ -785,7 +977,9 @@
             "primary_code": "hz",
             "subcode": null,
             "name": "Herero",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ia",
@@ -793,7 +987,9 @@
             "primary_code": "ia",
             "subcode": null,
             "name": "Interlingua",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ibo",
@@ -801,7 +997,9 @@
             "primary_code": "ibo",
             "subcode": null,
             "name": "Igbo",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "id",
@@ -809,7 +1007,9 @@
             "primary_code": "id",
             "subcode": null,
             "name": "Indonesian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ie",
@@ -817,7 +1017,9 @@
             "primary_code": "ie",
             "subcode": null,
             "name": "Interlingue",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ig",
@@ -825,7 +1027,9 @@
             "primary_code": "ig",
             "subcode": null,
             "name": "Igbo",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ii",
@@ -833,7 +1037,9 @@
             "primary_code": "ii",
             "subcode": null,
             "name": "Nuosu",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ik",
@@ -841,7 +1047,9 @@
             "primary_code": "ik",
             "subcode": null,
             "name": "Inupiaq",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "io",
@@ -849,7 +1057,9 @@
             "primary_code": "io",
             "subcode": null,
             "name": "Ido",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "is",
@@ -857,7 +1067,9 @@
             "primary_code": "is",
             "subcode": null,
             "name": "Icelandic",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "it",
@@ -865,7 +1077,9 @@
             "primary_code": "it",
             "subcode": null,
             "name": "Italian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "iu",
@@ -873,7 +1087,9 @@
             "primary_code": "iu",
             "subcode": null,
             "name": "Inuktitut",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ja",
@@ -881,7 +1097,9 @@
             "primary_code": "ja",
             "subcode": null,
             "name": "Japanese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "jv",
@@ -889,7 +1107,9 @@
             "primary_code": "jv",
             "subcode": null,
             "name": "Javanese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ka",
@@ -897,7 +1117,9 @@
             "primary_code": "ka",
             "subcode": null,
             "name": "Georgian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "kak",
@@ -905,7 +1127,9 @@
             "primary_code": "kak",
             "subcode": null,
             "name": "Kalanguya",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "kam",
@@ -913,7 +1137,9 @@
             "primary_code": "kam",
             "subcode": null,
             "name": "Kamba (Kenya)",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "kg",
@@ -921,7 +1147,9 @@
             "primary_code": "kg",
             "subcode": null,
             "name": "Kongo",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ki",
@@ -929,7 +1157,9 @@
             "primary_code": "ki",
             "subcode": null,
             "name": "Kikuyu; Gikuyu",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "kik",
@@ -937,7 +1167,9 @@
             "primary_code": "kik",
             "subcode": null,
             "name": "Kikuyu",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "kj",
@@ -945,7 +1177,9 @@
             "primary_code": "kj",
             "subcode": null,
             "name": "Kwanyama; Kuanyama",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "kk",
@@ -953,7 +1187,9 @@
             "primary_code": "kk",
             "subcode": null,
             "name": "Kazakh",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "kl",
@@ -961,7 +1197,9 @@
             "primary_code": "kl",
             "subcode": null,
             "name": "Kalaallisut, Greenlandic",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "km",
@@ -969,7 +1207,9 @@
             "primary_code": "km",
             "subcode": null,
             "name": "Khmer",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "kn",
@@ -977,7 +1217,9 @@
             "primary_code": "kn",
             "subcode": null,
             "name": "Kannada",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ko",
@@ -985,7 +1227,9 @@
             "primary_code": "ko",
             "subcode": null,
             "name": "Korean",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "kon",
@@ -993,7 +1237,9 @@
             "primary_code": "kon",
             "subcode": null,
             "name": "Kongo",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "kr",
@@ -1001,7 +1247,9 @@
             "primary_code": "kr",
             "subcode": null,
             "name": "Kanuri",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ks",
@@ -1009,7 +1257,9 @@
             "primary_code": "ks",
             "subcode": null,
             "name": "Kashmiri",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ku",
@@ -1017,7 +1267,9 @@
             "primary_code": "ku",
             "subcode": null,
             "name": "Kurdish",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "kv",
@@ -1025,7 +1277,9 @@
             "primary_code": "kv",
             "subcode": null,
             "name": "Komi",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "kw",
@@ -1033,7 +1287,9 @@
             "primary_code": "kw",
             "subcode": null,
             "name": "Cornish",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ky",
@@ -1041,7 +1297,9 @@
             "primary_code": "ky",
             "subcode": null,
             "name": "Kirghiz; Kyrgyz",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "la",
@@ -1049,7 +1307,9 @@
             "primary_code": "la",
             "subcode": null,
             "name": "Latin",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "lb",
@@ -1057,7 +1317,9 @@
             "primary_code": "lb",
             "subcode": null,
             "name": "Luxembourgish; Letzeburgesch",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "lg",
@@ -1065,7 +1327,9 @@
             "primary_code": "lg",
             "subcode": null,
             "name": "Luganda",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "li",
@@ -1073,7 +1337,9 @@
             "primary_code": "li",
             "subcode": null,
             "name": "Limburgish; Limburgan; Limburger",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "lin",
@@ -1081,7 +1347,9 @@
             "primary_code": "lin",
             "subcode": null,
             "name": "Lingala",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "lkt",
@@ -1089,7 +1357,9 @@
             "primary_code": "lkt",
             "subcode": null,
             "name": "Lakhota; Lakotiyapi; Teton",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ln",
@@ -1097,7 +1367,9 @@
             "primary_code": "ln",
             "subcode": null,
             "name": "Lingala",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "lo",
@@ -1105,7 +1377,9 @@
             "primary_code": "lo",
             "subcode": null,
             "name": "Lao",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "lt",
@@ -1113,7 +1387,9 @@
             "primary_code": "lt",
             "subcode": null,
             "name": "Lithuanian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "lu",
@@ -1121,7 +1397,9 @@
             "primary_code": "lu",
             "subcode": null,
             "name": "Luba-Katanga",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "lua",
@@ -1129,7 +1407,9 @@
             "primary_code": "lua",
             "subcode": null,
             "name": "Luba-Kasai",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "lv",
@@ -1137,7 +1417,9 @@
             "primary_code": "lv",
             "subcode": null,
             "name": "Latvian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "lwg",
@@ -1145,7 +1427,9 @@
             "primary_code": "lwg",
             "subcode": null,
             "name": "Oluwanga; Oluhanga; Hanga; Kawanga",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "lws",
@@ -1153,7 +1437,9 @@
             "primary_code": "lws",
             "subcode": null,
             "name": "Malawian Sign Language",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "mai",
@@ -1161,7 +1447,9 @@
             "primary_code": "mai",
             "subcode": null,
             "name": "Maithili",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "mg",
@@ -1169,7 +1457,9 @@
             "primary_code": "mg",
             "subcode": null,
             "name": "Malagasy",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "mh",
@@ -1177,7 +1467,9 @@
             "primary_code": "mh",
             "subcode": null,
             "name": "Marshallese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "mi",
@@ -1185,7 +1477,9 @@
             "primary_code": "mi",
             "subcode": null,
             "name": "Māori",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "mk",
@@ -1193,7 +1487,9 @@
             "primary_code": "mk",
             "subcode": null,
             "name": "Macedonian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ml",
@@ -1201,7 +1497,9 @@
             "primary_code": "ml",
             "subcode": null,
             "name": "Malayalam",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "mlg",
@@ -1209,7 +1507,9 @@
             "primary_code": "mlg",
             "subcode": null,
             "name": "Malagasy",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "mn",
@@ -1217,7 +1517,9 @@
             "primary_code": "mn",
             "subcode": null,
             "name": "Mongolian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "mr",
@@ -1225,7 +1527,9 @@
             "primary_code": "mr",
             "subcode": null,
             "name": "Marathi (Marāṭhī)",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ms",
@@ -1233,7 +1537,9 @@
             "primary_code": "ms",
             "subcode": null,
             "name": "Malay",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "mt",
@@ -1241,7 +1547,9 @@
             "primary_code": "mt",
             "subcode": null,
             "name": "Maltese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "mul",
@@ -1249,7 +1557,9 @@
             "primary_code": "mul",
             "subcode": null,
             "name": "Multiple languages",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "mwr",
@@ -1257,7 +1567,9 @@
             "primary_code": "mwr",
             "subcode": null,
             "name": "Marwari; Marwadi",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "my",
@@ -1265,7 +1577,9 @@
             "primary_code": "my",
             "subcode": null,
             "name": "Burmese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "myk",
@@ -1273,7 +1587,9 @@
             "primary_code": "myk",
             "subcode": null,
             "name": "Mamara Senoufo",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "myx",
@@ -1281,7 +1597,9 @@
             "primary_code": "myx",
             "subcode": null,
             "name": "Masaaba; Bagisu",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "na",
@@ -1289,7 +1607,9 @@
             "primary_code": "na",
             "subcode": null,
             "name": "Nauru",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "nb",
@@ -1297,7 +1617,9 @@
             "primary_code": "nb",
             "subcode": null,
             "name": "Norwegian Bokmål",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "nd",
@@ -1305,7 +1627,9 @@
             "primary_code": "nd",
             "subcode": null,
             "name": "North Ndebele",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ne",
@@ -1313,7 +1637,9 @@
             "primary_code": "ne",
             "subcode": null,
             "name": "Nepali",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ne-NP",
@@ -1321,7 +1647,9 @@
             "primary_code": "ne",
             "subcode": "NP",
             "name": "Nepali",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "new",
@@ -1329,7 +1657,9 @@
             "primary_code": "new",
             "subcode": null,
             "name": "Newari",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ng",
@@ -1337,7 +1667,9 @@
             "primary_code": "ng",
             "subcode": null,
             "name": "Ndonga",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "nl",
@@ -1345,7 +1677,9 @@
             "primary_code": "nl",
             "subcode": null,
             "name": "Dutch",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "nn",
@@ -1353,7 +1687,9 @@
             "primary_code": "nn",
             "subcode": null,
             "name": "Norwegian Nynorsk",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "no",
@@ -1361,7 +1697,9 @@
             "primary_code": "no",
             "subcode": null,
             "name": "Norwegian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "nr",
@@ -1369,7 +1707,9 @@
             "primary_code": "nr",
             "subcode": null,
             "name": "South Ndebele",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "nso",
@@ -1377,7 +1717,9 @@
             "primary_code": "nso",
             "subcode": null,
             "name": "Northern Sotho",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "nsp",
@@ -1385,7 +1727,9 @@
             "primary_code": "nsp",
             "subcode": null,
             "name": "Nepalese Sign Language",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "nv",
@@ -1393,7 +1737,9 @@
             "primary_code": "nv",
             "subcode": null,
             "name": "Navajo; Navaho",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ny",
@@ -1401,7 +1747,9 @@
             "primary_code": "ny",
             "subcode": null,
             "name": "Chichewa; Chewa; Nyanja",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "nya",
@@ -1409,7 +1757,9 @@
             "primary_code": "nya",
             "subcode": null,
             "name": "Chichewa",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "nyn",
@@ -1417,7 +1767,9 @@
             "primary_code": "nyn",
             "subcode": null,
             "name": "Nyankore; Nkole; Nyankole",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "oc",
@@ -1425,7 +1777,9 @@
             "primary_code": "oc",
             "subcode": null,
             "name": "Occitan",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "oj",
@@ -1433,7 +1787,9 @@
             "primary_code": "oj",
             "subcode": null,
             "name": "Ojibwe; Ojibwa",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "oji",
@@ -1441,7 +1797,9 @@
             "primary_code": "oji",
             "subcode": null,
             "name": "Ojibwe",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "om",
@@ -1449,7 +1807,9 @@
             "primary_code": "om",
             "subcode": null,
             "name": "Oromo",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "or",
@@ -1457,7 +1817,9 @@
             "primary_code": "or",
             "subcode": null,
             "name": "Oriya",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "os",
@@ -1465,7 +1827,9 @@
             "primary_code": "os",
             "subcode": null,
             "name": "Ossetian; Ossetic",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "pa",
@@ -1473,7 +1837,9 @@
             "primary_code": "pa",
             "subcode": null,
             "name": "Panjabi; Punjabi",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "pbt",
@@ -1481,7 +1847,9 @@
             "primary_code": "pbt",
             "subcode": null,
             "name": "Southern Pashto",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "pbu",
@@ -1489,7 +1857,9 @@
             "primary_code": "pbu",
             "subcode": null,
             "name": "Northern Pashto",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "pgz",
@@ -1497,7 +1867,9 @@
             "primary_code": "pgz",
             "subcode": null,
             "name": "Papua New Guinean Sign Language",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "pi",
@@ -1505,7 +1877,9 @@
             "primary_code": "pi",
             "subcode": null,
             "name": "Pāli",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "pl",
@@ -1513,7 +1887,9 @@
             "primary_code": "pl",
             "subcode": null,
             "name": "Polish",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "pms",
@@ -1521,7 +1897,9 @@
             "primary_code": "pms",
             "subcode": null,
             "name": "Piedmontese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "pnb",
@@ -1529,7 +1907,9 @@
             "primary_code": "pnb",
             "subcode": null,
             "name": "Punjabi",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "prs",
@@ -1537,7 +1917,9 @@
             "primary_code": "prs",
             "subcode": null,
             "name": "Dari",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ps",
@@ -1545,7 +1927,9 @@
             "primary_code": "ps",
             "subcode": null,
             "name": "Pashto; Pushto",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "pt",
@@ -1553,7 +1937,9 @@
             "primary_code": "pt",
             "subcode": null,
             "name": "Portuguese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "pt-BR",
@@ -1561,7 +1947,9 @@
             "primary_code": "pt",
             "subcode": "BR",
             "name": "Portuguese, Brazil",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "pt-PT",
@@ -1569,7 +1957,9 @@
             "primary_code": "pt",
             "subcode": "PT",
             "name": "Portuguese, Portugal",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "qu",
@@ -1577,7 +1967,9 @@
             "primary_code": "qu",
             "subcode": null,
             "name": "Quechua",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "que",
@@ -1585,7 +1977,9 @@
             "primary_code": "que",
             "subcode": null,
             "name": "Quechua",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "rm",
@@ -1593,7 +1987,9 @@
             "primary_code": "rm",
             "subcode": null,
             "name": "Romansh",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "rn",
@@ -1601,7 +1997,9 @@
             "primary_code": "rn",
             "subcode": null,
             "name": "Kirundi",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ro",
@@ -1609,7 +2007,9 @@
             "primary_code": "ro",
             "subcode": null,
             "name": "Romanian; Moldavian; Moldovan",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "rsn",
@@ -1617,7 +2017,9 @@
             "primary_code": "rsn",
             "subcode": null,
             "name": "Rwandan Sign Language",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ru",
@@ -1625,7 +2027,9 @@
             "primary_code": "ru",
             "subcode": null,
             "name": "Russian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "rue",
@@ -1633,7 +2037,9 @@
             "primary_code": "rue",
             "subcode": null,
             "name": "Rusyn",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "rw",
@@ -1641,7 +2047,9 @@
             "primary_code": "rw",
             "subcode": null,
             "name": "Kinyarwanda",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sa",
@@ -1649,7 +2057,9 @@
             "primary_code": "sa",
             "subcode": null,
             "name": "Sanskrit (Saṁskṛta)",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sc",
@@ -1657,7 +2067,9 @@
             "primary_code": "sc",
             "subcode": null,
             "name": "Sardinian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sco",
@@ -1665,7 +2077,9 @@
             "primary_code": "sco",
             "subcode": null,
             "name": "Scots",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sd",
@@ -1673,7 +2087,9 @@
             "primary_code": "sd",
             "subcode": null,
             "name": "Sindhi",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "se",
@@ -1681,7 +2097,9 @@
             "primary_code": "se",
             "subcode": null,
             "name": "Northern Sami",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sg",
@@ -1689,7 +2107,9 @@
             "primary_code": "sg",
             "subcode": null,
             "name": "Sango",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "si",
@@ -1697,7 +2117,9 @@
             "primary_code": "si",
             "subcode": null,
             "name": "Sinhala; Sinhalese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sid",
@@ -1705,7 +2127,9 @@
             "primary_code": "sid",
             "subcode": null,
             "name": "Sidamo; Sidaamu afii; Sidaama; Sidama",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sk",
@@ -1713,7 +2137,9 @@
             "primary_code": "sk",
             "subcode": null,
             "name": "Slovak",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sl",
@@ -1721,7 +2147,9 @@
             "primary_code": "sl",
             "subcode": null,
             "name": "Slovene",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sm",
@@ -1729,7 +2157,9 @@
             "primary_code": "sm",
             "subcode": null,
             "name": "Samoan",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sn",
@@ -1737,7 +2167,9 @@
             "primary_code": "sn",
             "subcode": null,
             "name": "Shona",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sna",
@@ -1745,7 +2177,9 @@
             "primary_code": "sna",
             "subcode": null,
             "name": "Shona",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "snk",
@@ -1753,7 +2187,9 @@
             "primary_code": "snk",
             "subcode": null,
             "name": "Soninke",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "so",
@@ -1761,7 +2197,9 @@
             "primary_code": "so",
             "subcode": null,
             "name": "Somali",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "som",
@@ -1769,7 +2207,9 @@
             "primary_code": "som",
             "subcode": null,
             "name": "Somali",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sot",
@@ -1777,7 +2217,9 @@
             "primary_code": "sot",
             "subcode": null,
             "name": "Southern Sotho",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sq",
@@ -1785,7 +2227,9 @@
             "primary_code": "sq",
             "subcode": null,
             "name": "Albanian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sr",
@@ -1793,7 +2237,9 @@
             "primary_code": "sr",
             "subcode": null,
             "name": "Serbian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sr-CS",
@@ -1801,7 +2247,9 @@
             "primary_code": "sr",
             "subcode": "CS",
             "name": "Serbian, Cyrillic",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sr-LATN",
@@ -1809,7 +2257,9 @@
             "primary_code": "sr",
             "subcode": "LATN",
             "name": "Serbian, Latin",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "srr",
@@ -1817,7 +2267,9 @@
             "primary_code": "srr",
             "subcode": null,
             "name": "Serer",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ss",
@@ -1825,7 +2277,9 @@
             "primary_code": "ss",
             "subcode": null,
             "name": "Swati",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "st",
@@ -1833,7 +2287,9 @@
             "primary_code": "st",
             "subcode": null,
             "name": "Southern Sotho",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "su",
@@ -1841,7 +2297,9 @@
             "primary_code": "su",
             "subcode": null,
             "name": "Sundanese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sv",
@@ -1849,7 +2307,9 @@
             "primary_code": "sv",
             "subcode": null,
             "name": "Swedish",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sv-FI",
@@ -1857,7 +2317,9 @@
             "primary_code": "sv",
             "subcode": "FI",
             "name": "Swedish",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sv-SE",
@@ -1865,7 +2327,9 @@
             "primary_code": "sv",
             "subcode": "SE",
             "name": "Swedish",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "sw",
@@ -1873,7 +2337,9 @@
             "primary_code": "sw",
             "subcode": null,
             "name": "Swahili",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "swa",
@@ -1881,7 +2347,9 @@
             "primary_code": "swa",
             "subcode": null,
             "name": "Swahili",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ta",
@@ -1889,7 +2357,9 @@
             "primary_code": "ta",
             "subcode": null,
             "name": "Tamil",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "taj",
@@ -1897,7 +2367,9 @@
             "primary_code": "taj",
             "subcode": null,
             "name": "Eastern Tamang",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "te",
@@ -1905,7 +2377,9 @@
             "primary_code": "te",
             "subcode": null,
             "name": "Telugu",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "tg",
@@ -1913,7 +2387,9 @@
             "primary_code": "tg",
             "subcode": null,
             "name": "Tajik",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "th",
@@ -1921,7 +2397,9 @@
             "primary_code": "th",
             "subcode": null,
             "name": "Thai",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "thl",
@@ -1929,7 +2407,9 @@
             "primary_code": "thl",
             "subcode": null,
             "name": "Dangaura Tharu",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ti",
@@ -1937,7 +2417,9 @@
             "primary_code": "ti",
             "subcode": null,
             "name": "Tigrinya",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "tir",
@@ -1945,7 +2427,9 @@
             "primary_code": "tir",
             "subcode": null,
             "name": "Tigrinya",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "tk",
@@ -1953,7 +2437,9 @@
             "primary_code": "tk",
             "subcode": null,
             "name": "Turkmen",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "tl",
@@ -1961,7 +2447,9 @@
             "primary_code": "tl",
             "subcode": null,
             "name": "Tagalog",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "tn",
@@ -1969,7 +2457,9 @@
             "primary_code": "tn",
             "subcode": null,
             "name": "Tswana",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "to",
@@ -1977,7 +2467,9 @@
             "primary_code": "to",
             "subcode": null,
             "name": "Tonga (Tonga Islands)",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "tpi",
@@ -1985,7 +2477,9 @@
             "primary_code": "tpi",
             "subcode": null,
             "name": "Tok Pisin",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "tr",
@@ -1993,7 +2487,9 @@
             "primary_code": "tr",
             "subcode": null,
             "name": "Turkish",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ts",
@@ -2001,7 +2497,9 @@
             "primary_code": "ts",
             "subcode": null,
             "name": "Tsonga",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "tsn",
@@ -2009,7 +2507,9 @@
             "primary_code": "tsn",
             "subcode": null,
             "name": "Tswana",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "tt",
@@ -2017,7 +2517,9 @@
             "primary_code": "tt",
             "subcode": null,
             "name": "Tatar",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "tum",
@@ -2025,7 +2527,9 @@
             "primary_code": "tum",
             "subcode": null,
             "name": "Tumbuka",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "tuv",
@@ -2033,7 +2537,9 @@
             "primary_code": "tuv",
             "subcode": null,
             "name": "Turkana; Turkwana; Buma; Bume",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "tw",
@@ -2041,7 +2547,9 @@
             "primary_code": "tw",
             "subcode": null,
             "name": "Twi",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ty",
@@ -2049,7 +2557,9 @@
             "primary_code": "ty",
             "subcode": null,
             "name": "Tahitian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ug",
@@ -2057,7 +2567,9 @@
             "primary_code": "ug",
             "subcode": null,
             "name": "Uighur; Uyghur",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "uk",
@@ -2065,7 +2577,9 @@
             "primary_code": "uk",
             "subcode": null,
             "name": "Ukrainian",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "und",
@@ -2073,7 +2587,9 @@
             "primary_code": "und",
             "subcode": null,
             "name": "Undetermined",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ur",
@@ -2081,7 +2597,9 @@
             "primary_code": "ur",
             "subcode": null,
             "name": "Urdu",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ur-PK",
@@ -2089,7 +2607,9 @@
             "primary_code": "ur",
             "subcode": "PK",
             "name": "Urdu",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "uz",
@@ -2097,7 +2617,9 @@
             "primary_code": "uz",
             "subcode": null,
             "name": "Uzbek",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "ve",
@@ -2105,7 +2627,9 @@
             "primary_code": "ve",
             "subcode": null,
             "name": "Venda",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "vi",
@@ -2113,7 +2637,9 @@
             "primary_code": "vi",
             "subcode": null,
             "name": "Vietnamese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "vo",
@@ -2121,7 +2647,9 @@
             "primary_code": "vo",
             "subcode": null,
             "name": "Volapük",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "wa",
@@ -2129,7 +2657,9 @@
             "primary_code": "wa",
             "subcode": null,
             "name": "Walloon",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "wal",
@@ -2137,7 +2667,9 @@
             "primary_code": "wal",
             "subcode": null,
             "name": "Wolaytta; Borodda; Uba; Ometo",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "wo",
@@ -2145,7 +2677,9 @@
             "primary_code": "wo",
             "subcode": null,
             "name": "Wolof",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "wol",
@@ -2153,7 +2687,9 @@
             "primary_code": "wol",
             "subcode": null,
             "name": "Wolof",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "xh",
@@ -2161,7 +2697,9 @@
             "primary_code": "xh",
             "subcode": null,
             "name": "Xhosa",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "xho",
@@ -2169,7 +2707,9 @@
             "primary_code": "xho",
             "subcode": null,
             "name": "Xhosa",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "xki",
@@ -2177,7 +2717,9 @@
             "primary_code": "xki",
             "subcode": null,
             "name": "Kenyan Sign Language",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "xog",
@@ -2185,7 +2727,9 @@
             "primary_code": "xog",
             "subcode": null,
             "name": "Soga",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "yao",
@@ -2193,7 +2737,9 @@
             "primary_code": "yao",
             "subcode": null,
             "name": "Yao",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "yi",
@@ -2201,7 +2747,9 @@
             "primary_code": "yi",
             "subcode": null,
             "name": "Yiddish",
-            "text_direction": "rtl"
+            "text_direction": "rtl",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "yo",
@@ -2209,7 +2757,9 @@
             "primary_code": "yo",
             "subcode": null,
             "name": "Yoruba",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "yor",
@@ -2217,7 +2767,9 @@
             "primary_code": "yor",
             "subcode": null,
             "name": "Yoruba",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "za",
@@ -2225,7 +2777,9 @@
             "primary_code": "za",
             "subcode": null,
             "name": "Zhuang; Chuang",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "zh",
@@ -2233,7 +2787,9 @@
             "primary_code": "zh",
             "subcode": null,
             "name": "Chinese",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "zh-CN",
@@ -2241,7 +2797,9 @@
             "primary_code": "zh",
             "subcode": "CN",
             "name": "Chinese (China)",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "zh-Hans",
@@ -2249,7 +2807,9 @@
             "primary_code": "zh",
             "subcode": "Hans",
             "name": "Chinese (Simplified)",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "zh-Hans-CN",
@@ -2257,7 +2817,9 @@
             "primary_code": "zh",
             "subcode": "Hans-CN",
             "name": "Chinese (Simplified, China)",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "zh-Hans-TW",
@@ -2265,7 +2827,9 @@
             "primary_code": "zh",
             "subcode": "Hans-TW",
             "name": "Chinese (Simplified, Taiwan)",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "zh-Hant",
@@ -2273,7 +2837,9 @@
             "primary_code": "zh",
             "subcode": "Hant",
             "name": "Chinese (Traditional)",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "zh-Hant-CN",
@@ -2281,7 +2847,9 @@
             "primary_code": "zh",
             "subcode": "Hant-CN",
             "name": "Chinese (Traditional, China)",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "zh-Hant-TW",
@@ -2289,7 +2857,9 @@
             "primary_code": "zh",
             "subcode": "Hant-TW",
             "name": "Chinese (Traditional, Taiwan)",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "zh-TW",
@@ -2297,7 +2867,9 @@
             "primary_code": "zh",
             "subcode": "TW",
             "name": "Chinese, Taiwan",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         },
         {
             "id": "zul",
@@ -2305,7 +2877,9 @@
             "primary_code": "zul",
             "subcode": null,
             "name": "Zulu",
-            "text_direction": "ltr"
+            "text_direction": "ltr",
+            "alt_names": [],
+            "alt_native_names": []
         }
     ]
 }
