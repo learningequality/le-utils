@@ -467,6 +467,7 @@ LANGUAGELIST = [
     Language(native_name="தமிழ்", primary_code="ta", subcode=None, name="Tamil", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="Eastern Tamang", primary_code="taj", subcode=None, name="Eastern Tamang", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="తెలుగు", primary_code="te", subcode=None, name="Telugu", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Tetun", primary_code="tet", subcode=None, name="Tetun", text_direction="ltr", alt_names=["Tetum"], alt_native_names=[]),
     Language(
         native_name="тоҷикӣ", primary_code="tg", subcode=None, name="Tajik", text_direction="ltr", alt_names=[], alt_native_names=["toğikī", "تاجیکی\u200e"]
     ),

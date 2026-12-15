@@ -13120,6 +13120,50 @@
           "fields": [
             [
               "native_name",
+              "Tetun"
+            ],
+            [
+              "primary_code",
+              "tet"
+            ],
+            [
+              "subcode",
+              null
+            ],
+            [
+              "name",
+              "Tetun"
+            ],
+            [
+              "text_direction",
+              "ltr"
+            ],
+            [
+              "alt_names",
+              {
+                "list": [
+                  "Tetum"
+                ]
+              }
+            ],
+            [
+              "alt_native_names",
+              {
+                "list": []
+              }
+            ]
+          ],
+          "namedtuple": "Language",
+          "properties": {
+            "code": "tet",
+            "first_native_name": "Tetun",
+            "id": "tet"
+          }
+        },
+        {
+          "fields": [
+            [
+              "native_name",
               "\u0442\u043e\u04b7\u0438\u043a\u04e3"
             ],
             [

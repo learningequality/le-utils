@@ -2547,6 +2547,18 @@
             "alt_native_names": []
         },
         {
+            "id": "tet",
+            "native_name": "Tetun",
+            "primary_code": "tet",
+            "subcode": null,
+            "name": "Tetun",
+            "text_direction": "ltr",
+            "alt_names": [
+                "Tetum"
+            ],
+            "alt_native_names": []
+        },
+        {
             "id": "tg",
             "native_name": "тоҷикӣ",
             "primary_code": "tg",

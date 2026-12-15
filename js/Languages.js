@@ -244,6 +244,7 @@ export const LANGUAGELIST = [
     { id: "ta", native_name: "\u0ba4\u0bae\u0bbf\u0bb4\u0bcd", primary_code: "ta", subcode: null, name: "Tamil", text_direction: "ltr", alt_names: [], alt_native_names: [] },
     { id: "taj", native_name: "Eastern Tamang", primary_code: "taj", subcode: null, name: "Eastern Tamang", text_direction: "ltr", alt_names: [], alt_native_names: [] },
     { id: "te", native_name: "\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41", primary_code: "te", subcode: null, name: "Telugu", text_direction: "ltr", alt_names: [], alt_native_names: [] },
+    { id: "tet", native_name: "Tetun", primary_code: "tet", subcode: null, name: "Tetun", text_direction: "ltr", alt_names: ["Tetum"], alt_native_names: [] },
     { id: "tg", native_name: "\u0442\u043e\u04b7\u0438\u043a\u04e3", primary_code: "tg", subcode: null, name: "Tajik", text_direction: "ltr", alt_names: [], alt_native_names: ["to\u011fik\u012b", "\u062a\u0627\u062c\u06cc\u06a9\u06cc\u200e"] },
     { id: "th", native_name: "\u0e44\u0e17\u0e22", primary_code: "th", subcode: null, name: "Thai", text_direction: "ltr", alt_names: [], alt_native_names: [] },
     { id: "thl", native_name: "Dangaura Tharu", primary_code: "thl", subcode: null, name: "Dangaura Tharu", text_direction: "ltr", alt_names: [], alt_native_names: [] },

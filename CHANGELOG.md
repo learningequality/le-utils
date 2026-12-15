@@ -34,6 +34,7 @@ Unreleased
   - `languages.getlang_by_native_name` no longer accepts `ie`'s former "Originally called Occidental; then Interlingue after WWII" or `sd`'s former "سنڌي، سندھی‎"; use "Interlingue", "Occidental", "سنڌي" or "سندھی‎"
   - `languages.getlang_by_native_name("Español (España)")` returns `es-ES`, not `es`
   - `languages.Language.first_native_name` equals `native_name`
+  - Added Tetun (`tet`)
 
 
 0.2.17 Apr 13, 2026
