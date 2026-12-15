@@ -48,6 +48,14 @@ def test_known_codes():
     assert lang_obj.native_name == "isiZulu", "Wrong native_name"
 
 
+def test_alternative_names_are_split_into_lists():
+    lang_obj = languages.getlang("nv")
+    assert lang_obj.name == "Navajo"
+    assert lang_obj.alt_names == ["Navaho"]
+    assert lang_obj.native_name == "Diné bizaad"
+    assert lang_obj.alt_native_names == ["Dinékʼehǰí"]
+
+
 def test_unknown_code():
     lang_obj = languages.getlang("unknownd-code")
     assert lang_obj is None, "Unknown lang code returned non-None"
@@ -83,7 +91,8 @@ def test_known_names():
     lang_obj = languages.getlang_by_name("Scottish Gaelic; Gaelic")
     assert lang_obj is not None, "Scottish Gaelic; Gaelic not found"
     assert lang_obj.code == "gd", "Wrong internal repr. code"
-    assert lang_obj.name == "Scottish Gaelic; Gaelic", "Wrong name"
+    assert lang_obj.name == "Scottish Gaelic", "Wrong name"
+    assert lang_obj.alt_names == ["Gaelic"], "Wrong alt_names"
     assert lang_obj.native_name == "Gàidhlig", "Wrong native_name"
 
 
@@ -120,13 +129,15 @@ def test_list_like_language_names():
     lang_obj = languages.getlang_by_name("Scottish Gaelic")
     assert lang_obj is not None, "Scottish Gaelic; Gaelic not found"
     assert lang_obj.code == "gd", "Wrong internal repr. code"
-    assert lang_obj.name == "Scottish Gaelic; Gaelic", "Wrong name"
+    assert lang_obj.name == "Scottish Gaelic", "Wrong name"
+    assert lang_obj.alt_names == ["Gaelic"], "Wrong alt_names"
     assert lang_obj.native_name == "Gàidhlig", "Wrong native_name"
 
     lang_obj = languages.getlang_by_name("Gaelic")
     assert lang_obj is not None, "Scottish Gaelic; Gaelic not found"
     assert lang_obj.code == "gd", "Wrong internal repr. code"
-    assert lang_obj.name == "Scottish Gaelic; Gaelic", "Wrong name"
+    assert lang_obj.name == "Scottish Gaelic", "Wrong name"
+    assert lang_obj.alt_names == ["Gaelic"], "Wrong alt_names"
     assert lang_obj.native_name == "Gàidhlig", "Wrong native_name"
 
 
@@ -160,7 +171,8 @@ def test_known_native_names():
     lang_obj = languages.getlang_by_native_name("Gàidhlig")
     assert lang_obj is not None, "Scottish Gaelic; Gaelic not found"
     assert lang_obj.code == "gd", "Wrong internal repr. code"
-    assert lang_obj.name == "Scottish Gaelic; Gaelic", "Wrong name"
+    assert lang_obj.name == "Scottish Gaelic", "Wrong name"
+    assert lang_obj.alt_names == ["Gaelic"], "Wrong alt_names"
     assert lang_obj.native_name == "Gàidhlig", "Wrong native_name"
 
 
@@ -181,13 +193,15 @@ def test_language_native_names_with_modifier_in_bracket():
     assert lang_obj is not None, "Korean not found"
     assert lang_obj.code == "ko", "Wrong internal repr. code"
     assert lang_obj.name == "Korean", "Wrong name"
-    assert lang_obj.native_name == "한국어 (韓國語), 조선말 (朝鮮語)", "Wrong native_name"
+    assert lang_obj.native_name == "한국어 (韓國語)", "Wrong native_name"
+    assert lang_obj.alt_native_names == ["조선말 (朝鮮語)"], "Wrong alt_native_names"
     #
     lang_obj = languages.getlang_by_native_name("조선말")
     assert lang_obj is not None, "Korean not found"
     assert lang_obj.code == "ko", "Wrong internal repr. code"
     assert lang_obj.name == "Korean", "Wrong name"
-    assert lang_obj.native_name == "한국어 (韓國語), 조선말 (朝鮮語)", "Wrong native_name"
+    assert lang_obj.native_name == "한국어 (韓國語)", "Wrong native_name"
+    assert lang_obj.alt_native_names == ["조선말 (朝鮮語)"], "Wrong alt_native_names"
 
 
 def test_list_like_language_native_names():
@@ -195,13 +209,15 @@ def test_list_like_language_native_names():
     assert lang_obj is not None, "Inupiaq not found"
     assert lang_obj.code == "ik", "Wrong internal repr. code"
     assert lang_obj.name == "Inupiaq", "Wrong name"
-    assert lang_obj.native_name == "Iñupiaq, Iñupiatun", "Wrong native_name"
+    assert lang_obj.native_name == "Iñupiaq", "Wrong native_name"
+    assert lang_obj.alt_native_names == ["Iñupiatun"], "Wrong alt_native_names"
     #
     lang_obj = languages.getlang_by_native_name("Iñupiatun")
     assert lang_obj is not None, "Inupiaq not found"
     assert lang_obj.code == "ik", "Wrong internal repr. code"
     assert lang_obj.name == "Inupiaq", "Wrong name"
-    assert lang_obj.native_name == "Iñupiaq, Iñupiatun", "Wrong native_name"
+    assert lang_obj.native_name == "Iñupiaq", "Wrong native_name"
+    assert lang_obj.alt_native_names == ["Iñupiatun"], "Wrong alt_native_names"
 
 
 @pytest.fixture

@@ -10,7 +10,7 @@ LTR_LANGUAGE = "ltr"
 RTL_LANGUAGE = "rtl"
 
 
-class Language(namedtuple("Language", ["native_name", "primary_code", "subcode", "name", "text_direction"])):
+class Language(namedtuple("Language", ["native_name", "primary_code", "subcode", "name", "text_direction", "alt_names", "alt_native_names"])):
     @property
     def code(self):
         return self.primary_code + "-" + self.subcode if self.subcode else self.primary_code
@@ -21,310 +21,571 @@ class Language(namedtuple("Language", ["native_name", "primary_code", "subcode",
 
     @property
     def first_native_name(self):
-        return self.native_name.split(",")[0]
+        return self.native_name
 
 
 LANGUAGELIST = [
-    Language(native_name="Afaraf", primary_code="aa", subcode=None, name="Afar", text_direction="ltr"),
-    Language(native_name="аҧсуа", primary_code="ab", subcode=None, name="Abkhaz", text_direction="ltr"),
-    Language(native_name="Acholi", primary_code="ach", subcode=None, name="Acholi; Acooli; Akoli", text_direction="ltr"),
-    Language(native_name="avesta", primary_code="ae", subcode=None, name="Avestan", text_direction="ltr"),
-    Language(native_name="Afrikaans", primary_code="af", subcode=None, name="Afrikaans", text_direction="ltr"),
-    Language(native_name="Akan", primary_code="ak", subcode=None, name="Akan", text_direction="ltr"),
-    Language(native_name="Akan", primary_code="aka", subcode=None, name="Akan", text_direction="ltr"),
-    Language(native_name="አማርኛ", primary_code="am", subcode=None, name="Amharic", text_direction="ltr"),
-    Language(native_name="Aragonés", primary_code="an", subcode=None, name="Aragonese", text_direction="ltr"),
-    Language(native_name="العربية", primary_code="ar", subcode=None, name="Arabic", text_direction="rtl"),
-    Language(native_name="دزيرية", primary_code="arq", subcode=None, name="Algerian; Darja", text_direction="rtl"),
-    Language(native_name="অসমীয়া", primary_code="as", subcode=None, name="Assamese", text_direction="ltr"),
-    Language(native_name="авар мацӀ, магӀарул мацӀ", primary_code="av", subcode=None, name="Avaric", text_direction="ltr"),
-    Language(native_name="अवधी", primary_code="awa", subcode=None, name="Awadhi", text_direction="ltr"),
-    Language(native_name="aymar aru", primary_code="ay", subcode=None, name="Aymara", text_direction="ltr"),
-    Language(native_name="azərbaycan dili", primary_code="az", subcode=None, name="Azerbaijani", text_direction="ltr"),
-    Language(native_name="башҡорт теле", primary_code="ba", subcode=None, name="Bashkir", text_direction="ltr"),
-    Language(native_name="Southern Balochi", primary_code="bcc", subcode=None, name="Southern Balochi", text_direction="rtl"),
-    Language(native_name="Беларуская", primary_code="be", subcode=None, name="Belarusian", text_direction="ltr"),
+    Language(native_name="Afaraf", primary_code="aa", subcode=None, name="Afar", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="аҧсуа", primary_code="ab", subcode=None, name="Abkhaz", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Acholi", primary_code="ach", subcode=None, name="Acholi", text_direction="ltr", alt_names=["Acooli", "Akoli"], alt_native_names=[]),
+    Language(native_name="avesta", primary_code="ae", subcode=None, name="Avestan", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Afrikaans", primary_code="af", subcode=None, name="Afrikaans", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Akan", primary_code="ak", subcode=None, name="Akan", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Akan", primary_code="aka", subcode=None, name="Akan", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="አማርኛ", primary_code="am", subcode=None, name="Amharic", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Aragonés", primary_code="an", subcode=None, name="Aragonese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="العربية", primary_code="ar", subcode=None, name="Arabic", text_direction="rtl", alt_names=[], alt_native_names=[]),
+    Language(native_name="دزيرية", primary_code="arq", subcode=None, name="Algerian", text_direction="rtl", alt_names=["Darja"], alt_native_names=[]),
+    Language(native_name="অসমীয়া", primary_code="as", subcode=None, name="Assamese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="авар мацӀ", primary_code="av", subcode=None, name="Avaric", text_direction="ltr", alt_names=[], alt_native_names=["магӀарул мацӀ"]),
+    Language(native_name="अवधी", primary_code="awa", subcode=None, name="Awadhi", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="aymar aru", primary_code="ay", subcode=None, name="Aymara", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="azərbaycan dili", primary_code="az", subcode=None, name="Azerbaijani", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="башҡорт теле", primary_code="ba", subcode=None, name="Bashkir", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(
-        native_name="Taraškievica, тарашкевіца, Беларуская клясычны правапіс",
+        native_name="Southern Balochi", primary_code="bcc", subcode=None, name="Southern Balochi", text_direction="rtl", alt_names=[], alt_native_names=[]
+    ),
+    Language(native_name="Беларуская", primary_code="be", subcode=None, name="Belarusian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Taraškievica",
         primary_code="be",
         subcode="tarask",
         name="Belarusian, Classical Orthography",
         text_direction="ltr",
+        alt_names=[],
+        alt_native_names=["тарашкевіца", "Беларуская клясычны правапіс"],
     ),
-    Language(native_name="български език", primary_code="bg", subcode=None, name="Bulgarian", text_direction="ltr"),
-    Language(native_name="भोजपुरी", primary_code="bh", subcode=None, name="Bihari", text_direction="ltr"),
-    Language(native_name="भोजपुरी", primary_code="bho", subcode=None, name="Bhojpuri; Bajpuri; Bhojapuri", text_direction="ltr"),
-    Language(native_name="Bislama", primary_code="bi", subcode=None, name="Bislama", text_direction="ltr"),
-    Language(native_name="bamanankan", primary_code="bm", subcode=None, name="Bambara", text_direction="ltr"),
-    Language(native_name="Lame", primary_code="bma", subcode=None, name="Lame", text_direction="ltr"),
-    Language(native_name="বাংলা", primary_code="bn", subcode=None, name="Bengali", text_direction="ltr"),
-    Language(native_name="བོད་ཡིག", primary_code="bo", subcode=None, name="Tibetan Standard; Tibetan, Central", text_direction="ltr"),
-    Language(native_name="Bamako Sign Language", primary_code="bog", subcode=None, name="Bamako Sign Language", text_direction="ltr"),
-    Language(native_name="brezhoneg", primary_code="br", subcode=None, name="Breton", text_direction="ltr"),
-    Language(native_name="Brahui", primary_code="brh", subcode=None, name="Brahui", text_direction="rtl"),
-    Language(native_name="bosanski jezik", primary_code="bs", subcode=None, name="Bosnian", text_direction="ltr"),
-    Language(native_name="Buginese", primary_code="bug", subcode=None, name="Buginese", text_direction="ltr"),
-    Language(native_name="Bukusu", primary_code="bxk", subcode=None, name="Bukusu", text_direction="ltr"),
-    Language(native_name="Català", primary_code="ca", subcode=None, name="Catalan; Valencian", text_direction="ltr"),
-    Language(native_name="нохчийн мотт", primary_code="ce", subcode=None, name="Chechen", text_direction="ltr"),
-    Language(native_name="Cebuano", primary_code="ceb", subcode=None, name="Cebuano", text_direction="ltr"),
-    Language(native_name="Chamoru", primary_code="ch", subcode=None, name="Chamorro", text_direction="ltr"),
-    Language(native_name="Choctaw", primary_code="cho", subcode=None, name="Choctaw", text_direction="ltr"),
-    Language(native_name="corsu, lingua corsa", primary_code="co", subcode=None, name="Corsican", text_direction="ltr"),
-    Language(native_name="ᓀᐦᐃᔭᐍᐏᐣ", primary_code="cr", subcode=None, name="Cree", text_direction="ltr"),
-    Language(native_name="česky, čeština", primary_code="cs", subcode=None, name="Czech", text_direction="ltr"),
-    Language(native_name="Cambodian Sign Language", primary_code="csx", subcode=None, name="Cambodian Sign Language", text_direction="ltr"),
+    Language(native_name="български език", primary_code="bg", subcode=None, name="Bulgarian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="भोजपुरी", primary_code="bh", subcode=None, name="Bihari", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="भोजपुरी", primary_code="bho", subcode=None, name="Bhojpuri", text_direction="ltr", alt_names=["Bajpuri", "Bhojapuri"], alt_native_names=[]
+    ),
+    Language(native_name="Bislama", primary_code="bi", subcode=None, name="Bislama", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="bamanankan", primary_code="bm", subcode=None, name="Bambara", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Lame", primary_code="bma", subcode=None, name="Lame", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="বাংলা", primary_code="bn", subcode=None, name="Bengali", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="བོད་ཡིག", primary_code="bo", subcode=None, name="Tibetan Standard", text_direction="ltr", alt_names=["Tibetan, Central"], alt_native_names=[]
+    ),
+    Language(
+        native_name="Bamako Sign Language",
+        primary_code="bog",
+        subcode=None,
+        name="Bamako Sign Language",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=[],
+    ),
+    Language(native_name="brezhoneg", primary_code="br", subcode=None, name="Breton", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Brahui", primary_code="brh", subcode=None, name="Brahui", text_direction="rtl", alt_names=[], alt_native_names=[]),
+    Language(native_name="bosanski jezik", primary_code="bs", subcode=None, name="Bosnian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Buginese", primary_code="bug", subcode=None, name="Buginese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Bukusu", primary_code="bxk", subcode=None, name="Bukusu", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Català", primary_code="ca", subcode=None, name="Catalan", text_direction="ltr", alt_names=["Valencian"], alt_native_names=[]),
+    Language(native_name="нохчийн мотт", primary_code="ce", subcode=None, name="Chechen", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Cebuano", primary_code="ceb", subcode=None, name="Cebuano", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Chamoru", primary_code="ch", subcode=None, name="Chamorro", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Choctaw", primary_code="cho", subcode=None, name="Choctaw", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="corsu", primary_code="co", subcode=None, name="Corsican", text_direction="ltr", alt_names=[], alt_native_names=["lingua corsa"]),
+    Language(native_name="ᓀᐦᐃᔭᐍᐏᐣ", primary_code="cr", subcode=None, name="Cree", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="česky", primary_code="cs", subcode=None, name="Czech", text_direction="ltr", alt_names=[], alt_native_names=["čeština"]),
+    Language(
+        native_name="Cambodian Sign Language",
+        primary_code="csx",
+        subcode=None,
+        name="Cambodian Sign Language",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=[],
+    ),
     Language(
         native_name="ѩзыкъ словѣньскъ",
         primary_code="cu",
         subcode=None,
-        name="Old Church Slavonic; Church Slavic; Church Slavonic; Old Bulgarian; Old Slavonic",
+        name="Old Church Slavonic",
         text_direction="ltr",
+        alt_names=["Church Slavic", "Church Slavonic", "Old Bulgarian", "Old Slavonic"],
+        alt_native_names=[],
     ),
-    Language(native_name="чӑваш чӗлхи", primary_code="cv", subcode=None, name="Chuvash", text_direction="ltr"),
-    Language(native_name="Cymraeg", primary_code="cy", subcode=None, name="Welsh", text_direction="ltr"),
-    Language(native_name="Dansk", primary_code="da", subcode=None, name="Danish", text_direction="ltr"),
-    Language(native_name="Deutsch", primary_code="de", subcode=None, name="German", text_direction="ltr"),
-    Language(native_name="Dotyali", primary_code="dty", subcode=None, name="Dotyali", text_direction="ltr"),
-    Language(native_name="ދިވެހި", primary_code="dv", subcode=None, name="Divehi; Dhivehi; Maldivian", text_direction="rtl"),
-    Language(native_name="Eʋegbe", primary_code="ee", subcode=None, name="Ewe", text_direction="ltr"),
-    Language(native_name="Efik", primary_code="efi", subcode=None, name="Efik", text_direction="ltr"),
-    Language(native_name="Ελληνικά", primary_code="el", subcode=None, name="Greek, Modern", text_direction="ltr"),
-    Language(native_name="English", primary_code="en", subcode=None, name="English", text_direction="ltr"),
-    Language(native_name="British English", primary_code="en", subcode="GB", name="English, Britain", text_direction="ltr"),
-    Language(native_name="Argh! Pirates!", primary_code="en", subcode="PT", name="English, Pirate", text_direction="ltr"),
-    Language(native_name="Enga", primary_code="enq", subcode=None, name="Enga", text_direction="ltr"),
-    Language(native_name="Esperanto", primary_code="eo", subcode=None, name="Esperanto", text_direction="ltr"),
-    Language(native_name="Español", primary_code="es", subcode=None, name="Spanish", text_direction="ltr"),
-    Language(native_name="Español (Argentina)", primary_code="es", subcode="AR", name="Spanish, Argentina", text_direction="ltr"),
-    Language(native_name="Español (España), Castellano", primary_code="es", subcode="ES", name="Spanish, Spain; Castilian", text_direction="ltr"),
-    Language(native_name="Español (Mexico)", primary_code="es", subcode="MX", name="Spanish, Mexico", text_direction="ltr"),
-    Language(native_name="Español (Nicaragua)", primary_code="es", subcode="NI", name="Spanish, Nicaragua", text_direction="ltr"),
-    Language(native_name="eesti, eesti keel", primary_code="et", subcode=None, name="Estonian", text_direction="ltr"),
-    Language(native_name="euskara, euskera", primary_code="eu", subcode=None, name="Basque", text_direction="ltr"),
-    Language(native_name="فارسی", primary_code="fa", subcode=None, name="Persian", text_direction="rtl"),
-    Language(native_name="Fulfulde, Pulaar, Pular", primary_code="ff", subcode=None, name="Fula; Fulah; Pulaar; Pular", text_direction="ltr"),
-    Language(native_name="suomi, suomen kieli", primary_code="fi", subcode=None, name="Finnish", text_direction="ltr"),
-    Language(native_name="Pilipino", primary_code="fil", subcode=None, name="Filipino", text_direction="ltr"),
-    Language(native_name="vosa Vakaviti", primary_code="fj", subcode=None, name="Fijian", text_direction="ltr"),
-    Language(native_name="føroyskt", primary_code="fo", subcode=None, name="Faroese", text_direction="ltr"),
-    Language(native_name="Français, langue française", primary_code="fr", subcode=None, name="French", text_direction="ltr"),
-    Language(native_name="Français (Canada)", primary_code="fr", subcode="CA", name="French, Canada", text_direction="ltr"),
-    Language(native_name="Fulfulde", primary_code="ful", subcode=None, name="Fula; Fulah", text_direction="ltr"),
-    Language(native_name="Fulfulde", primary_code="fuv", subcode=None, name="Fulfulde Mbororo; Fulfulde Mbororoore", text_direction="ltr"),
-    Language(native_name="Frysk", primary_code="fy", subcode=None, name="Western Frisian", text_direction="ltr"),
-    Language(native_name="Frysk", primary_code="fy", subcode="NL", name="Frisian", text_direction="ltr"),
-    Language(native_name="Gaeilge", primary_code="ga", subcode=None, name="Irish", text_direction="ltr"),
-    Language(native_name="Gàidhlig", primary_code="gd", subcode=None, name="Scottish Gaelic; Gaelic", text_direction="ltr"),
-    Language(native_name="Galego", primary_code="gl", subcode=None, name="Galician", text_direction="ltr"),
-    Language(native_name="Avañeẽ", primary_code="gn", subcode=None, name="Guaraní", text_direction="ltr"),
-    Language(native_name="ગુજરાતી", primary_code="gu", subcode=None, name="Gujarati", text_direction="ltr"),
-    Language(native_name="Ekegusii", primary_code="guz", subcode=None, name="Gusii", text_direction="ltr"),
-    Language(native_name="Gaelg, Gailck", primary_code="gv", subcode=None, name="Manx", text_direction="ltr"),
-    Language(native_name="Hausa, هَوُسَ", primary_code="ha", subcode=None, name="Hausa", text_direction="ltr"),
-    Language(native_name="Hausa, هَوُسَ", primary_code="hau", subcode=None, name="Hausa", text_direction="ltr"),
-    Language(native_name="Hadiyyisa", primary_code="hdy", subcode=None, name="Hadiyya; Hadiya; Adea; Adiya; Hadia", text_direction="ltr"),
-    Language(native_name="עברית", primary_code="he", subcode=None, name="Hebrew (modern)", text_direction="rtl"),
-    Language(native_name="हिन्दी, हिंदी", primary_code="hi", subcode=None, name="Hindi", text_direction="ltr"),
-    Language(native_name="Hiri Motu", primary_code="ho", subcode=None, name="Hiri Motu", text_direction="ltr"),
-    Language(native_name="hrvatski", primary_code="hr", subcode=None, name="Croatian", text_direction="ltr"),
-    Language(native_name="Hunsrückisch, Hunsrück, Hunsriker", primary_code="hrx", subcode=None, name="Hunsrik", text_direction="ltr"),
-    Language(native_name="Kreyòl ayisyen", primary_code="ht", subcode=None, name="Haitian; Haitian Creole", text_direction="ltr"),
-    Language(native_name="Magyar", primary_code="hu", subcode=None, name="Hungarian", text_direction="ltr"),
-    Language(native_name="Հայերեն", primary_code="hy", subcode=None, name="Armenian", text_direction="ltr"),
-    Language(native_name="Otjiherero", primary_code="hz", subcode=None, name="Herero", text_direction="ltr"),
-    Language(native_name="Interlingua", primary_code="ia", subcode=None, name="Interlingua", text_direction="ltr"),
-    Language(native_name="Asụsụ Igbo", primary_code="ibo", subcode=None, name="Igbo", text_direction="ltr"),
-    Language(native_name="Bahasa Indonesia", primary_code="id", subcode=None, name="Indonesian", text_direction="ltr"),
+    Language(native_name="чӑваш чӗлхи", primary_code="cv", subcode=None, name="Chuvash", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Cymraeg", primary_code="cy", subcode=None, name="Welsh", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Dansk", primary_code="da", subcode=None, name="Danish", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Deutsch", primary_code="de", subcode=None, name="German", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Dotyali", primary_code="dty", subcode=None, name="Dotyali", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ދިވެހި", primary_code="dv", subcode=None, name="Divehi", text_direction="rtl", alt_names=["Dhivehi", "Maldivian"], alt_native_names=[]),
+    Language(native_name="Eʋegbe", primary_code="ee", subcode=None, name="Ewe", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Efik", primary_code="efi", subcode=None, name="Efik", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Ελληνικά", primary_code="el", subcode=None, name="Greek, Modern", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="English", primary_code="en", subcode=None, name="English", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="British English", primary_code="en", subcode="GB", name="English, Britain", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Argh! Pirates!", primary_code="en", subcode="PT", name="English, Pirate", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Enga", primary_code="enq", subcode=None, name="Enga", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Esperanto", primary_code="eo", subcode=None, name="Esperanto", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Español", primary_code="es", subcode=None, name="Spanish", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(
-        native_name="Originally called Occidental; then Interlingue after WWII", primary_code="ie", subcode=None, name="Interlingue", text_direction="ltr"
+        native_name="Español (Argentina)", primary_code="es", subcode="AR", name="Spanish, Argentina", text_direction="ltr", alt_names=[], alt_native_names=[]
     ),
-    Language(native_name="Asụsụ Igbo", primary_code="ig", subcode=None, name="Igbo", text_direction="ltr"),
-    Language(native_name="ꆈꌠ꒿ Nuosuhxop", primary_code="ii", subcode=None, name="Nuosu", text_direction="ltr"),
-    Language(native_name="Iñupiaq, Iñupiatun", primary_code="ik", subcode=None, name="Inupiaq", text_direction="ltr"),
-    Language(native_name="Ido", primary_code="io", subcode=None, name="Ido", text_direction="ltr"),
-    Language(native_name="Íslenska", primary_code="is", subcode=None, name="Icelandic", text_direction="ltr"),
-    Language(native_name="Italiano", primary_code="it", subcode=None, name="Italian", text_direction="ltr"),
-    Language(native_name="ᐃᓄᒃᑎᑐᑦ", primary_code="iu", subcode=None, name="Inuktitut", text_direction="ltr"),
-    Language(native_name="日本語 (にほんご／にっぽんご)", primary_code="ja", subcode=None, name="Japanese", text_direction="ltr"),
-    Language(native_name="basa Jawa", primary_code="jv", subcode=None, name="Javanese", text_direction="ltr"),
-    Language(native_name="ქართული", primary_code="ka", subcode=None, name="Georgian", text_direction="ltr"),
-    Language(native_name="Kalanguya", primary_code="kak", subcode=None, name="Kalanguya", text_direction="ltr"),
-    Language(native_name="Kikamba", primary_code="kam", subcode=None, name="Kamba (Kenya)", text_direction="ltr"),
-    Language(native_name="KiKongo", primary_code="kg", subcode=None, name="Kongo", text_direction="ltr"),
-    Language(native_name="Gĩkũyũ", primary_code="ki", subcode=None, name="Kikuyu; Gikuyu", text_direction="ltr"),
-    Language(native_name="Gĩkũyũ", primary_code="kik", subcode=None, name="Kikuyu", text_direction="ltr"),
-    Language(native_name="Kuanyama", primary_code="kj", subcode=None, name="Kwanyama; Kuanyama", text_direction="ltr"),
-    Language(native_name="Қазақ тілі", primary_code="kk", subcode=None, name="Kazakh", text_direction="ltr"),
-    Language(native_name="kalaallisut, kalaallit oqaasii", primary_code="kl", subcode=None, name="Kalaallisut, Greenlandic", text_direction="ltr"),
-    Language(native_name="ភាសាខ្មែរ", primary_code="km", subcode=None, name="Khmer", text_direction="ltr"),
-    Language(native_name="ಕನ್ನಡ", primary_code="kn", subcode=None, name="Kannada", text_direction="ltr"),
-    Language(native_name="한국어 (韓國語), 조선말 (朝鮮語)", primary_code="ko", subcode=None, name="Korean", text_direction="ltr"),
-    Language(native_name="KiKongo", primary_code="kon", subcode=None, name="Kongo", text_direction="ltr"),
-    Language(native_name="Kanuri", primary_code="kr", subcode=None, name="Kanuri", text_direction="ltr"),
-    Language(native_name="कश्मीरी, كشميري\u200e", primary_code="ks", subcode=None, name="Kashmiri", text_direction="rtl"),
-    Language(native_name="Kurdî, كوردی\u200e", primary_code="ku", subcode=None, name="Kurdish", text_direction="ltr"),
-    Language(native_name="коми кыв", primary_code="kv", subcode=None, name="Komi", text_direction="ltr"),
-    Language(native_name="Kernewek", primary_code="kw", subcode=None, name="Cornish", text_direction="ltr"),
-    Language(native_name="кыргыз тили", primary_code="ky", subcode=None, name="Kirghiz; Kyrgyz", text_direction="ltr"),
-    Language(native_name="latine, lingua latina", primary_code="la", subcode=None, name="Latin", text_direction="ltr"),
-    Language(native_name="Lëtzebuergesch", primary_code="lb", subcode=None, name="Luxembourgish; Letzeburgesch", text_direction="ltr"),
-    Language(native_name="Luganda", primary_code="lg", subcode=None, name="Luganda", text_direction="ltr"),
-    Language(native_name="Limburgs", primary_code="li", subcode=None, name="Limburgish; Limburgan; Limburger", text_direction="ltr"),
-    Language(native_name="Lingála", primary_code="lin", subcode=None, name="Lingala", text_direction="ltr"),
-    Language(native_name="Lakhota", primary_code="lkt", subcode=None, name="Lakhota; Lakotiyapi; Teton", text_direction="ltr"),
-    Language(native_name="Lingála", primary_code="ln", subcode=None, name="Lingala", text_direction="ltr"),
-    Language(native_name="ພາສາລາວ", primary_code="lo", subcode=None, name="Lao", text_direction="ltr"),
-    Language(native_name="lietuvių kalba", primary_code="lt", subcode=None, name="Lithuanian", text_direction="ltr"),
-    Language(native_name="Luba-Katanga", primary_code="lu", subcode=None, name="Luba-Katanga", text_direction="ltr"),
-    Language(native_name="Luba-Kasai, Tshiluba", primary_code="lua", subcode=None, name="Luba-Kasai", text_direction="ltr"),
-    Language(native_name="latviešu valoda", primary_code="lv", subcode=None, name="Latvian", text_direction="ltr"),
-    Language(native_name="Oluwanga", primary_code="lwg", subcode=None, name="Oluwanga; Oluhanga; Hanga; Kawanga", text_direction="ltr"),
-    Language(native_name="Malawian Sign Language", primary_code="lws", subcode=None, name="Malawian Sign Language", text_direction="ltr"),
-    Language(native_name="थिली, মৈথিলী", primary_code="mai", subcode=None, name="Maithili", text_direction="ltr"),
-    Language(native_name="Malagasy fiteny", primary_code="mg", subcode=None, name="Malagasy", text_direction="ltr"),
-    Language(native_name="Kajin M̧ajeļ", primary_code="mh", subcode=None, name="Marshallese", text_direction="ltr"),
-    Language(native_name="te reo Māori", primary_code="mi", subcode=None, name="Māori", text_direction="ltr"),
-    Language(native_name="македонски јазик", primary_code="mk", subcode=None, name="Macedonian", text_direction="ltr"),
-    Language(native_name="മലയാളം", primary_code="ml", subcode=None, name="Malayalam", text_direction="ltr"),
-    Language(native_name="fiteny malagasy", primary_code="mlg", subcode=None, name="Malagasy", text_direction="ltr"),
-    Language(native_name="монгол", primary_code="mn", subcode=None, name="Mongolian", text_direction="ltr"),
-    Language(native_name="मराठी", primary_code="mr", subcode=None, name="Marathi (Marāṭhī)", text_direction="ltr"),
-    Language(native_name="bahasa Melayu, بهاس ملايو\u200e", primary_code="ms", subcode=None, name="Malay", text_direction="ltr"),
-    Language(native_name="Malti", primary_code="mt", subcode=None, name="Maltese", text_direction="ltr"),
-    Language(native_name="Multiple languages", primary_code="mul", subcode=None, name="Multiple languages", text_direction="ltr"),
-    Language(native_name="मारवाड़ी, مارواڑی", primary_code="mwr", subcode=None, name="Marwari; Marwadi", text_direction="ltr"),
-    Language(native_name="ဗမာစာ", primary_code="my", subcode=None, name="Burmese", text_direction="ltr"),
-    Language(native_name="Mamara Senoufo", primary_code="myk", subcode=None, name="Mamara Senoufo", text_direction="ltr"),
-    Language(native_name="Lumasaaba, Masaaba", primary_code="myx", subcode=None, name="Masaaba; Bagisu", text_direction="ltr"),
-    Language(native_name="Ekakairũ Naoero", primary_code="na", subcode=None, name="Nauru", text_direction="ltr"),
-    Language(native_name="Norsk bokmål", primary_code="nb", subcode=None, name="Norwegian Bokmål", text_direction="ltr"),
-    Language(native_name="isiNdebele", primary_code="nd", subcode=None, name="North Ndebele", text_direction="ltr"),
-    Language(native_name="नेपाली", primary_code="ne", subcode=None, name="Nepali", text_direction="ltr"),
-    Language(native_name="नेपाली", primary_code="ne", subcode="NP", name="Nepali", text_direction="ltr"),
-    Language(native_name="नेपाल भाषा, नेवाः भाय्", primary_code="new", subcode=None, name="Newari", text_direction="ltr"),
-    Language(native_name="Owambo", primary_code="ng", subcode=None, name="Ndonga", text_direction="ltr"),
-    Language(native_name="Nederlands, Vlaams", primary_code="nl", subcode=None, name="Dutch", text_direction="ltr"),
-    Language(native_name="Norsk nynorsk", primary_code="nn", subcode=None, name="Norwegian Nynorsk", text_direction="ltr"),
-    Language(native_name="Norsk", primary_code="no", subcode=None, name="Norwegian", text_direction="ltr"),
-    Language(native_name="isiNdebele", primary_code="nr", subcode=None, name="South Ndebele", text_direction="ltr"),
-    Language(native_name="Sepedi, Sesotho sa Leboa, Pedi", primary_code="nso", subcode=None, name="Northern Sotho", text_direction="ltr"),
-    Language(native_name="नेपाली सांकेतिक भाषा", primary_code="nsp", subcode=None, name="Nepalese Sign Language", text_direction="ltr"),
-    Language(native_name="Diné bizaad, Dinékʼehǰí", primary_code="nv", subcode=None, name="Navajo; Navaho", text_direction="ltr"),
-    Language(native_name="chiCheŵa, chinyanja", primary_code="ny", subcode=None, name="Chichewa; Chewa; Nyanja", text_direction="ltr"),
-    Language(native_name="chiCheŵa", primary_code="nya", subcode=None, name="Chichewa", text_direction="ltr"),
-    Language(native_name="Runyankore", primary_code="nyn", subcode=None, name="Nyankore; Nkole; Nyankole", text_direction="ltr"),
-    Language(native_name="Occitan", primary_code="oc", subcode=None, name="Occitan", text_direction="ltr"),
-    Language(native_name="ᐊᓂᔑᓈᐯᒧᐎᓐ", primary_code="oj", subcode=None, name="Ojibwe; Ojibwa", text_direction="ltr"),
-    Language(native_name="ᐊᓂᔑᓈᐯᒧᐎᓐ", primary_code="oji", subcode=None, name="Ojibwe", text_direction="ltr"),
-    Language(native_name="Afaan Oromoo", primary_code="om", subcode=None, name="Oromo", text_direction="ltr"),
-    Language(native_name="ଓଡ଼ିଆ", primary_code="or", subcode=None, name="Oriya", text_direction="ltr"),
-    Language(native_name="ирон æвзаг", primary_code="os", subcode=None, name="Ossetian; Ossetic", text_direction="ltr"),
-    Language(native_name="ਪੰਜਾਬੀ, پنجابی\u200e", primary_code="pa", subcode=None, name="Panjabi; Punjabi", text_direction="ltr"),
-    Language(native_name="Southern Pashto", primary_code="pbt", subcode=None, name="Southern Pashto", text_direction="ltr"),
-    Language(native_name="Northern Pashto", primary_code="pbu", subcode=None, name="Northern Pashto", text_direction="rtl"),
-    Language(native_name="Papua New Guinean Sign Language", primary_code="pgz", subcode=None, name="Papua New Guinean Sign Language", text_direction="ltr"),
-    Language(native_name="पाऴि", primary_code="pi", subcode=None, name="Pāli", text_direction="ltr"),
-    Language(native_name="Polski", primary_code="pl", subcode=None, name="Polish", text_direction="ltr"),
-    Language(native_name="Piemontèis", primary_code="pms", subcode=None, name="Piedmontese", text_direction="ltr"),
-    Language(native_name="ਪੰਜਾਬੀ", primary_code="pnb", subcode=None, name="Punjabi", text_direction="rtl"),
-    Language(native_name="دری", primary_code="prs", subcode=None, name="Dari", text_direction="rtl"),
-    Language(native_name="پښتو", primary_code="ps", subcode=None, name="Pashto; Pushto", text_direction="rtl"),
-    Language(native_name="Português", primary_code="pt", subcode=None, name="Portuguese", text_direction="ltr"),
-    Language(native_name="Português (Brasil)", primary_code="pt", subcode="BR", name="Portuguese, Brazil", text_direction="ltr"),
-    Language(native_name="Português (Portugal)", primary_code="pt", subcode="PT", name="Portuguese, Portugal", text_direction="ltr"),
-    Language(native_name="Runa Simi, Kichwa", primary_code="qu", subcode=None, name="Quechua", text_direction="ltr"),
-    Language(native_name="Runa Simi", primary_code="que", subcode=None, name="Quechua", text_direction="ltr"),
-    Language(native_name="rumantsch grischun", primary_code="rm", subcode=None, name="Romansh", text_direction="ltr"),
-    Language(native_name="kiRundi", primary_code="rn", subcode=None, name="Kirundi", text_direction="ltr"),
-    Language(native_name="română", primary_code="ro", subcode=None, name="Romanian; Moldavian; Moldovan", text_direction="ltr"),
-    Language(native_name="Amarenga y'Ikinyarwanda", primary_code="rsn", subcode=None, name="Rwandan Sign Language", text_direction="ltr"),
-    Language(native_name="русский язык", primary_code="ru", subcode=None, name="Russian", text_direction="ltr"),
-    Language(native_name="русиньскый язык", primary_code="rue", subcode=None, name="Rusyn", text_direction="ltr"),
-    Language(native_name="Ikinyarwanda", primary_code="rw", subcode=None, name="Kinyarwanda", text_direction="ltr"),
-    Language(native_name="संस्कृतम्", primary_code="sa", subcode=None, name="Sanskrit (Saṁskṛta)", text_direction="ltr"),
-    Language(native_name="sardu", primary_code="sc", subcode=None, name="Sardinian", text_direction="ltr"),
-    Language(native_name="Scots", primary_code="sco", subcode=None, name="Scots", text_direction="ltr"),
-    Language(native_name="सिन्धी, سنڌي، سندھی\u200e", primary_code="sd", subcode=None, name="Sindhi", text_direction="rtl"),
-    Language(native_name="Davvisámegiella", primary_code="se", subcode=None, name="Northern Sami", text_direction="ltr"),
-    Language(native_name="yângâ tî sängö", primary_code="sg", subcode=None, name="Sango", text_direction="ltr"),
-    Language(native_name="සිංහල", primary_code="si", subcode=None, name="Sinhala; Sinhalese", text_direction="ltr"),
-    Language(native_name="Sidaamu Afoo", primary_code="sid", subcode=None, name="Sidamo; Sidaamu afii; Sidaama; Sidama", text_direction="ltr"),
-    Language(native_name="slovenčina", primary_code="sk", subcode=None, name="Slovak", text_direction="ltr"),
-    Language(native_name="slovenščina", primary_code="sl", subcode=None, name="Slovene", text_direction="ltr"),
-    Language(native_name="gagana faa Samoa", primary_code="sm", subcode=None, name="Samoan", text_direction="ltr"),
-    Language(native_name="chiShona", primary_code="sn", subcode=None, name="Shona", text_direction="ltr"),
-    Language(native_name="chiShona", primary_code="sna", subcode=None, name="Shona", text_direction="ltr"),
-    Language(native_name="Soninke", primary_code="snk", subcode=None, name="Soninke", text_direction="ltr"),
-    Language(native_name="Soomaaliga, af Soomaali", primary_code="so", subcode=None, name="Somali", text_direction="ltr"),
-    Language(native_name="Soomaaliga", primary_code="som", subcode=None, name="Somali", text_direction="ltr"),
-    Language(native_name="Sesotho", primary_code="sot", subcode=None, name="Southern Sotho", text_direction="ltr"),
-    Language(native_name="Shqip", primary_code="sq", subcode=None, name="Albanian", text_direction="ltr"),
-    Language(native_name="српски језик", primary_code="sr", subcode=None, name="Serbian", text_direction="ltr"),
-    Language(native_name="српски језик", primary_code="sr", subcode="CS", name="Serbian, Cyrillic", text_direction="ltr"),
-    Language(native_name="српски језик", primary_code="sr", subcode="LATN", name="Serbian, Latin", text_direction="ltr"),
-    Language(native_name="Seereer", primary_code="srr", subcode=None, name="Serer", text_direction="ltr"),
-    Language(native_name="SiSwati", primary_code="ss", subcode=None, name="Swati", text_direction="ltr"),
-    Language(native_name="Sesotho", primary_code="st", subcode=None, name="Southern Sotho", text_direction="ltr"),
-    Language(native_name="Basa Sunda", primary_code="su", subcode=None, name="Sundanese", text_direction="ltr"),
-    Language(native_name="svenska", primary_code="sv", subcode=None, name="Swedish", text_direction="ltr"),
-    Language(native_name="Svenska", primary_code="sv", subcode="FI", name="Swedish", text_direction="ltr"),
-    Language(native_name="Svenska", primary_code="sv", subcode="SE", name="Swedish", text_direction="ltr"),
-    Language(native_name="Kiswahili", primary_code="sw", subcode=None, name="Swahili", text_direction="ltr"),
-    Language(native_name="Kiswahili", primary_code="swa", subcode=None, name="Swahili", text_direction="ltr"),
-    Language(native_name="தமிழ்", primary_code="ta", subcode=None, name="Tamil", text_direction="ltr"),
-    Language(native_name="Eastern Tamang", primary_code="taj", subcode=None, name="Eastern Tamang", text_direction="ltr"),
-    Language(native_name="తెలుగు", primary_code="te", subcode=None, name="Telugu", text_direction="ltr"),
-    Language(native_name="тоҷикӣ, toğikī, تاجیکی\u200e", primary_code="tg", subcode=None, name="Tajik", text_direction="ltr"),
-    Language(native_name="ไทย", primary_code="th", subcode=None, name="Thai", text_direction="ltr"),
-    Language(native_name="Dangaura Tharu", primary_code="thl", subcode=None, name="Dangaura Tharu", text_direction="ltr"),
-    Language(native_name="ትግርኛ", primary_code="ti", subcode=None, name="Tigrinya", text_direction="ltr"),
-    Language(native_name="ትግርኛ", primary_code="tir", subcode=None, name="Tigrinya", text_direction="ltr"),
-    Language(native_name="Türkmen, Түркмен", primary_code="tk", subcode=None, name="Turkmen", text_direction="ltr"),
-    Language(native_name="Wikang Tagalog", primary_code="tl", subcode=None, name="Tagalog", text_direction="ltr"),
-    Language(native_name="Setswana", primary_code="tn", subcode=None, name="Tswana", text_direction="ltr"),
-    Language(native_name="faka Tonga", primary_code="to", subcode=None, name="Tonga (Tonga Islands)", text_direction="ltr"),
-    Language(native_name="Tok Pisin", primary_code="tpi", subcode=None, name="Tok Pisin", text_direction="ltr"),
-    Language(native_name="Türkçe", primary_code="tr", subcode=None, name="Turkish", text_direction="ltr"),
-    Language(native_name="Xitsonga", primary_code="ts", subcode=None, name="Tsonga", text_direction="ltr"),
-    Language(native_name="Setswana", primary_code="tsn", subcode=None, name="Tswana", text_direction="ltr"),
-    Language(native_name="татарча, tatarça, تاتارچا\u200e", primary_code="tt", subcode=None, name="Tatar", text_direction="ltr"),
-    Language(native_name="chiTumbuka", primary_code="tum", subcode=None, name="Tumbuka", text_direction="ltr"),
-    Language(native_name="Ng’aturkana, Ng'aturkana", primary_code="tuv", subcode=None, name="Turkana; Turkwana; Buma; Bume", text_direction="ltr"),
-    Language(native_name="Twi", primary_code="tw", subcode=None, name="Twi", text_direction="ltr"),
-    Language(native_name="Reo Tahiti", primary_code="ty", subcode=None, name="Tahitian", text_direction="ltr"),
-    Language(native_name="Uyƣurqə, ئۇيغۇرچە\u200e", primary_code="ug", subcode=None, name="Uighur; Uyghur", text_direction="rtl"),
-    Language(native_name="українська", primary_code="uk", subcode=None, name="Ukrainian", text_direction="ltr"),
-    Language(native_name="Undetermined", primary_code="und", subcode=None, name="Undetermined", text_direction="ltr"),
-    Language(native_name="اردو", primary_code="ur", subcode=None, name="Urdu", text_direction="rtl"),
-    Language(native_name="Urdu", primary_code="ur", subcode="PK", name="Urdu", text_direction="rtl"),
-    Language(native_name="zbek, Ўзбек, أۇزبېك\u200e", primary_code="uz", subcode=None, name="Uzbek", text_direction="ltr"),
-    Language(native_name="Tshivenḓa, Tshivenda", primary_code="ve", subcode=None, name="Venda", text_direction="ltr"),
-    Language(native_name="Tiếng Việt", primary_code="vi", subcode=None, name="Vietnamese", text_direction="ltr"),
-    Language(native_name="Volapük", primary_code="vo", subcode=None, name="Volapük", text_direction="ltr"),
-    Language(native_name="Walon", primary_code="wa", subcode=None, name="Walloon", text_direction="ltr"),
-    Language(native_name="Wolaytta", primary_code="wal", subcode=None, name="Wolaytta; Borodda; Uba; Ometo", text_direction="ltr"),
-    Language(native_name="Wollof", primary_code="wo", subcode=None, name="Wolof", text_direction="ltr"),
-    Language(native_name="Wollof", primary_code="wol", subcode=None, name="Wolof", text_direction="ltr"),
-    Language(native_name="isiXhosa", primary_code="xh", subcode=None, name="Xhosa", text_direction="ltr"),
-    Language(native_name="isiXhosa", primary_code="xho", subcode=None, name="Xhosa", text_direction="ltr"),
-    Language(native_name="Swahili Lugha ya ishara", primary_code="xki", subcode=None, name="Kenyan Sign Language", text_direction="ltr"),
-    Language(native_name="Lusoga, Olusoga", primary_code="xog", subcode=None, name="Soga", text_direction="ltr"),
-    Language(native_name="Yao", primary_code="yao", subcode=None, name="Yao", text_direction="ltr"),
-    Language(native_name="ייִדיש", primary_code="yi", subcode=None, name="Yiddish", text_direction="rtl"),
-    Language(native_name="Yorùbá", primary_code="yo", subcode=None, name="Yoruba", text_direction="ltr"),
-    Language(native_name="Yorùbá", primary_code="yor", subcode=None, name="Yoruba", text_direction="ltr"),
-    Language(native_name="Saɯ cueŋƅ, Saw cuengh", primary_code="za", subcode=None, name="Zhuang; Chuang", text_direction="ltr"),
-    Language(native_name="中文", primary_code="zh", subcode=None, name="Chinese", text_direction="ltr"),
-    Language(native_name="中文（中国）", primary_code="zh", subcode="CN", name="Chinese (China)", text_direction="ltr"),
-    Language(native_name="中文（简体）", primary_code="zh", subcode="Hans", name="Chinese (Simplified)", text_direction="ltr"),
-    Language(native_name="中文（简体，中国）", primary_code="zh", subcode="Hans-CN", name="Chinese (Simplified, China)", text_direction="ltr"),
-    Language(native_name="中文（简体，台湾）", primary_code="zh", subcode="Hans-TW", name="Chinese (Simplified, Taiwan)", text_direction="ltr"),
-    Language(native_name="中文（繁體）", primary_code="zh", subcode="Hant", name="Chinese (Traditional)", text_direction="ltr"),
-    Language(native_name="中文（繁體, 中國）", primary_code="zh", subcode="Hant-CN", name="Chinese (Traditional, China)", text_direction="ltr"),
-    Language(native_name="中文（繁體, 台灣）", primary_code="zh", subcode="Hant-TW", name="Chinese (Traditional, Taiwan)", text_direction="ltr"),
-    Language(native_name="漢語 (臺灣)", primary_code="zh", subcode="TW", name="Chinese, Taiwan", text_direction="ltr"),
-    Language(native_name="isiZulu", primary_code="zul", subcode=None, name="Zulu", text_direction="ltr"),
+    Language(
+        native_name="Español (España)",
+        primary_code="es",
+        subcode="ES",
+        name="Spanish, Spain",
+        text_direction="ltr",
+        alt_names=["Castilian"],
+        alt_native_names=["Castellano"],
+    ),
+    Language(native_name="Español (Mexico)", primary_code="es", subcode="MX", name="Spanish, Mexico", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Español (Nicaragua)", primary_code="es", subcode="NI", name="Spanish, Nicaragua", text_direction="ltr", alt_names=[], alt_native_names=[]
+    ),
+    Language(native_name="eesti", primary_code="et", subcode=None, name="Estonian", text_direction="ltr", alt_names=[], alt_native_names=["eesti keel"]),
+    Language(native_name="euskara", primary_code="eu", subcode=None, name="Basque", text_direction="ltr", alt_names=[], alt_native_names=["euskera"]),
+    Language(native_name="فارسی", primary_code="fa", subcode=None, name="Persian", text_direction="rtl", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Fulfulde",
+        primary_code="ff",
+        subcode=None,
+        name="Fula",
+        text_direction="ltr",
+        alt_names=["Fulah", "Pulaar", "Pular"],
+        alt_native_names=["Pulaar", "Pular"],
+    ),
+    Language(native_name="suomi", primary_code="fi", subcode=None, name="Finnish", text_direction="ltr", alt_names=[], alt_native_names=["suomen kieli"]),
+    Language(native_name="Pilipino", primary_code="fil", subcode=None, name="Filipino", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="vosa Vakaviti", primary_code="fj", subcode=None, name="Fijian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="føroyskt", primary_code="fo", subcode=None, name="Faroese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Français", primary_code="fr", subcode=None, name="French", text_direction="ltr", alt_names=[], alt_native_names=["langue française"]),
+    Language(native_name="Français (Canada)", primary_code="fr", subcode="CA", name="French, Canada", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Fulfulde", primary_code="ful", subcode=None, name="Fula", text_direction="ltr", alt_names=["Fulah"], alt_native_names=[]),
+    Language(
+        native_name="Fulfulde",
+        primary_code="fuv",
+        subcode=None,
+        name="Fulfulde Mbororo",
+        text_direction="ltr",
+        alt_names=["Fulfulde Mbororoore"],
+        alt_native_names=[],
+    ),
+    Language(native_name="Frysk", primary_code="fy", subcode=None, name="Western Frisian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Frysk", primary_code="fy", subcode="NL", name="Frisian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Gaeilge", primary_code="ga", subcode=None, name="Irish", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Gàidhlig", primary_code="gd", subcode=None, name="Scottish Gaelic", text_direction="ltr", alt_names=["Gaelic"], alt_native_names=[]),
+    Language(native_name="Galego", primary_code="gl", subcode=None, name="Galician", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Avañeẽ", primary_code="gn", subcode=None, name="Guaraní", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ગુજરાતી", primary_code="gu", subcode=None, name="Gujarati", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Ekegusii", primary_code="guz", subcode=None, name="Gusii", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Gaelg", primary_code="gv", subcode=None, name="Manx", text_direction="ltr", alt_names=[], alt_native_names=["Gailck"]),
+    Language(native_name="Hausa", primary_code="ha", subcode=None, name="Hausa", text_direction="ltr", alt_names=[], alt_native_names=["هَوُسَ"]),
+    Language(native_name="Hausa", primary_code="hau", subcode=None, name="Hausa", text_direction="ltr", alt_names=[], alt_native_names=["هَوُسَ"]),
+    Language(
+        native_name="Hadiyyisa",
+        primary_code="hdy",
+        subcode=None,
+        name="Hadiyya",
+        text_direction="ltr",
+        alt_names=["Hadiya", "Adea", "Adiya", "Hadia"],
+        alt_native_names=[],
+    ),
+    Language(native_name="עברית", primary_code="he", subcode=None, name="Hebrew (modern)", text_direction="rtl", alt_names=[], alt_native_names=[]),
+    Language(native_name="हिन्दी", primary_code="hi", subcode=None, name="Hindi", text_direction="ltr", alt_names=[], alt_native_names=["हिंदी"]),
+    Language(native_name="Hiri Motu", primary_code="ho", subcode=None, name="Hiri Motu", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="hrvatski", primary_code="hr", subcode=None, name="Croatian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Hunsrückisch",
+        primary_code="hrx",
+        subcode=None,
+        name="Hunsrik",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=["Hunsrück", "Hunsriker"],
+    ),
+    Language(
+        native_name="Kreyòl ayisyen", primary_code="ht", subcode=None, name="Haitian", text_direction="ltr", alt_names=["Haitian Creole"], alt_native_names=[]
+    ),
+    Language(native_name="Magyar", primary_code="hu", subcode=None, name="Hungarian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Հայերեն", primary_code="hy", subcode=None, name="Armenian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Otjiherero", primary_code="hz", subcode=None, name="Herero", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Interlingua", primary_code="ia", subcode=None, name="Interlingua", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Asụsụ Igbo", primary_code="ibo", subcode=None, name="Igbo", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Bahasa Indonesia", primary_code="id", subcode=None, name="Indonesian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Interlingue", primary_code="ie", subcode=None, name="Interlingue", text_direction="ltr", alt_names=[], alt_native_names=["Occidental"]
+    ),
+    Language(native_name="Asụsụ Igbo", primary_code="ig", subcode=None, name="Igbo", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ꆈꌠ꒿ Nuosuhxop", primary_code="ii", subcode=None, name="Nuosu", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Iñupiaq", primary_code="ik", subcode=None, name="Inupiaq", text_direction="ltr", alt_names=[], alt_native_names=["Iñupiatun"]),
+    Language(native_name="Ido", primary_code="io", subcode=None, name="Ido", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Íslenska", primary_code="is", subcode=None, name="Icelandic", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Italiano", primary_code="it", subcode=None, name="Italian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ᐃᓄᒃᑎᑐᑦ", primary_code="iu", subcode=None, name="Inuktitut", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="日本語 (にほんご／にっぽんご)", primary_code="ja", subcode=None, name="Japanese", text_direction="ltr", alt_names=[], alt_native_names=[]
+    ),
+    Language(native_name="basa Jawa", primary_code="jv", subcode=None, name="Javanese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ქართული", primary_code="ka", subcode=None, name="Georgian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Kalanguya", primary_code="kak", subcode=None, name="Kalanguya", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Kikamba", primary_code="kam", subcode=None, name="Kamba (Kenya)", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="KiKongo", primary_code="kg", subcode=None, name="Kongo", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Gĩkũyũ", primary_code="ki", subcode=None, name="Kikuyu", text_direction="ltr", alt_names=["Gikuyu"], alt_native_names=[]),
+    Language(native_name="Gĩkũyũ", primary_code="kik", subcode=None, name="Kikuyu", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Kuanyama", primary_code="kj", subcode=None, name="Kwanyama", text_direction="ltr", alt_names=["Kuanyama"], alt_native_names=[]),
+    Language(native_name="Қазақ тілі", primary_code="kk", subcode=None, name="Kazakh", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="kalaallisut",
+        primary_code="kl",
+        subcode=None,
+        name="Kalaallisut",
+        text_direction="ltr",
+        alt_names=["Greenlandic"],
+        alt_native_names=["kalaallit oqaasii"],
+    ),
+    Language(native_name="ភាសាខ្មែរ", primary_code="km", subcode=None, name="Khmer", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ಕನ್ನಡ", primary_code="kn", subcode=None, name="Kannada", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="한국어 (韓國語)", primary_code="ko", subcode=None, name="Korean", text_direction="ltr", alt_names=[], alt_native_names=["조선말 (朝鮮語)"]
+    ),
+    Language(native_name="KiKongo", primary_code="kon", subcode=None, name="Kongo", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Kanuri", primary_code="kr", subcode=None, name="Kanuri", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="कश्मीरी", primary_code="ks", subcode=None, name="Kashmiri", text_direction="rtl", alt_names=[], alt_native_names=["كشميري\u200e"]),
+    Language(native_name="Kurdî", primary_code="ku", subcode=None, name="Kurdish", text_direction="ltr", alt_names=[], alt_native_names=["كوردی\u200e"]),
+    Language(native_name="коми кыв", primary_code="kv", subcode=None, name="Komi", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Kernewek", primary_code="kw", subcode=None, name="Cornish", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="кыргыз тили", primary_code="ky", subcode=None, name="Kirghiz", text_direction="ltr", alt_names=["Kyrgyz"], alt_native_names=[]),
+    Language(native_name="latine", primary_code="la", subcode=None, name="Latin", text_direction="ltr", alt_names=[], alt_native_names=["lingua latina"]),
+    Language(
+        native_name="Lëtzebuergesch",
+        primary_code="lb",
+        subcode=None,
+        name="Luxembourgish",
+        text_direction="ltr",
+        alt_names=["Letzeburgesch"],
+        alt_native_names=[],
+    ),
+    Language(native_name="Luganda", primary_code="lg", subcode=None, name="Luganda", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Limburgs",
+        primary_code="li",
+        subcode=None,
+        name="Limburgish",
+        text_direction="ltr",
+        alt_names=["Limburgan", "Limburger"],
+        alt_native_names=[],
+    ),
+    Language(native_name="Lingála", primary_code="lin", subcode=None, name="Lingala", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Lakhota", primary_code="lkt", subcode=None, name="Lakhota", text_direction="ltr", alt_names=["Lakotiyapi", "Teton"], alt_native_names=[]
+    ),
+    Language(native_name="Lingála", primary_code="ln", subcode=None, name="Lingala", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ພາສາລາວ", primary_code="lo", subcode=None, name="Lao", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="lietuvių kalba", primary_code="lt", subcode=None, name="Lithuanian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Luba-Katanga", primary_code="lu", subcode=None, name="Luba-Katanga", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Luba-Kasai", primary_code="lua", subcode=None, name="Luba-Kasai", text_direction="ltr", alt_names=[], alt_native_names=["Tshiluba"]),
+    Language(native_name="latviešu valoda", primary_code="lv", subcode=None, name="Latvian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Oluwanga",
+        primary_code="lwg",
+        subcode=None,
+        name="Oluwanga",
+        text_direction="ltr",
+        alt_names=["Oluhanga", "Hanga", "Kawanga"],
+        alt_native_names=[],
+    ),
+    Language(
+        native_name="Malawian Sign Language",
+        primary_code="lws",
+        subcode=None,
+        name="Malawian Sign Language",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=[],
+    ),
+    Language(native_name="थिली", primary_code="mai", subcode=None, name="Maithili", text_direction="ltr", alt_names=[], alt_native_names=["মৈথিলী"]),
+    Language(native_name="Malagasy fiteny", primary_code="mg", subcode=None, name="Malagasy", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Kajin M̧ajeļ", primary_code="mh", subcode=None, name="Marshallese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="te reo Māori", primary_code="mi", subcode=None, name="Māori", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="македонски јазик", primary_code="mk", subcode=None, name="Macedonian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="മലയാളം", primary_code="ml", subcode=None, name="Malayalam", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="fiteny malagasy", primary_code="mlg", subcode=None, name="Malagasy", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="монгол", primary_code="mn", subcode=None, name="Mongolian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="मराठी", primary_code="mr", subcode=None, name="Marathi (Marāṭhī)", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="bahasa Melayu", primary_code="ms", subcode=None, name="Malay", text_direction="ltr", alt_names=[], alt_native_names=["بهاس ملايو\u200e"]
+    ),
+    Language(native_name="Malti", primary_code="mt", subcode=None, name="Maltese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Multiple languages", primary_code="mul", subcode=None, name="Multiple languages", text_direction="ltr", alt_names=[], alt_native_names=[]
+    ),
+    Language(
+        native_name="मारवाड़ी", primary_code="mwr", subcode=None, name="Marwari", text_direction="ltr", alt_names=["Marwadi"], alt_native_names=["مارواڑی"]
+    ),
+    Language(native_name="ဗမာစာ", primary_code="my", subcode=None, name="Burmese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Mamara Senoufo", primary_code="myk", subcode=None, name="Mamara Senoufo", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Lumasaaba", primary_code="myx", subcode=None, name="Masaaba", text_direction="ltr", alt_names=["Bagisu"], alt_native_names=["Masaaba"]
+    ),
+    Language(native_name="Ekakairũ Naoero", primary_code="na", subcode=None, name="Nauru", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Norsk bokmål", primary_code="nb", subcode=None, name="Norwegian Bokmål", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="isiNdebele", primary_code="nd", subcode=None, name="North Ndebele", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="नेपाली", primary_code="ne", subcode=None, name="Nepali", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="नेपाली", primary_code="ne", subcode="NP", name="Nepali", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="नेपाल भाषा", primary_code="new", subcode=None, name="Newari", text_direction="ltr", alt_names=[], alt_native_names=["नेवाः भाय्"]),
+    Language(native_name="Owambo", primary_code="ng", subcode=None, name="Ndonga", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Nederlands", primary_code="nl", subcode=None, name="Dutch", text_direction="ltr", alt_names=[], alt_native_names=["Vlaams"]),
+    Language(native_name="Norsk nynorsk", primary_code="nn", subcode=None, name="Norwegian Nynorsk", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Norsk", primary_code="no", subcode=None, name="Norwegian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="isiNdebele", primary_code="nr", subcode=None, name="South Ndebele", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Sepedi",
+        primary_code="nso",
+        subcode=None,
+        name="Northern Sotho",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=["Sesotho sa Leboa", "Pedi"],
+    ),
+    Language(
+        native_name="नेपाली सांकेतिक भाषा",
+        primary_code="nsp",
+        subcode=None,
+        name="Nepalese Sign Language",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=[],
+    ),
+    Language(
+        native_name="Diné bizaad", primary_code="nv", subcode=None, name="Navajo", text_direction="ltr", alt_names=["Navaho"], alt_native_names=["Dinékʼehǰí"]
+    ),
+    Language(
+        native_name="chiCheŵa",
+        primary_code="ny",
+        subcode=None,
+        name="Chichewa",
+        text_direction="ltr",
+        alt_names=["Chewa", "Nyanja"],
+        alt_native_names=["chinyanja"],
+    ),
+    Language(native_name="chiCheŵa", primary_code="nya", subcode=None, name="Chichewa", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Runyankore", primary_code="nyn", subcode=None, name="Nyankore", text_direction="ltr", alt_names=["Nkole", "Nyankole"], alt_native_names=[]
+    ),
+    Language(native_name="Occitan", primary_code="oc", subcode=None, name="Occitan", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ᐊᓂᔑᓈᐯᒧᐎᓐ", primary_code="oj", subcode=None, name="Ojibwe", text_direction="ltr", alt_names=["Ojibwa"], alt_native_names=[]),
+    Language(native_name="ᐊᓂᔑᓈᐯᒧᐎᓐ", primary_code="oji", subcode=None, name="Ojibwe", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Afaan Oromoo", primary_code="om", subcode=None, name="Oromo", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ଓଡ଼ିଆ", primary_code="or", subcode=None, name="Oriya", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ирон æвзаг", primary_code="os", subcode=None, name="Ossetian", text_direction="ltr", alt_names=["Ossetic"], alt_native_names=[]),
+    Language(
+        native_name="ਪੰਜਾਬੀ", primary_code="pa", subcode=None, name="Panjabi", text_direction="ltr", alt_names=["Punjabi"], alt_native_names=["پنجابی\u200e"]
+    ),
+    Language(native_name="Southern Pashto", primary_code="pbt", subcode=None, name="Southern Pashto", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Northern Pashto", primary_code="pbu", subcode=None, name="Northern Pashto", text_direction="rtl", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Papua New Guinean Sign Language",
+        primary_code="pgz",
+        subcode=None,
+        name="Papua New Guinean Sign Language",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=[],
+    ),
+    Language(native_name="पाऴि", primary_code="pi", subcode=None, name="Pāli", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Polski", primary_code="pl", subcode=None, name="Polish", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Piemontèis", primary_code="pms", subcode=None, name="Piedmontese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ਪੰਜਾਬੀ", primary_code="pnb", subcode=None, name="Punjabi", text_direction="rtl", alt_names=[], alt_native_names=[]),
+    Language(native_name="دری", primary_code="prs", subcode=None, name="Dari", text_direction="rtl", alt_names=[], alt_native_names=[]),
+    Language(native_name="پښتو", primary_code="ps", subcode=None, name="Pashto", text_direction="rtl", alt_names=["Pushto"], alt_native_names=[]),
+    Language(native_name="Português", primary_code="pt", subcode=None, name="Portuguese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Português (Brasil)", primary_code="pt", subcode="BR", name="Portuguese, Brazil", text_direction="ltr", alt_names=[], alt_native_names=[]
+    ),
+    Language(
+        native_name="Português (Portugal)",
+        primary_code="pt",
+        subcode="PT",
+        name="Portuguese, Portugal",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=[],
+    ),
+    Language(native_name="Runa Simi", primary_code="qu", subcode=None, name="Quechua", text_direction="ltr", alt_names=[], alt_native_names=["Kichwa"]),
+    Language(native_name="Runa Simi", primary_code="que", subcode=None, name="Quechua", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="rumantsch grischun", primary_code="rm", subcode=None, name="Romansh", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="kiRundi", primary_code="rn", subcode=None, name="Kirundi", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="română", primary_code="ro", subcode=None, name="Romanian", text_direction="ltr", alt_names=["Moldavian", "Moldovan"], alt_native_names=[]
+    ),
+    Language(
+        native_name="Amarenga y'Ikinyarwanda",
+        primary_code="rsn",
+        subcode=None,
+        name="Rwandan Sign Language",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=[],
+    ),
+    Language(native_name="русский язык", primary_code="ru", subcode=None, name="Russian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="русиньскый язык", primary_code="rue", subcode=None, name="Rusyn", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Ikinyarwanda", primary_code="rw", subcode=None, name="Kinyarwanda", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="संस्कृतम्", primary_code="sa", subcode=None, name="Sanskrit (Saṁskṛta)", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="sardu", primary_code="sc", subcode=None, name="Sardinian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Scots", primary_code="sco", subcode=None, name="Scots", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="सिन्धी", primary_code="sd", subcode=None, name="Sindhi", text_direction="rtl", alt_names=[], alt_native_names=["سنڌي", "سندھی\u200e"]),
+    Language(native_name="Davvisámegiella", primary_code="se", subcode=None, name="Northern Sami", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="yângâ tî sängö", primary_code="sg", subcode=None, name="Sango", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="සිංහල", primary_code="si", subcode=None, name="Sinhala", text_direction="ltr", alt_names=["Sinhalese"], alt_native_names=[]),
+    Language(
+        native_name="Sidaamu Afoo",
+        primary_code="sid",
+        subcode=None,
+        name="Sidamo",
+        text_direction="ltr",
+        alt_names=["Sidaamu afii", "Sidaama", "Sidama"],
+        alt_native_names=[],
+    ),
+    Language(native_name="slovenčina", primary_code="sk", subcode=None, name="Slovak", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="slovenščina", primary_code="sl", subcode=None, name="Slovene", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="gagana faa Samoa", primary_code="sm", subcode=None, name="Samoan", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="chiShona", primary_code="sn", subcode=None, name="Shona", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="chiShona", primary_code="sna", subcode=None, name="Shona", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Soninke", primary_code="snk", subcode=None, name="Soninke", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Soomaaliga", primary_code="so", subcode=None, name="Somali", text_direction="ltr", alt_names=[], alt_native_names=["af Soomaali"]),
+    Language(native_name="Soomaaliga", primary_code="som", subcode=None, name="Somali", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Sesotho", primary_code="sot", subcode=None, name="Southern Sotho", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Shqip", primary_code="sq", subcode=None, name="Albanian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="српски језик", primary_code="sr", subcode=None, name="Serbian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="српски језик", primary_code="sr", subcode="CS", name="Serbian, Cyrillic", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="српски језик", primary_code="sr", subcode="LATN", name="Serbian, Latin", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Seereer", primary_code="srr", subcode=None, name="Serer", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="SiSwati", primary_code="ss", subcode=None, name="Swati", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Sesotho", primary_code="st", subcode=None, name="Southern Sotho", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Basa Sunda", primary_code="su", subcode=None, name="Sundanese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="svenska", primary_code="sv", subcode=None, name="Swedish", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Svenska", primary_code="sv", subcode="FI", name="Swedish", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Svenska", primary_code="sv", subcode="SE", name="Swedish", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Kiswahili", primary_code="sw", subcode=None, name="Swahili", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Kiswahili", primary_code="swa", subcode=None, name="Swahili", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="தமிழ்", primary_code="ta", subcode=None, name="Tamil", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Eastern Tamang", primary_code="taj", subcode=None, name="Eastern Tamang", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="తెలుగు", primary_code="te", subcode=None, name="Telugu", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Tetun", primary_code="tet", subcode=None, name="Tetun", text_direction="ltr", alt_names=["Tetum"], alt_native_names=[]),
+    Language(
+        native_name="тоҷикӣ", primary_code="tg", subcode=None, name="Tajik", text_direction="ltr", alt_names=[], alt_native_names=["toğikī", "تاجیکی\u200e"]
+    ),
+    Language(native_name="ไทย", primary_code="th", subcode=None, name="Thai", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Dangaura Tharu", primary_code="thl", subcode=None, name="Dangaura Tharu", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ትግርኛ", primary_code="ti", subcode=None, name="Tigrinya", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ትግርኛ", primary_code="tir", subcode=None, name="Tigrinya", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Türkmen", primary_code="tk", subcode=None, name="Turkmen", text_direction="ltr", alt_names=[], alt_native_names=["Түркмен"]),
+    Language(native_name="Wikang Tagalog", primary_code="tl", subcode=None, name="Tagalog", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Setswana", primary_code="tn", subcode=None, name="Tswana", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="faka Tonga", primary_code="to", subcode=None, name="Tonga (Tonga Islands)", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Tok Pisin", primary_code="tpi", subcode=None, name="Tok Pisin", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Türkçe", primary_code="tr", subcode=None, name="Turkish", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Xitsonga", primary_code="ts", subcode=None, name="Tsonga", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Setswana", primary_code="tsn", subcode=None, name="Tswana", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="татарча", primary_code="tt", subcode=None, name="Tatar", text_direction="ltr", alt_names=[], alt_native_names=["tatarça", "تاتارچا\u200e"]
+    ),
+    Language(native_name="chiTumbuka", primary_code="tum", subcode=None, name="Tumbuka", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Ng’aturkana",
+        primary_code="tuv",
+        subcode=None,
+        name="Turkana",
+        text_direction="ltr",
+        alt_names=["Turkwana", "Buma", "Bume"],
+        alt_native_names=["Ng'aturkana"],
+    ),
+    Language(native_name="Twi", primary_code="tw", subcode=None, name="Twi", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Reo Tahiti", primary_code="ty", subcode=None, name="Tahitian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Uyƣurqə", primary_code="ug", subcode=None, name="Uighur", text_direction="rtl", alt_names=["Uyghur"], alt_native_names=["ئۇيغۇرچە\u200e"]
+    ),
+    Language(native_name="українська", primary_code="uk", subcode=None, name="Ukrainian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Undetermined", primary_code="und", subcode=None, name="Undetermined", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="اردو", primary_code="ur", subcode=None, name="Urdu", text_direction="rtl", alt_names=[], alt_native_names=[]),
+    Language(native_name="Urdu", primary_code="ur", subcode="PK", name="Urdu", text_direction="rtl", alt_names=[], alt_native_names=[]),
+    Language(native_name="zbek", primary_code="uz", subcode=None, name="Uzbek", text_direction="ltr", alt_names=[], alt_native_names=["Ўзбек", "أۇزبېك\u200e"]),
+    Language(native_name="Tshivenḓa", primary_code="ve", subcode=None, name="Venda", text_direction="ltr", alt_names=[], alt_native_names=["Tshivenda"]),
+    Language(native_name="Tiếng Việt", primary_code="vi", subcode=None, name="Vietnamese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Volapük", primary_code="vo", subcode=None, name="Volapük", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Walon", primary_code="wa", subcode=None, name="Walloon", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Wolaytta",
+        primary_code="wal",
+        subcode=None,
+        name="Wolaytta",
+        text_direction="ltr",
+        alt_names=["Borodda", "Uba", "Ometo"],
+        alt_native_names=[],
+    ),
+    Language(native_name="Wollof", primary_code="wo", subcode=None, name="Wolof", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Wollof", primary_code="wol", subcode=None, name="Wolof", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="isiXhosa", primary_code="xh", subcode=None, name="Xhosa", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="isiXhosa", primary_code="xho", subcode=None, name="Xhosa", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Swahili Lugha ya ishara",
+        primary_code="xki",
+        subcode=None,
+        name="Kenyan Sign Language",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=[],
+    ),
+    Language(native_name="Lusoga", primary_code="xog", subcode=None, name="Soga", text_direction="ltr", alt_names=[], alt_native_names=["Olusoga"]),
+    Language(native_name="Yao", primary_code="yao", subcode=None, name="Yao", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="ייִדיש", primary_code="yi", subcode=None, name="Yiddish", text_direction="rtl", alt_names=[], alt_native_names=[]),
+    Language(native_name="Yorùbá", primary_code="yo", subcode=None, name="Yoruba", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="Yorùbá", primary_code="yor", subcode=None, name="Yoruba", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="Saɯ cueŋƅ", primary_code="za", subcode=None, name="Zhuang", text_direction="ltr", alt_names=["Chuang"], alt_native_names=["Saw cuengh"]
+    ),
+    Language(native_name="中文", primary_code="zh", subcode=None, name="Chinese", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="中文（中国）", primary_code="zh", subcode="CN", name="Chinese (China)", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="中文（简体）", primary_code="zh", subcode="Hans", name="Chinese (Simplified)", text_direction="ltr", alt_names=[], alt_native_names=[]
+    ),
+    Language(
+        native_name="中文（简体，中国）",
+        primary_code="zh",
+        subcode="Hans-CN",
+        name="Chinese (Simplified, China)",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=[],
+    ),
+    Language(
+        native_name="中文（简体，台湾）",
+        primary_code="zh",
+        subcode="Hans-TW",
+        name="Chinese (Simplified, Taiwan)",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=[],
+    ),
+    Language(
+        native_name="中文（繁體）", primary_code="zh", subcode="Hant", name="Chinese (Traditional)", text_direction="ltr", alt_names=[], alt_native_names=[]
+    ),
+    Language(
+        native_name="中文（繁體, 中國）",
+        primary_code="zh",
+        subcode="Hant-CN",
+        name="Chinese (Traditional, China)",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=[],
+    ),
+    Language(
+        native_name="中文（繁體, 台灣）",
+        primary_code="zh",
+        subcode="Hant-TW",
+        name="Chinese (Traditional, Taiwan)",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=[],
+    ),
+    Language(native_name="漢語 (臺灣)", primary_code="zh", subcode="TW", name="Chinese, Taiwan", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="isiZulu", primary_code="zul", subcode=None, name="Zulu", text_direction="ltr", alt_names=[], alt_native_names=[]),
 ]
 
 
@@ -340,6 +601,8 @@ def generate_list(constantlist):
         lang["primary_code"] = parts[0]
         lang["subcode"] = None if len(parts) == 1 else parts[1]
         lang["text_direction"] = RTL_LANGUAGE if lang.pop("rtl", False) else LTR_LANGUAGE
+        lang.setdefault("alt_names", [])
+        lang.setdefault("alt_native_names", [])
 
         yield Language(**lang)
 
@@ -372,40 +635,48 @@ def getlang(code, default=None):
 # Each language record in `spec/constants-languages.json` is complex:
 #       {
 # 1.     "id": "<code>",
-# 2.     "native_name": "NativeName, AlternativeNativeName",
+# 2.     "native_name": "NativeName",
 #        "primary_code": "<code before its first '-'>",
 #        "subcode": "<code after its first '-'>" or null,
-# 3.     "name": "EnglishName, variant; AlternativeName",
-#        "text_direction": "ltr" or "rtl"
+# 3.     "name": "EnglishName, variant",
+#        "text_direction": "ltr" or "rtl",
+# 4.     "alt_names": ["AlternativeName"],
+# 5.     "alt_native_names": ["AlternativeNativeName"]
 #       }
 #
 # 1. <code> can be two letter code, three letter code, or <code>-<locale> string
-# 2. `native_name` contains ","-separated list of strings for language name in that language
-# 3. `name` attr. contains ";"-separated list of alternative names for the language,
-#     some names have a ","-separated variant, e.g.,  "Spanish, Spain"
+# 2. `native_name` is the language's name in that language
+# 3. `name` is the English name; some names have a ","-separated variant, e.g., "Spanish, Spain"
+# 4. and 5. hold any other names for the language
 #
-# The following lookup tables and lookup functions perform the necessary logic
-# to deal with the ";" and "," separators used in `spec/constants-languages.json`
+# The following lookup tables also accept the former joined names, `name` and
+# `alt_names` joined with "; " and `native_name` and `alt_native_names` with ", ",
+# and each name without its ","-variant or bracketed modifier
 ################################################################################
 
-_LANGUAGE_NAME_LOOKUP = {l.name: l for l in LANGUAGELIST}
 
-# Enrich _LANGUAGE_NAME_LOOKUP with aliases for list-names, and simplified names
-new_items = {}
-for lang_name, lang_obj in _LANGUAGE_NAME_LOOKUP.items():
-    # Add language names that are separated by semicolons, e.g. "Catalan; Valencian"
-    if ";" in lang_name:
-        new_names = [n.strip() for n in lang_name.split(";")]
-        for new_name in new_names:
-            if not (new_name in _LANGUAGE_NAME_LOOKUP.keys() or new_name in new_items):
-                new_items[new_name] = lang_obj
-    # Add base names without modifies in brackets or country/region after comma
-    elif "(" in lang_name or "," in lang_name:
-        simple_name = lang_name.split(",")[0]  # take part before comma
-        simple_name = simple_name.split("(")[0].strip()  # and before any bracket
-        if not (simple_name in _LANGUAGE_NAME_LOOKUP.keys() or simple_name in new_items):
-            new_items[simple_name] = lang_obj
-_LANGUAGE_NAME_LOOKUP.update(new_items)
+def _simplify(name):
+    return name.split(",")[0].split("(")[0].strip()
+
+
+def _name_lookup(names, separator):
+    lookup = {}
+    for lang in LANGUAGELIST:
+        lookup[separator.join(names(lang))] = lang
+    for lang in list(lookup.values()):
+        for name in names(lang):
+            lookup.setdefault(name, lang)
+            lookup.setdefault(_simplify(name), lang)
+    return lookup
+
+
+_LANGUAGE_NAME_LOOKUP = _name_lookup(lambda lang: [lang.name] + lang.alt_names, "; ")
+_LANGUAGE_NATIVE_NAME_LOOKUP = _name_lookup(lambda lang: [lang.native_name] + lang.alt_native_names, ", ")
+
+
+def _getlang_from(lookup, name):
+    simple = _simplify(name)
+    return _iget(name, lookup) or lookup.get(simple) or _iget(simple, lookup)
 
 
 def getlang_by_name(name):
@@ -413,32 +684,7 @@ def getlang_by_name(name):
     Try to lookup a Language object by name, e.g. 'English', in internal language list.
     Returns None if lookup by language name fails in spec/constants-languages.json.
     """
-    direct_match = _iget(name, _LANGUAGE_NAME_LOOKUP)
-    if direct_match:
-        return direct_match
-    else:
-        simple_name = name.split(",")[0]  # take part before comma
-        simple_name = simple_name.split("(")[0].strip()  # and before any bracket
-        return _LANGUAGE_NAME_LOOKUP.get(simple_name, None)
-
-
-_LANGUAGE_NATIVE_NAME_LOOKUP = {l.native_name: l for l in LANGUAGELIST}
-
-# Enrich _LANGUAGE_NATIVE_NAME_LOOKUP with aliases for list-like names
-new_items = {}
-for lang_native_name, lang_obj in _LANGUAGE_NATIVE_NAME_LOOKUP.items():
-    # Add base native names without modifies in brackets or after comma
-    if "," in lang_native_name:
-        new_native_names = [n.strip() for n in lang_native_name.split(",")]
-        for new_native_name in new_native_names:
-            simple_native_name = new_native_name.split("(")[0].strip()  # text before any bracket
-            if not (simple_native_name in _LANGUAGE_NATIVE_NAME_LOOKUP.keys() or new_native_name in new_items):
-                new_items[simple_native_name] = lang_obj
-    elif "(" in lang_native_name:
-        simple_native_name = lang_native_name.split("(")[0].strip()  # text before any bracket
-        if not (simple_native_name in _LANGUAGE_NATIVE_NAME_LOOKUP.keys() or simple_native_name in new_items):
-            new_items[simple_native_name] = lang_obj
-_LANGUAGE_NATIVE_NAME_LOOKUP.update(new_items)
+    return _getlang_from(_LANGUAGE_NAME_LOOKUP, name)
 
 
 def getlang_by_native_name(native_name):
@@ -446,13 +692,7 @@ def getlang_by_native_name(native_name):
     Try to lookup a Language object by native_name, e.g. 'English', in internal language list.
     Returns None if lookup by language name fails in spec/constants-languages.json.
     """
-    direct_match = _iget(native_name, _LANGUAGE_NATIVE_NAME_LOOKUP)
-    if direct_match:
-        return direct_match
-    else:
-        simple_native_name = native_name.split(",")[0]  # take part before comma
-        simple_native_name = simple_native_name.split("(")[0].strip()  # and before any bracket
-        return _LANGUAGE_NATIVE_NAME_LOOKUP.get(simple_native_name, None)
+    return _getlang_from(_LANGUAGE_NATIVE_NAME_LOOKUP, native_name)
 
 
 def getlang_direction(code):

@@ -121,6 +121,8 @@ def test_main_saves_added_record_in_code_order(add_language_script, known_langua
         "subcode": "XX",
         "name": "Portuguese (XX)",
         "text_direction": languages.LTR_LANGUAGE,
+        "alt_names": [],
+        "alt_native_names": [],
     }
 
 

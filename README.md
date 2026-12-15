@@ -47,10 +47,10 @@ must lookup the language object using the helper method `getlang`:
 >>> from le_utils.constants.languages import getlang
 >>> language_obj = getlang('en')       # lookup language using language code
 >>> language_obj
-Language(native_name='English', primary_code='en', subcode=None, name='English', ka_name=None)
+Language(native_name='English', primary_code='en', subcode=None, name='English', text_direction='ltr', alt_names=[], alt_native_names=[])
 ```
 The function `getlang` will return `None` if the lookup fails. In such cases, you
-can try lookup by name or lookup by alpha2 code (ISO_639-1) methods defined below.
+can try the name lookup methods defined below.
 
 Once you've successfully looked up the language object, you can obtain the internal
 representation language code from the language object's `code` attribute:
@@ -69,15 +69,11 @@ The helper method `getlang_by_name` allows you to lookup a language by name:
 >>> from le_utils.constants.languages import getlang_by_name
 >>> language_obj = getlang_by_name('English')  # lookup language by name
 >>> language_obj
-Language(native_name='English', primary_code='en', subcode=None, name='English', ka_name=None)
+Language(native_name='English', primary_code='en', subcode=None, name='English', text_direction='ltr', alt_names=[], alt_native_names=[])
 ```
 
-The module `le_utils.constants.languages` defines two other language lookup methods:
-  - Use `getlang_by_native_name` for lookup up names by native language name,
-    e.g., you look for 'Français' to find French.
- -  Use `getlang_by_alpha2` to perform lookups using the standard two-letter codes
-    defined in [ISO_639-1](https://en.wikipedia.org/wiki/ISO_639-1) that are
-    supported by the `pycountries` library.
+Use `getlang_by_native_name` to look up a language by its native name,
+e.g., look for 'Français' to find French.
 
 
 #### Useful links

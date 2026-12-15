@@ -16,19 +16,6 @@ IMPORTS = {"json", "logging", "pkgutil", "namedtuple", "unicode_literals"}
 
 EXCLUDED = {
     "content_kinds": {"file_formats"},
-    "languages": {
-        "logger",
-        "lang_name",
-        "lang_obj",
-        "new_items",
-        "new_name",
-        "new_names",
-        "simple_name",
-        "lang_native_name",
-        "new_native_name",
-        "new_native_names",
-        "simple_native_name",
-    },
 }
 
 PINNED_PATH = os.path.join(os.path.dirname(__file__), "pinned_api.json")
