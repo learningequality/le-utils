@@ -3,7 +3,7 @@ from __future__ import unicode_literals
 
 from le_utils.constants import languages
 
-# first_native_name  -- split native_name and return first part
+# first_native_name  -- same as native_name
 ################################################################################
 
 
@@ -22,14 +22,14 @@ def test_first_native_name():
     assert lang_obj.native_name == "Português (Brasil)", "Wrong native_name"
     assert lang_obj.first_native_name == "Português (Brasil)", "Wrong native_name"
 
-    # native name with comma
+    # native name with alternatives
     lang_obj = languages.getlang("tt")
     assert lang_obj is not None, "Tatar not found"
     assert lang_obj.name == "Tatar", "Wrong name"
-    assert lang_obj.native_name == "татарча, tatarça, تاتارچا‎", "Wrong native_name"
+    assert lang_obj.native_name == "татарча", "Wrong native_name"
     assert lang_obj.first_native_name == "татарча", "Wrong first_native_name"
 
-    # native name with comma and brackets
+    # native name without alternatives
     lang_obj = languages.getlang("zh")
     assert lang_obj is not None, "Chinese not found"
     assert lang_obj.name == "Chinese", "Wrong name"

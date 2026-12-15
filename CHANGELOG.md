@@ -29,6 +29,11 @@ Unreleased
   - Added `format_presets.PERSEUS_ARTICLE` (`perseus_article`)
   - Added `languages.Language` fields `alt_names` and `alt_native_names`
   - `languages.Language` is no longer hashable
+  - `languages.Language.name` and `native_name` hold one name; alternatives moved to `alt_names` and `alt_native_names`
+  - `languages.getlang_by_name` and `getlang_by_native_name` still accept the former joined names
+  - `languages.getlang_by_native_name` no longer accepts `ie`'s former "Originally called Occidental; then Interlingue after WWII" or `sd`'s former "سنڌي، سندھی‎"; use "Interlingue", "Occidental", "سنڌي" or "سندھی‎"
+  - `languages.getlang_by_native_name("Español (España)")` returns `es-ES`, not `es`
+  - `languages.Language.first_native_name` equals `native_name`
 
 
 0.2.17 Apr 13, 2026

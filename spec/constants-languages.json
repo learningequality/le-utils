@@ -13,7 +13,7 @@
         "properties": {
             "code": "self.primary_code + \"-\" + self.subcode if self.subcode else self.primary_code",
             "id": "self.code",
-            "first_native_name": "self.native_name.split(\",\")[0]"
+            "first_native_name": "self.native_name"
         }
     },
     "constants": {
@@ -46,9 +46,12 @@
             "native_name": "Acholi",
             "primary_code": "ach",
             "subcode": null,
-            "name": "Acholi; Acooli; Akoli",
+            "name": "Acholi",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Acooli",
+                "Akoli"
+            ],
             "alt_native_names": []
         },
         {
@@ -126,9 +129,11 @@
             "native_name": "دزيرية",
             "primary_code": "arq",
             "subcode": null,
-            "name": "Algerian; Darja",
+            "name": "Algerian",
             "text_direction": "rtl",
-            "alt_names": [],
+            "alt_names": [
+                "Darja"
+            ],
             "alt_native_names": []
         },
         {
@@ -143,13 +148,15 @@
         },
         {
             "id": "av",
-            "native_name": "авар мацӀ, магӀарул мацӀ",
+            "native_name": "авар мацӀ",
             "primary_code": "av",
             "subcode": null,
             "name": "Avaric",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "магӀарул мацӀ"
+            ]
         },
         {
             "id": "awa",
@@ -213,13 +220,16 @@
         },
         {
             "id": "be-tarask",
-            "native_name": "Taraškievica, тарашкевіца, Беларуская клясычны правапіс",
+            "native_name": "Taraškievica",
             "primary_code": "be",
             "subcode": "tarask",
             "name": "Belarusian, Classical Orthography",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "тарашкевіца",
+                "Беларуская клясычны правапіс"
+            ]
         },
         {
             "id": "bg",
@@ -246,9 +256,12 @@
             "native_name": "भोजपुरी",
             "primary_code": "bho",
             "subcode": null,
-            "name": "Bhojpuri; Bajpuri; Bhojapuri",
+            "name": "Bhojpuri",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Bajpuri",
+                "Bhojapuri"
+            ],
             "alt_native_names": []
         },
         {
@@ -296,9 +309,11 @@
             "native_name": "བོད་ཡིག",
             "primary_code": "bo",
             "subcode": null,
-            "name": "Tibetan Standard; Tibetan, Central",
+            "name": "Tibetan Standard",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Tibetan, Central"
+            ],
             "alt_native_names": []
         },
         {
@@ -366,9 +381,11 @@
             "native_name": "Català",
             "primary_code": "ca",
             "subcode": null,
-            "name": "Catalan; Valencian",
+            "name": "Catalan",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Valencian"
+            ],
             "alt_native_names": []
         },
         {
@@ -413,13 +430,15 @@
         },
         {
             "id": "co",
-            "native_name": "corsu, lingua corsa",
+            "native_name": "corsu",
             "primary_code": "co",
             "subcode": null,
             "name": "Corsican",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "lingua corsa"
+            ]
         },
         {
             "id": "cr",
@@ -433,13 +452,15 @@
         },
         {
             "id": "cs",
-            "native_name": "česky, čeština",
+            "native_name": "česky",
             "primary_code": "cs",
             "subcode": null,
             "name": "Czech",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "čeština"
+            ]
         },
         {
             "id": "csx",
@@ -456,9 +477,14 @@
             "native_name": "ѩзыкъ словѣньскъ",
             "primary_code": "cu",
             "subcode": null,
-            "name": "Old Church Slavonic; Church Slavic; Church Slavonic; Old Bulgarian; Old Slavonic",
+            "name": "Old Church Slavonic",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Church Slavic",
+                "Church Slavonic",
+                "Old Bulgarian",
+                "Old Slavonic"
+            ],
             "alt_native_names": []
         },
         {
@@ -516,9 +542,12 @@
             "native_name": "ދިވެހި",
             "primary_code": "dv",
             "subcode": null,
-            "name": "Divehi; Dhivehi; Maldivian",
+            "name": "Divehi",
             "text_direction": "rtl",
-            "alt_names": [],
+            "alt_names": [
+                "Dhivehi",
+                "Maldivian"
+            ],
             "alt_native_names": []
         },
         {
@@ -623,13 +652,17 @@
         },
         {
             "id": "es-ES",
-            "native_name": "Español (España), Castellano",
+            "native_name": "Español (España)",
             "primary_code": "es",
             "subcode": "ES",
-            "name": "Spanish, Spain; Castilian",
+            "name": "Spanish, Spain",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Castilian"
+            ],
+            "alt_native_names": [
+                "Castellano"
+            ]
         },
         {
             "id": "es-MX",
@@ -653,23 +686,27 @@
         },
         {
             "id": "et",
-            "native_name": "eesti, eesti keel",
+            "native_name": "eesti",
             "primary_code": "et",
             "subcode": null,
             "name": "Estonian",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "eesti keel"
+            ]
         },
         {
             "id": "eu",
-            "native_name": "euskara, euskera",
+            "native_name": "euskara",
             "primary_code": "eu",
             "subcode": null,
             "name": "Basque",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "euskera"
+            ]
         },
         {
             "id": "fa",
@@ -683,23 +720,32 @@
         },
         {
             "id": "ff",
-            "native_name": "Fulfulde, Pulaar, Pular",
+            "native_name": "Fulfulde",
             "primary_code": "ff",
             "subcode": null,
-            "name": "Fula; Fulah; Pulaar; Pular",
+            "name": "Fula",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Fulah",
+                "Pulaar",
+                "Pular"
+            ],
+            "alt_native_names": [
+                "Pulaar",
+                "Pular"
+            ]
         },
         {
             "id": "fi",
-            "native_name": "suomi, suomen kieli",
+            "native_name": "suomi",
             "primary_code": "fi",
             "subcode": null,
             "name": "Finnish",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "suomen kieli"
+            ]
         },
         {
             "id": "fil",
@@ -733,13 +779,15 @@
         },
         {
             "id": "fr",
-            "native_name": "Français, langue française",
+            "native_name": "Français",
             "primary_code": "fr",
             "subcode": null,
             "name": "French",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "langue française"
+            ]
         },
         {
             "id": "fr-CA",
@@ -756,9 +804,11 @@
             "native_name": "Fulfulde",
             "primary_code": "ful",
             "subcode": null,
-            "name": "Fula; Fulah",
+            "name": "Fula",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Fulah"
+            ],
             "alt_native_names": []
         },
         {
@@ -766,9 +816,11 @@
             "native_name": "Fulfulde",
             "primary_code": "fuv",
             "subcode": null,
-            "name": "Fulfulde Mbororo; Fulfulde Mbororoore",
+            "name": "Fulfulde Mbororo",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Fulfulde Mbororoore"
+            ],
             "alt_native_names": []
         },
         {
@@ -806,9 +858,11 @@
             "native_name": "Gàidhlig",
             "primary_code": "gd",
             "subcode": null,
-            "name": "Scottish Gaelic; Gaelic",
+            "name": "Scottish Gaelic",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Gaelic"
+            ],
             "alt_native_names": []
         },
         {
@@ -853,42 +907,53 @@
         },
         {
             "id": "gv",
-            "native_name": "Gaelg, Gailck",
+            "native_name": "Gaelg",
             "primary_code": "gv",
             "subcode": null,
             "name": "Manx",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Gailck"
+            ]
         },
         {
             "id": "ha",
-            "native_name": "Hausa, هَوُسَ",
+            "native_name": "Hausa",
             "primary_code": "ha",
             "subcode": null,
             "name": "Hausa",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "هَوُسَ"
+            ]
         },
         {
             "id": "hau",
-            "native_name": "Hausa, هَوُسَ",
+            "native_name": "Hausa",
             "primary_code": "hau",
             "subcode": null,
             "name": "Hausa",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "هَوُسَ"
+            ]
         },
         {
             "id": "hdy",
             "native_name": "Hadiyyisa",
             "primary_code": "hdy",
             "subcode": null,
-            "name": "Hadiyya; Hadiya; Adea; Adiya; Hadia",
+            "name": "Hadiyya",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Hadiya",
+                "Adea",
+                "Adiya",
+                "Hadia"
+            ],
             "alt_native_names": []
         },
         {
@@ -903,13 +968,15 @@
         },
         {
             "id": "hi",
-            "native_name": "हिन्दी, हिंदी",
+            "native_name": "हिन्दी",
             "primary_code": "hi",
             "subcode": null,
             "name": "Hindi",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "हिंदी"
+            ]
         },
         {
             "id": "ho",
@@ -933,22 +1000,27 @@
         },
         {
             "id": "hrx",
-            "native_name": "Hunsrückisch, Hunsrück, Hunsriker",
+            "native_name": "Hunsrückisch",
             "primary_code": "hrx",
             "subcode": null,
             "name": "Hunsrik",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Hunsrück",
+                "Hunsriker"
+            ]
         },
         {
             "id": "ht",
             "native_name": "Kreyòl ayisyen",
             "primary_code": "ht",
             "subcode": null,
-            "name": "Haitian; Haitian Creole",
+            "name": "Haitian",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Haitian Creole"
+            ],
             "alt_native_names": []
         },
         {
@@ -1013,13 +1085,15 @@
         },
         {
             "id": "ie",
-            "native_name": "Originally called Occidental; then Interlingue after WWII",
+            "native_name": "Interlingue",
             "primary_code": "ie",
             "subcode": null,
             "name": "Interlingue",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Occidental"
+            ]
         },
         {
             "id": "ig",
@@ -1043,13 +1117,15 @@
         },
         {
             "id": "ik",
-            "native_name": "Iñupiaq, Iñupiatun",
+            "native_name": "Iñupiaq",
             "primary_code": "ik",
             "subcode": null,
             "name": "Inupiaq",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Iñupiatun"
+            ]
         },
         {
             "id": "io",
@@ -1156,9 +1232,11 @@
             "native_name": "Gĩkũyũ",
             "primary_code": "ki",
             "subcode": null,
-            "name": "Kikuyu; Gikuyu",
+            "name": "Kikuyu",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Gikuyu"
+            ],
             "alt_native_names": []
         },
         {
@@ -1176,9 +1254,11 @@
             "native_name": "Kuanyama",
             "primary_code": "kj",
             "subcode": null,
-            "name": "Kwanyama; Kuanyama",
+            "name": "Kwanyama",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Kuanyama"
+            ],
             "alt_native_names": []
         },
         {
@@ -1193,13 +1273,17 @@
         },
         {
             "id": "kl",
-            "native_name": "kalaallisut, kalaallit oqaasii",
+            "native_name": "kalaallisut",
             "primary_code": "kl",
             "subcode": null,
-            "name": "Kalaallisut, Greenlandic",
+            "name": "Kalaallisut",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Greenlandic"
+            ],
+            "alt_native_names": [
+                "kalaallit oqaasii"
+            ]
         },
         {
             "id": "km",
@@ -1223,13 +1307,15 @@
         },
         {
             "id": "ko",
-            "native_name": "한국어 (韓國語), 조선말 (朝鮮語)",
+            "native_name": "한국어 (韓國語)",
             "primary_code": "ko",
             "subcode": null,
             "name": "Korean",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "조선말 (朝鮮語)"
+            ]
         },
         {
             "id": "kon",
@@ -1253,23 +1339,27 @@
         },
         {
             "id": "ks",
-            "native_name": "कश्मीरी, كشميري‎",
+            "native_name": "कश्मीरी",
             "primary_code": "ks",
             "subcode": null,
             "name": "Kashmiri",
             "text_direction": "rtl",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "كشميري‎"
+            ]
         },
         {
             "id": "ku",
-            "native_name": "Kurdî, كوردی‎",
+            "native_name": "Kurdî",
             "primary_code": "ku",
             "subcode": null,
             "name": "Kurdish",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "كوردی‎"
+            ]
         },
         {
             "id": "kv",
@@ -1296,29 +1386,35 @@
             "native_name": "кыргыз тили",
             "primary_code": "ky",
             "subcode": null,
-            "name": "Kirghiz; Kyrgyz",
+            "name": "Kirghiz",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Kyrgyz"
+            ],
             "alt_native_names": []
         },
         {
             "id": "la",
-            "native_name": "latine, lingua latina",
+            "native_name": "latine",
             "primary_code": "la",
             "subcode": null,
             "name": "Latin",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "lingua latina"
+            ]
         },
         {
             "id": "lb",
             "native_name": "Lëtzebuergesch",
             "primary_code": "lb",
             "subcode": null,
-            "name": "Luxembourgish; Letzeburgesch",
+            "name": "Luxembourgish",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Letzeburgesch"
+            ],
             "alt_native_names": []
         },
         {
@@ -1336,9 +1432,12 @@
             "native_name": "Limburgs",
             "primary_code": "li",
             "subcode": null,
-            "name": "Limburgish; Limburgan; Limburger",
+            "name": "Limburgish",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Limburgan",
+                "Limburger"
+            ],
             "alt_native_names": []
         },
         {
@@ -1356,9 +1455,12 @@
             "native_name": "Lakhota",
             "primary_code": "lkt",
             "subcode": null,
-            "name": "Lakhota; Lakotiyapi; Teton",
+            "name": "Lakhota",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Lakotiyapi",
+                "Teton"
+            ],
             "alt_native_names": []
         },
         {
@@ -1403,13 +1505,15 @@
         },
         {
             "id": "lua",
-            "native_name": "Luba-Kasai, Tshiluba",
+            "native_name": "Luba-Kasai",
             "primary_code": "lua",
             "subcode": null,
             "name": "Luba-Kasai",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Tshiluba"
+            ]
         },
         {
             "id": "lv",
@@ -1426,9 +1530,13 @@
             "native_name": "Oluwanga",
             "primary_code": "lwg",
             "subcode": null,
-            "name": "Oluwanga; Oluhanga; Hanga; Kawanga",
+            "name": "Oluwanga",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Oluhanga",
+                "Hanga",
+                "Kawanga"
+            ],
             "alt_native_names": []
         },
         {
@@ -1443,13 +1551,15 @@
         },
         {
             "id": "mai",
-            "native_name": "थिली, মৈথিলী",
+            "native_name": "थिली",
             "primary_code": "mai",
             "subcode": null,
             "name": "Maithili",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "মৈথিলী"
+            ]
         },
         {
             "id": "mg",
@@ -1533,13 +1643,15 @@
         },
         {
             "id": "ms",
-            "native_name": "bahasa Melayu, بهاس ملايو‎",
+            "native_name": "bahasa Melayu",
             "primary_code": "ms",
             "subcode": null,
             "name": "Malay",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "بهاس ملايو‎"
+            ]
         },
         {
             "id": "mt",
@@ -1563,13 +1675,17 @@
         },
         {
             "id": "mwr",
-            "native_name": "मारवाड़ी, مارواڑی",
+            "native_name": "मारवाड़ी",
             "primary_code": "mwr",
             "subcode": null,
-            "name": "Marwari; Marwadi",
+            "name": "Marwari",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Marwadi"
+            ],
+            "alt_native_names": [
+                "مارواڑی"
+            ]
         },
         {
             "id": "my",
@@ -1593,13 +1709,17 @@
         },
         {
             "id": "myx",
-            "native_name": "Lumasaaba, Masaaba",
+            "native_name": "Lumasaaba",
             "primary_code": "myx",
             "subcode": null,
-            "name": "Masaaba; Bagisu",
+            "name": "Masaaba",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Bagisu"
+            ],
+            "alt_native_names": [
+                "Masaaba"
+            ]
         },
         {
             "id": "na",
@@ -1653,13 +1773,15 @@
         },
         {
             "id": "new",
-            "native_name": "नेपाल भाषा, नेवाः भाय्",
+            "native_name": "नेपाल भाषा",
             "primary_code": "new",
             "subcode": null,
             "name": "Newari",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "नेवाः भाय्"
+            ]
         },
         {
             "id": "ng",
@@ -1673,13 +1795,15 @@
         },
         {
             "id": "nl",
-            "native_name": "Nederlands, Vlaams",
+            "native_name": "Nederlands",
             "primary_code": "nl",
             "subcode": null,
             "name": "Dutch",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Vlaams"
+            ]
         },
         {
             "id": "nn",
@@ -1713,13 +1837,16 @@
         },
         {
             "id": "nso",
-            "native_name": "Sepedi, Sesotho sa Leboa, Pedi",
+            "native_name": "Sepedi",
             "primary_code": "nso",
             "subcode": null,
             "name": "Northern Sotho",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Sesotho sa Leboa",
+                "Pedi"
+            ]
         },
         {
             "id": "nsp",
@@ -1733,23 +1860,32 @@
         },
         {
             "id": "nv",
-            "native_name": "Diné bizaad, Dinékʼehǰí",
+            "native_name": "Diné bizaad",
             "primary_code": "nv",
             "subcode": null,
-            "name": "Navajo; Navaho",
+            "name": "Navajo",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Navaho"
+            ],
+            "alt_native_names": [
+                "Dinékʼehǰí"
+            ]
         },
         {
             "id": "ny",
-            "native_name": "chiCheŵa, chinyanja",
+            "native_name": "chiCheŵa",
             "primary_code": "ny",
             "subcode": null,
-            "name": "Chichewa; Chewa; Nyanja",
+            "name": "Chichewa",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Chewa",
+                "Nyanja"
+            ],
+            "alt_native_names": [
+                "chinyanja"
+            ]
         },
         {
             "id": "nya",
@@ -1766,9 +1902,12 @@
             "native_name": "Runyankore",
             "primary_code": "nyn",
             "subcode": null,
-            "name": "Nyankore; Nkole; Nyankole",
+            "name": "Nyankore",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Nkole",
+                "Nyankole"
+            ],
             "alt_native_names": []
         },
         {
@@ -1786,9 +1925,11 @@
             "native_name": "ᐊᓂᔑᓈᐯᒧᐎᓐ",
             "primary_code": "oj",
             "subcode": null,
-            "name": "Ojibwe; Ojibwa",
+            "name": "Ojibwe",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Ojibwa"
+            ],
             "alt_native_names": []
         },
         {
@@ -1826,20 +1967,26 @@
             "native_name": "ирон æвзаг",
             "primary_code": "os",
             "subcode": null,
-            "name": "Ossetian; Ossetic",
+            "name": "Ossetian",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Ossetic"
+            ],
             "alt_native_names": []
         },
         {
             "id": "pa",
-            "native_name": "ਪੰਜਾਬੀ, پنجابی‎",
+            "native_name": "ਪੰਜਾਬੀ",
             "primary_code": "pa",
             "subcode": null,
-            "name": "Panjabi; Punjabi",
+            "name": "Panjabi",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Punjabi"
+            ],
+            "alt_native_names": [
+                "پنجابی‎"
+            ]
         },
         {
             "id": "pbt",
@@ -1926,9 +2073,11 @@
             "native_name": "پښتو",
             "primary_code": "ps",
             "subcode": null,
-            "name": "Pashto; Pushto",
+            "name": "Pashto",
             "text_direction": "rtl",
-            "alt_names": [],
+            "alt_names": [
+                "Pushto"
+            ],
             "alt_native_names": []
         },
         {
@@ -1963,13 +2112,15 @@
         },
         {
             "id": "qu",
-            "native_name": "Runa Simi, Kichwa",
+            "native_name": "Runa Simi",
             "primary_code": "qu",
             "subcode": null,
             "name": "Quechua",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Kichwa"
+            ]
         },
         {
             "id": "que",
@@ -2006,9 +2157,12 @@
             "native_name": "română",
             "primary_code": "ro",
             "subcode": null,
-            "name": "Romanian; Moldavian; Moldovan",
+            "name": "Romanian",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Moldavian",
+                "Moldovan"
+            ],
             "alt_native_names": []
         },
         {
@@ -2083,13 +2237,16 @@
         },
         {
             "id": "sd",
-            "native_name": "सिन्धी, سنڌي، سندھی‎",
+            "native_name": "सिन्धी",
             "primary_code": "sd",
             "subcode": null,
             "name": "Sindhi",
             "text_direction": "rtl",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "سنڌي",
+                "سندھی‎"
+            ]
         },
         {
             "id": "se",
@@ -2116,9 +2273,11 @@
             "native_name": "සිංහල",
             "primary_code": "si",
             "subcode": null,
-            "name": "Sinhala; Sinhalese",
+            "name": "Sinhala",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Sinhalese"
+            ],
             "alt_native_names": []
         },
         {
@@ -2126,9 +2285,13 @@
             "native_name": "Sidaamu Afoo",
             "primary_code": "sid",
             "subcode": null,
-            "name": "Sidamo; Sidaamu afii; Sidaama; Sidama",
+            "name": "Sidamo",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Sidaamu afii",
+                "Sidaama",
+                "Sidama"
+            ],
             "alt_native_names": []
         },
         {
@@ -2193,13 +2356,15 @@
         },
         {
             "id": "so",
-            "native_name": "Soomaaliga, af Soomaali",
+            "native_name": "Soomaaliga",
             "primary_code": "so",
             "subcode": null,
             "name": "Somali",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "af Soomaali"
+            ]
         },
         {
             "id": "som",
@@ -2383,13 +2548,16 @@
         },
         {
             "id": "tg",
-            "native_name": "тоҷикӣ, toğikī, تاجیکی‎",
+            "native_name": "тоҷикӣ",
             "primary_code": "tg",
             "subcode": null,
             "name": "Tajik",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "toğikī",
+                "تاجیکی‎"
+            ]
         },
         {
             "id": "th",
@@ -2433,13 +2601,15 @@
         },
         {
             "id": "tk",
-            "native_name": "Türkmen, Түркмен",
+            "native_name": "Türkmen",
             "primary_code": "tk",
             "subcode": null,
             "name": "Turkmen",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Түркмен"
+            ]
         },
         {
             "id": "tl",
@@ -2513,13 +2683,16 @@
         },
         {
             "id": "tt",
-            "native_name": "татарча, tatarça, تاتارچا‎",
+            "native_name": "татарча",
             "primary_code": "tt",
             "subcode": null,
             "name": "Tatar",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "tatarça",
+                "تاتارچا‎"
+            ]
         },
         {
             "id": "tum",
@@ -2533,13 +2706,19 @@
         },
         {
             "id": "tuv",
-            "native_name": "Ng’aturkana, Ng'aturkana",
+            "native_name": "Ng’aturkana",
             "primary_code": "tuv",
             "subcode": null,
-            "name": "Turkana; Turkwana; Buma; Bume",
+            "name": "Turkana",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Turkwana",
+                "Buma",
+                "Bume"
+            ],
+            "alt_native_names": [
+                "Ng'aturkana"
+            ]
         },
         {
             "id": "tw",
@@ -2563,13 +2742,17 @@
         },
         {
             "id": "ug",
-            "native_name": "Uyƣurqə, ئۇيغۇرچە‎",
+            "native_name": "Uyƣurqə",
             "primary_code": "ug",
             "subcode": null,
-            "name": "Uighur; Uyghur",
+            "name": "Uighur",
             "text_direction": "rtl",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Uyghur"
+            ],
+            "alt_native_names": [
+                "ئۇيغۇرچە‎"
+            ]
         },
         {
             "id": "uk",
@@ -2613,23 +2796,28 @@
         },
         {
             "id": "uz",
-            "native_name": "zbek, Ўзбек, أۇزبېك‎",
+            "native_name": "zbek",
             "primary_code": "uz",
             "subcode": null,
             "name": "Uzbek",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Ўзбек",
+                "أۇزبېك‎"
+            ]
         },
         {
             "id": "ve",
-            "native_name": "Tshivenḓa, Tshivenda",
+            "native_name": "Tshivenḓa",
             "primary_code": "ve",
             "subcode": null,
             "name": "Venda",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Tshivenda"
+            ]
         },
         {
             "id": "vi",
@@ -2666,9 +2854,13 @@
             "native_name": "Wolaytta",
             "primary_code": "wal",
             "subcode": null,
-            "name": "Wolaytta; Borodda; Uba; Ometo",
+            "name": "Wolaytta",
             "text_direction": "ltr",
-            "alt_names": [],
+            "alt_names": [
+                "Borodda",
+                "Uba",
+                "Ometo"
+            ],
             "alt_native_names": []
         },
         {
@@ -2723,13 +2915,15 @@
         },
         {
             "id": "xog",
-            "native_name": "Lusoga, Olusoga",
+            "native_name": "Lusoga",
             "primary_code": "xog",
             "subcode": null,
             "name": "Soga",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Olusoga"
+            ]
         },
         {
             "id": "yao",
@@ -2773,13 +2967,17 @@
         },
         {
             "id": "za",
-            "native_name": "Saɯ cueŋƅ, Saw cuengh",
+            "native_name": "Saɯ cueŋƅ",
             "primary_code": "za",
             "subcode": null,
-            "name": "Zhuang; Chuang",
+            "name": "Zhuang",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Chuang"
+            ],
+            "alt_native_names": [
+                "Saw cuengh"
+            ]
         },
         {
             "id": "zh",
