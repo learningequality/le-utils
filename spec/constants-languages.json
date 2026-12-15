@@ -1,0 +1,2311 @@
+{
+    "namedtuple": {
+        "name": "Language",
+        "fields": [
+            "native_name",
+            "primary_code",
+            "subcode",
+            "name",
+            "text_direction"
+        ],
+        "properties": {
+            "code": "self.primary_code + \"-\" + self.subcode if self.subcode else self.primary_code",
+            "id": "self.code",
+            "first_native_name": "self.native_name.split(\",\")[0]"
+        }
+    },
+    "constants": {
+        "LTR_LANGUAGE": "ltr",
+        "RTL_LANGUAGE": "rtl"
+    },
+    "records": [
+        {
+            "id": "aa",
+            "native_name": "Afaraf",
+            "primary_code": "aa",
+            "subcode": null,
+            "name": "Afar",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ab",
+            "native_name": "аҧсуа",
+            "primary_code": "ab",
+            "subcode": null,
+            "name": "Abkhaz",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ach",
+            "native_name": "Acholi",
+            "primary_code": "ach",
+            "subcode": null,
+            "name": "Acholi; Acooli; Akoli",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ae",
+            "native_name": "avesta",
+            "primary_code": "ae",
+            "subcode": null,
+            "name": "Avestan",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "af",
+            "native_name": "Afrikaans",
+            "primary_code": "af",
+            "subcode": null,
+            "name": "Afrikaans",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ak",
+            "native_name": "Akan",
+            "primary_code": "ak",
+            "subcode": null,
+            "name": "Akan",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "aka",
+            "native_name": "Akan",
+            "primary_code": "aka",
+            "subcode": null,
+            "name": "Akan",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "am",
+            "native_name": "አማርኛ",
+            "primary_code": "am",
+            "subcode": null,
+            "name": "Amharic",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "an",
+            "native_name": "Aragonés",
+            "primary_code": "an",
+            "subcode": null,
+            "name": "Aragonese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ar",
+            "native_name": "العربية",
+            "primary_code": "ar",
+            "subcode": null,
+            "name": "Arabic",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "arq",
+            "native_name": "دزيرية",
+            "primary_code": "arq",
+            "subcode": null,
+            "name": "Algerian; Darja",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "as",
+            "native_name": "অসমীয়া",
+            "primary_code": "as",
+            "subcode": null,
+            "name": "Assamese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "av",
+            "native_name": "авар мацӀ, магӀарул мацӀ",
+            "primary_code": "av",
+            "subcode": null,
+            "name": "Avaric",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "awa",
+            "native_name": "अवधी",
+            "primary_code": "awa",
+            "subcode": null,
+            "name": "Awadhi",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ay",
+            "native_name": "aymar aru",
+            "primary_code": "ay",
+            "subcode": null,
+            "name": "Aymara",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "az",
+            "native_name": "azərbaycan dili",
+            "primary_code": "az",
+            "subcode": null,
+            "name": "Azerbaijani",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ba",
+            "native_name": "башҡорт теле",
+            "primary_code": "ba",
+            "subcode": null,
+            "name": "Bashkir",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "bcc",
+            "native_name": "Southern Balochi",
+            "primary_code": "bcc",
+            "subcode": null,
+            "name": "Southern Balochi",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "be",
+            "native_name": "Беларуская",
+            "primary_code": "be",
+            "subcode": null,
+            "name": "Belarusian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "be-tarask",
+            "native_name": "Taraškievica, тарашкевіца, Беларуская клясычны правапіс",
+            "primary_code": "be",
+            "subcode": "tarask",
+            "name": "Belarusian, Classical Orthography",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "bg",
+            "native_name": "български език",
+            "primary_code": "bg",
+            "subcode": null,
+            "name": "Bulgarian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "bh",
+            "native_name": "भोजपुरी",
+            "primary_code": "bh",
+            "subcode": null,
+            "name": "Bihari",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "bho",
+            "native_name": "भोजपुरी",
+            "primary_code": "bho",
+            "subcode": null,
+            "name": "Bhojpuri; Bajpuri; Bhojapuri",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "bi",
+            "native_name": "Bislama",
+            "primary_code": "bi",
+            "subcode": null,
+            "name": "Bislama",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "bm",
+            "native_name": "bamanankan",
+            "primary_code": "bm",
+            "subcode": null,
+            "name": "Bambara",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "bma",
+            "native_name": "Lame",
+            "primary_code": "bma",
+            "subcode": null,
+            "name": "Lame",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "bn",
+            "native_name": "বাংলা",
+            "primary_code": "bn",
+            "subcode": null,
+            "name": "Bengali",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "bo",
+            "native_name": "བོད་ཡིག",
+            "primary_code": "bo",
+            "subcode": null,
+            "name": "Tibetan Standard; Tibetan, Central",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "bog",
+            "native_name": "Bamako Sign Language",
+            "primary_code": "bog",
+            "subcode": null,
+            "name": "Bamako Sign Language",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "br",
+            "native_name": "brezhoneg",
+            "primary_code": "br",
+            "subcode": null,
+            "name": "Breton",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "brh",
+            "native_name": "Brahui",
+            "primary_code": "brh",
+            "subcode": null,
+            "name": "Brahui",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "bs",
+            "native_name": "bosanski jezik",
+            "primary_code": "bs",
+            "subcode": null,
+            "name": "Bosnian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "bug",
+            "native_name": "Buginese",
+            "primary_code": "bug",
+            "subcode": null,
+            "name": "Buginese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "bxk",
+            "native_name": "Bukusu",
+            "primary_code": "bxk",
+            "subcode": null,
+            "name": "Bukusu",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ca",
+            "native_name": "Català",
+            "primary_code": "ca",
+            "subcode": null,
+            "name": "Catalan; Valencian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ce",
+            "native_name": "нохчийн мотт",
+            "primary_code": "ce",
+            "subcode": null,
+            "name": "Chechen",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ceb",
+            "native_name": "Cebuano",
+            "primary_code": "ceb",
+            "subcode": null,
+            "name": "Cebuano",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ch",
+            "native_name": "Chamoru",
+            "primary_code": "ch",
+            "subcode": null,
+            "name": "Chamorro",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "cho",
+            "native_name": "Choctaw",
+            "primary_code": "cho",
+            "subcode": null,
+            "name": "Choctaw",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "co",
+            "native_name": "corsu, lingua corsa",
+            "primary_code": "co",
+            "subcode": null,
+            "name": "Corsican",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "cr",
+            "native_name": "ᓀᐦᐃᔭᐍᐏᐣ",
+            "primary_code": "cr",
+            "subcode": null,
+            "name": "Cree",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "cs",
+            "native_name": "česky, čeština",
+            "primary_code": "cs",
+            "subcode": null,
+            "name": "Czech",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "csx",
+            "native_name": "Cambodian Sign Language",
+            "primary_code": "csx",
+            "subcode": null,
+            "name": "Cambodian Sign Language",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "cu",
+            "native_name": "ѩзыкъ словѣньскъ",
+            "primary_code": "cu",
+            "subcode": null,
+            "name": "Old Church Slavonic; Church Slavic; Church Slavonic; Old Bulgarian; Old Slavonic",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "cv",
+            "native_name": "чӑваш чӗлхи",
+            "primary_code": "cv",
+            "subcode": null,
+            "name": "Chuvash",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "cy",
+            "native_name": "Cymraeg",
+            "primary_code": "cy",
+            "subcode": null,
+            "name": "Welsh",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "da",
+            "native_name": "Dansk",
+            "primary_code": "da",
+            "subcode": null,
+            "name": "Danish",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "de",
+            "native_name": "Deutsch",
+            "primary_code": "de",
+            "subcode": null,
+            "name": "German",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "dty",
+            "native_name": "Dotyali",
+            "primary_code": "dty",
+            "subcode": null,
+            "name": "Dotyali",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "dv",
+            "native_name": "ދިވެހި",
+            "primary_code": "dv",
+            "subcode": null,
+            "name": "Divehi; Dhivehi; Maldivian",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "ee",
+            "native_name": "Eʋegbe",
+            "primary_code": "ee",
+            "subcode": null,
+            "name": "Ewe",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "efi",
+            "native_name": "Efik",
+            "primary_code": "efi",
+            "subcode": null,
+            "name": "Efik",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "el",
+            "native_name": "Ελληνικά",
+            "primary_code": "el",
+            "subcode": null,
+            "name": "Greek, Modern",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "en",
+            "native_name": "English",
+            "primary_code": "en",
+            "subcode": null,
+            "name": "English",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "en-GB",
+            "native_name": "British English",
+            "primary_code": "en",
+            "subcode": "GB",
+            "name": "English, Britain",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "en-PT",
+            "native_name": "Argh! Pirates!",
+            "primary_code": "en",
+            "subcode": "PT",
+            "name": "English, Pirate",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "enq",
+            "native_name": "Enga",
+            "primary_code": "enq",
+            "subcode": null,
+            "name": "Enga",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "eo",
+            "native_name": "Esperanto",
+            "primary_code": "eo",
+            "subcode": null,
+            "name": "Esperanto",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "es",
+            "native_name": "Español",
+            "primary_code": "es",
+            "subcode": null,
+            "name": "Spanish",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "es-AR",
+            "native_name": "Español (Argentina)",
+            "primary_code": "es",
+            "subcode": "AR",
+            "name": "Spanish, Argentina",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "es-ES",
+            "native_name": "Español (España), Castellano",
+            "primary_code": "es",
+            "subcode": "ES",
+            "name": "Spanish, Spain; Castilian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "es-MX",
+            "native_name": "Español (Mexico)",
+            "primary_code": "es",
+            "subcode": "MX",
+            "name": "Spanish, Mexico",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "es-NI",
+            "native_name": "Español (Nicaragua)",
+            "primary_code": "es",
+            "subcode": "NI",
+            "name": "Spanish, Nicaragua",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "et",
+            "native_name": "eesti, eesti keel",
+            "primary_code": "et",
+            "subcode": null,
+            "name": "Estonian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "eu",
+            "native_name": "euskara, euskera",
+            "primary_code": "eu",
+            "subcode": null,
+            "name": "Basque",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "fa",
+            "native_name": "فارسی",
+            "primary_code": "fa",
+            "subcode": null,
+            "name": "Persian",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "ff",
+            "native_name": "Fulfulde, Pulaar, Pular",
+            "primary_code": "ff",
+            "subcode": null,
+            "name": "Fula; Fulah; Pulaar; Pular",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "fi",
+            "native_name": "suomi, suomen kieli",
+            "primary_code": "fi",
+            "subcode": null,
+            "name": "Finnish",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "fil",
+            "native_name": "Pilipino",
+            "primary_code": "fil",
+            "subcode": null,
+            "name": "Filipino",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "fj",
+            "native_name": "vosa Vakaviti",
+            "primary_code": "fj",
+            "subcode": null,
+            "name": "Fijian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "fo",
+            "native_name": "føroyskt",
+            "primary_code": "fo",
+            "subcode": null,
+            "name": "Faroese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "fr",
+            "native_name": "Français, langue française",
+            "primary_code": "fr",
+            "subcode": null,
+            "name": "French",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "fr-CA",
+            "native_name": "Français (Canada)",
+            "primary_code": "fr",
+            "subcode": "CA",
+            "name": "French, Canada",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ful",
+            "native_name": "Fulfulde",
+            "primary_code": "ful",
+            "subcode": null,
+            "name": "Fula; Fulah",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "fuv",
+            "native_name": "Fulfulde",
+            "primary_code": "fuv",
+            "subcode": null,
+            "name": "Fulfulde Mbororo; Fulfulde Mbororoore",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "fy",
+            "native_name": "Frysk",
+            "primary_code": "fy",
+            "subcode": null,
+            "name": "Western Frisian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "fy-NL",
+            "native_name": "Frysk",
+            "primary_code": "fy",
+            "subcode": "NL",
+            "name": "Frisian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ga",
+            "native_name": "Gaeilge",
+            "primary_code": "ga",
+            "subcode": null,
+            "name": "Irish",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "gd",
+            "native_name": "Gàidhlig",
+            "primary_code": "gd",
+            "subcode": null,
+            "name": "Scottish Gaelic; Gaelic",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "gl",
+            "native_name": "Galego",
+            "primary_code": "gl",
+            "subcode": null,
+            "name": "Galician",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "gn",
+            "native_name": "Avañeẽ",
+            "primary_code": "gn",
+            "subcode": null,
+            "name": "Guaraní",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "gu",
+            "native_name": "ગુજરાતી",
+            "primary_code": "gu",
+            "subcode": null,
+            "name": "Gujarati",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "guz",
+            "native_name": "Ekegusii",
+            "primary_code": "guz",
+            "subcode": null,
+            "name": "Gusii",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "gv",
+            "native_name": "Gaelg, Gailck",
+            "primary_code": "gv",
+            "subcode": null,
+            "name": "Manx",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ha",
+            "native_name": "Hausa, هَوُسَ",
+            "primary_code": "ha",
+            "subcode": null,
+            "name": "Hausa",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "hau",
+            "native_name": "Hausa, هَوُسَ",
+            "primary_code": "hau",
+            "subcode": null,
+            "name": "Hausa",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "hdy",
+            "native_name": "Hadiyyisa",
+            "primary_code": "hdy",
+            "subcode": null,
+            "name": "Hadiyya; Hadiya; Adea; Adiya; Hadia",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "he",
+            "native_name": "עברית",
+            "primary_code": "he",
+            "subcode": null,
+            "name": "Hebrew (modern)",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "hi",
+            "native_name": "हिन्दी, हिंदी",
+            "primary_code": "hi",
+            "subcode": null,
+            "name": "Hindi",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ho",
+            "native_name": "Hiri Motu",
+            "primary_code": "ho",
+            "subcode": null,
+            "name": "Hiri Motu",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "hr",
+            "native_name": "hrvatski",
+            "primary_code": "hr",
+            "subcode": null,
+            "name": "Croatian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "hrx",
+            "native_name": "Hunsrückisch, Hunsrück, Hunsriker",
+            "primary_code": "hrx",
+            "subcode": null,
+            "name": "Hunsrik",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ht",
+            "native_name": "Kreyòl ayisyen",
+            "primary_code": "ht",
+            "subcode": null,
+            "name": "Haitian; Haitian Creole",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "hu",
+            "native_name": "Magyar",
+            "primary_code": "hu",
+            "subcode": null,
+            "name": "Hungarian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "hy",
+            "native_name": "Հայերեն",
+            "primary_code": "hy",
+            "subcode": null,
+            "name": "Armenian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "hz",
+            "native_name": "Otjiherero",
+            "primary_code": "hz",
+            "subcode": null,
+            "name": "Herero",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ia",
+            "native_name": "Interlingua",
+            "primary_code": "ia",
+            "subcode": null,
+            "name": "Interlingua",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ibo",
+            "native_name": "Asụsụ Igbo",
+            "primary_code": "ibo",
+            "subcode": null,
+            "name": "Igbo",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "id",
+            "native_name": "Bahasa Indonesia",
+            "primary_code": "id",
+            "subcode": null,
+            "name": "Indonesian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ie",
+            "native_name": "Originally called Occidental; then Interlingue after WWII",
+            "primary_code": "ie",
+            "subcode": null,
+            "name": "Interlingue",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ig",
+            "native_name": "Asụsụ Igbo",
+            "primary_code": "ig",
+            "subcode": null,
+            "name": "Igbo",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ii",
+            "native_name": "ꆈꌠ꒿ Nuosuhxop",
+            "primary_code": "ii",
+            "subcode": null,
+            "name": "Nuosu",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ik",
+            "native_name": "Iñupiaq, Iñupiatun",
+            "primary_code": "ik",
+            "subcode": null,
+            "name": "Inupiaq",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "io",
+            "native_name": "Ido",
+            "primary_code": "io",
+            "subcode": null,
+            "name": "Ido",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "is",
+            "native_name": "Íslenska",
+            "primary_code": "is",
+            "subcode": null,
+            "name": "Icelandic",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "it",
+            "native_name": "Italiano",
+            "primary_code": "it",
+            "subcode": null,
+            "name": "Italian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "iu",
+            "native_name": "ᐃᓄᒃᑎᑐᑦ",
+            "primary_code": "iu",
+            "subcode": null,
+            "name": "Inuktitut",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ja",
+            "native_name": "日本語 (にほんご／にっぽんご)",
+            "primary_code": "ja",
+            "subcode": null,
+            "name": "Japanese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "jv",
+            "native_name": "basa Jawa",
+            "primary_code": "jv",
+            "subcode": null,
+            "name": "Javanese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ka",
+            "native_name": "ქართული",
+            "primary_code": "ka",
+            "subcode": null,
+            "name": "Georgian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "kak",
+            "native_name": "Kalanguya",
+            "primary_code": "kak",
+            "subcode": null,
+            "name": "Kalanguya",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "kam",
+            "native_name": "Kikamba",
+            "primary_code": "kam",
+            "subcode": null,
+            "name": "Kamba (Kenya)",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "kg",
+            "native_name": "KiKongo",
+            "primary_code": "kg",
+            "subcode": null,
+            "name": "Kongo",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ki",
+            "native_name": "Gĩkũyũ",
+            "primary_code": "ki",
+            "subcode": null,
+            "name": "Kikuyu; Gikuyu",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "kik",
+            "native_name": "Gĩkũyũ",
+            "primary_code": "kik",
+            "subcode": null,
+            "name": "Kikuyu",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "kj",
+            "native_name": "Kuanyama",
+            "primary_code": "kj",
+            "subcode": null,
+            "name": "Kwanyama; Kuanyama",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "kk",
+            "native_name": "Қазақ тілі",
+            "primary_code": "kk",
+            "subcode": null,
+            "name": "Kazakh",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "kl",
+            "native_name": "kalaallisut, kalaallit oqaasii",
+            "primary_code": "kl",
+            "subcode": null,
+            "name": "Kalaallisut, Greenlandic",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "km",
+            "native_name": "ភាសាខ្មែរ",
+            "primary_code": "km",
+            "subcode": null,
+            "name": "Khmer",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "kn",
+            "native_name": "ಕನ್ನಡ",
+            "primary_code": "kn",
+            "subcode": null,
+            "name": "Kannada",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ko",
+            "native_name": "한국어 (韓國語), 조선말 (朝鮮語)",
+            "primary_code": "ko",
+            "subcode": null,
+            "name": "Korean",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "kon",
+            "native_name": "KiKongo",
+            "primary_code": "kon",
+            "subcode": null,
+            "name": "Kongo",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "kr",
+            "native_name": "Kanuri",
+            "primary_code": "kr",
+            "subcode": null,
+            "name": "Kanuri",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ks",
+            "native_name": "कश्मीरी, كشميري‎",
+            "primary_code": "ks",
+            "subcode": null,
+            "name": "Kashmiri",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "ku",
+            "native_name": "Kurdî, كوردی‎",
+            "primary_code": "ku",
+            "subcode": null,
+            "name": "Kurdish",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "kv",
+            "native_name": "коми кыв",
+            "primary_code": "kv",
+            "subcode": null,
+            "name": "Komi",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "kw",
+            "native_name": "Kernewek",
+            "primary_code": "kw",
+            "subcode": null,
+            "name": "Cornish",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ky",
+            "native_name": "кыргыз тили",
+            "primary_code": "ky",
+            "subcode": null,
+            "name": "Kirghiz; Kyrgyz",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "la",
+            "native_name": "latine, lingua latina",
+            "primary_code": "la",
+            "subcode": null,
+            "name": "Latin",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "lb",
+            "native_name": "Lëtzebuergesch",
+            "primary_code": "lb",
+            "subcode": null,
+            "name": "Luxembourgish; Letzeburgesch",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "lg",
+            "native_name": "Luganda",
+            "primary_code": "lg",
+            "subcode": null,
+            "name": "Luganda",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "li",
+            "native_name": "Limburgs",
+            "primary_code": "li",
+            "subcode": null,
+            "name": "Limburgish; Limburgan; Limburger",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "lin",
+            "native_name": "Lingála",
+            "primary_code": "lin",
+            "subcode": null,
+            "name": "Lingala",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "lkt",
+            "native_name": "Lakhota",
+            "primary_code": "lkt",
+            "subcode": null,
+            "name": "Lakhota; Lakotiyapi; Teton",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ln",
+            "native_name": "Lingála",
+            "primary_code": "ln",
+            "subcode": null,
+            "name": "Lingala",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "lo",
+            "native_name": "ພາສາລາວ",
+            "primary_code": "lo",
+            "subcode": null,
+            "name": "Lao",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "lt",
+            "native_name": "lietuvių kalba",
+            "primary_code": "lt",
+            "subcode": null,
+            "name": "Lithuanian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "lu",
+            "native_name": "Luba-Katanga",
+            "primary_code": "lu",
+            "subcode": null,
+            "name": "Luba-Katanga",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "lua",
+            "native_name": "Luba-Kasai, Tshiluba",
+            "primary_code": "lua",
+            "subcode": null,
+            "name": "Luba-Kasai",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "lv",
+            "native_name": "latviešu valoda",
+            "primary_code": "lv",
+            "subcode": null,
+            "name": "Latvian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "lwg",
+            "native_name": "Oluwanga",
+            "primary_code": "lwg",
+            "subcode": null,
+            "name": "Oluwanga; Oluhanga; Hanga; Kawanga",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "lws",
+            "native_name": "Malawian Sign Language",
+            "primary_code": "lws",
+            "subcode": null,
+            "name": "Malawian Sign Language",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "mai",
+            "native_name": "थिली, মৈথিলী",
+            "primary_code": "mai",
+            "subcode": null,
+            "name": "Maithili",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "mg",
+            "native_name": "Malagasy fiteny",
+            "primary_code": "mg",
+            "subcode": null,
+            "name": "Malagasy",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "mh",
+            "native_name": "Kajin M̧ajeļ",
+            "primary_code": "mh",
+            "subcode": null,
+            "name": "Marshallese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "mi",
+            "native_name": "te reo Māori",
+            "primary_code": "mi",
+            "subcode": null,
+            "name": "Māori",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "mk",
+            "native_name": "македонски јазик",
+            "primary_code": "mk",
+            "subcode": null,
+            "name": "Macedonian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ml",
+            "native_name": "മലയാളം",
+            "primary_code": "ml",
+            "subcode": null,
+            "name": "Malayalam",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "mlg",
+            "native_name": "fiteny malagasy",
+            "primary_code": "mlg",
+            "subcode": null,
+            "name": "Malagasy",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "mn",
+            "native_name": "монгол",
+            "primary_code": "mn",
+            "subcode": null,
+            "name": "Mongolian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "mr",
+            "native_name": "मराठी",
+            "primary_code": "mr",
+            "subcode": null,
+            "name": "Marathi (Marāṭhī)",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ms",
+            "native_name": "bahasa Melayu, بهاس ملايو‎",
+            "primary_code": "ms",
+            "subcode": null,
+            "name": "Malay",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "mt",
+            "native_name": "Malti",
+            "primary_code": "mt",
+            "subcode": null,
+            "name": "Maltese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "mul",
+            "native_name": "Multiple languages",
+            "primary_code": "mul",
+            "subcode": null,
+            "name": "Multiple languages",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "mwr",
+            "native_name": "मारवाड़ी, مارواڑی",
+            "primary_code": "mwr",
+            "subcode": null,
+            "name": "Marwari; Marwadi",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "my",
+            "native_name": "ဗမာစာ",
+            "primary_code": "my",
+            "subcode": null,
+            "name": "Burmese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "myk",
+            "native_name": "Mamara Senoufo",
+            "primary_code": "myk",
+            "subcode": null,
+            "name": "Mamara Senoufo",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "myx",
+            "native_name": "Lumasaaba, Masaaba",
+            "primary_code": "myx",
+            "subcode": null,
+            "name": "Masaaba; Bagisu",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "na",
+            "native_name": "Ekakairũ Naoero",
+            "primary_code": "na",
+            "subcode": null,
+            "name": "Nauru",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "nb",
+            "native_name": "Norsk bokmål",
+            "primary_code": "nb",
+            "subcode": null,
+            "name": "Norwegian Bokmål",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "nd",
+            "native_name": "isiNdebele",
+            "primary_code": "nd",
+            "subcode": null,
+            "name": "North Ndebele",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ne",
+            "native_name": "नेपाली",
+            "primary_code": "ne",
+            "subcode": null,
+            "name": "Nepali",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ne-NP",
+            "native_name": "नेपाली",
+            "primary_code": "ne",
+            "subcode": "NP",
+            "name": "Nepali",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "new",
+            "native_name": "नेपाल भाषा, नेवाः भाय्",
+            "primary_code": "new",
+            "subcode": null,
+            "name": "Newari",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ng",
+            "native_name": "Owambo",
+            "primary_code": "ng",
+            "subcode": null,
+            "name": "Ndonga",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "nl",
+            "native_name": "Nederlands, Vlaams",
+            "primary_code": "nl",
+            "subcode": null,
+            "name": "Dutch",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "nn",
+            "native_name": "Norsk nynorsk",
+            "primary_code": "nn",
+            "subcode": null,
+            "name": "Norwegian Nynorsk",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "no",
+            "native_name": "Norsk",
+            "primary_code": "no",
+            "subcode": null,
+            "name": "Norwegian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "nr",
+            "native_name": "isiNdebele",
+            "primary_code": "nr",
+            "subcode": null,
+            "name": "South Ndebele",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "nso",
+            "native_name": "Sepedi, Sesotho sa Leboa, Pedi",
+            "primary_code": "nso",
+            "subcode": null,
+            "name": "Northern Sotho",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "nsp",
+            "native_name": "नेपाली सांकेतिक भाषा",
+            "primary_code": "nsp",
+            "subcode": null,
+            "name": "Nepalese Sign Language",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "nv",
+            "native_name": "Diné bizaad, Dinékʼehǰí",
+            "primary_code": "nv",
+            "subcode": null,
+            "name": "Navajo; Navaho",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ny",
+            "native_name": "chiCheŵa, chinyanja",
+            "primary_code": "ny",
+            "subcode": null,
+            "name": "Chichewa; Chewa; Nyanja",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "nya",
+            "native_name": "chiCheŵa",
+            "primary_code": "nya",
+            "subcode": null,
+            "name": "Chichewa",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "nyn",
+            "native_name": "Runyankore",
+            "primary_code": "nyn",
+            "subcode": null,
+            "name": "Nyankore; Nkole; Nyankole",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "oc",
+            "native_name": "Occitan",
+            "primary_code": "oc",
+            "subcode": null,
+            "name": "Occitan",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "oj",
+            "native_name": "ᐊᓂᔑᓈᐯᒧᐎᓐ",
+            "primary_code": "oj",
+            "subcode": null,
+            "name": "Ojibwe; Ojibwa",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "oji",
+            "native_name": "ᐊᓂᔑᓈᐯᒧᐎᓐ",
+            "primary_code": "oji",
+            "subcode": null,
+            "name": "Ojibwe",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "om",
+            "native_name": "Afaan Oromoo",
+            "primary_code": "om",
+            "subcode": null,
+            "name": "Oromo",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "or",
+            "native_name": "ଓଡ଼ିଆ",
+            "primary_code": "or",
+            "subcode": null,
+            "name": "Oriya",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "os",
+            "native_name": "ирон æвзаг",
+            "primary_code": "os",
+            "subcode": null,
+            "name": "Ossetian; Ossetic",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "pa",
+            "native_name": "ਪੰਜਾਬੀ, پنجابی‎",
+            "primary_code": "pa",
+            "subcode": null,
+            "name": "Panjabi; Punjabi",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "pbt",
+            "native_name": "Southern Pashto",
+            "primary_code": "pbt",
+            "subcode": null,
+            "name": "Southern Pashto",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "pbu",
+            "native_name": "Northern Pashto",
+            "primary_code": "pbu",
+            "subcode": null,
+            "name": "Northern Pashto",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "pgz",
+            "native_name": "Papua New Guinean Sign Language",
+            "primary_code": "pgz",
+            "subcode": null,
+            "name": "Papua New Guinean Sign Language",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "pi",
+            "native_name": "पाऴि",
+            "primary_code": "pi",
+            "subcode": null,
+            "name": "Pāli",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "pl",
+            "native_name": "Polski",
+            "primary_code": "pl",
+            "subcode": null,
+            "name": "Polish",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "pms",
+            "native_name": "Piemontèis",
+            "primary_code": "pms",
+            "subcode": null,
+            "name": "Piedmontese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "pnb",
+            "native_name": "ਪੰਜਾਬੀ",
+            "primary_code": "pnb",
+            "subcode": null,
+            "name": "Punjabi",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "prs",
+            "native_name": "دری",
+            "primary_code": "prs",
+            "subcode": null,
+            "name": "Dari",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "ps",
+            "native_name": "پښتو",
+            "primary_code": "ps",
+            "subcode": null,
+            "name": "Pashto; Pushto",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "pt",
+            "native_name": "Português",
+            "primary_code": "pt",
+            "subcode": null,
+            "name": "Portuguese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "pt-BR",
+            "native_name": "Português (Brasil)",
+            "primary_code": "pt",
+            "subcode": "BR",
+            "name": "Portuguese, Brazil",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "pt-PT",
+            "native_name": "Português (Portugal)",
+            "primary_code": "pt",
+            "subcode": "PT",
+            "name": "Portuguese, Portugal",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "qu",
+            "native_name": "Runa Simi, Kichwa",
+            "primary_code": "qu",
+            "subcode": null,
+            "name": "Quechua",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "que",
+            "native_name": "Runa Simi",
+            "primary_code": "que",
+            "subcode": null,
+            "name": "Quechua",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "rm",
+            "native_name": "rumantsch grischun",
+            "primary_code": "rm",
+            "subcode": null,
+            "name": "Romansh",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "rn",
+            "native_name": "kiRundi",
+            "primary_code": "rn",
+            "subcode": null,
+            "name": "Kirundi",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ro",
+            "native_name": "română",
+            "primary_code": "ro",
+            "subcode": null,
+            "name": "Romanian; Moldavian; Moldovan",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "rsn",
+            "native_name": "Amarenga y'Ikinyarwanda",
+            "primary_code": "rsn",
+            "subcode": null,
+            "name": "Rwandan Sign Language",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ru",
+            "native_name": "русский язык",
+            "primary_code": "ru",
+            "subcode": null,
+            "name": "Russian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "rue",
+            "native_name": "русиньскый язык",
+            "primary_code": "rue",
+            "subcode": null,
+            "name": "Rusyn",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "rw",
+            "native_name": "Ikinyarwanda",
+            "primary_code": "rw",
+            "subcode": null,
+            "name": "Kinyarwanda",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sa",
+            "native_name": "संस्कृतम्",
+            "primary_code": "sa",
+            "subcode": null,
+            "name": "Sanskrit (Saṁskṛta)",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sc",
+            "native_name": "sardu",
+            "primary_code": "sc",
+            "subcode": null,
+            "name": "Sardinian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sco",
+            "native_name": "Scots",
+            "primary_code": "sco",
+            "subcode": null,
+            "name": "Scots",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sd",
+            "native_name": "सिन्धी, سنڌي، سندھی‎",
+            "primary_code": "sd",
+            "subcode": null,
+            "name": "Sindhi",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "se",
+            "native_name": "Davvisámegiella",
+            "primary_code": "se",
+            "subcode": null,
+            "name": "Northern Sami",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sg",
+            "native_name": "yângâ tî sängö",
+            "primary_code": "sg",
+            "subcode": null,
+            "name": "Sango",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "si",
+            "native_name": "සිංහල",
+            "primary_code": "si",
+            "subcode": null,
+            "name": "Sinhala; Sinhalese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sid",
+            "native_name": "Sidaamu Afoo",
+            "primary_code": "sid",
+            "subcode": null,
+            "name": "Sidamo; Sidaamu afii; Sidaama; Sidama",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sk",
+            "native_name": "slovenčina",
+            "primary_code": "sk",
+            "subcode": null,
+            "name": "Slovak",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sl",
+            "native_name": "slovenščina",
+            "primary_code": "sl",
+            "subcode": null,
+            "name": "Slovene",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sm",
+            "native_name": "gagana faa Samoa",
+            "primary_code": "sm",
+            "subcode": null,
+            "name": "Samoan",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sn",
+            "native_name": "chiShona",
+            "primary_code": "sn",
+            "subcode": null,
+            "name": "Shona",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sna",
+            "native_name": "chiShona",
+            "primary_code": "sna",
+            "subcode": null,
+            "name": "Shona",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "snk",
+            "native_name": "Soninke",
+            "primary_code": "snk",
+            "subcode": null,
+            "name": "Soninke",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "so",
+            "native_name": "Soomaaliga, af Soomaali",
+            "primary_code": "so",
+            "subcode": null,
+            "name": "Somali",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "som",
+            "native_name": "Soomaaliga",
+            "primary_code": "som",
+            "subcode": null,
+            "name": "Somali",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sot",
+            "native_name": "Sesotho",
+            "primary_code": "sot",
+            "subcode": null,
+            "name": "Southern Sotho",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sq",
+            "native_name": "Shqip",
+            "primary_code": "sq",
+            "subcode": null,
+            "name": "Albanian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sr",
+            "native_name": "српски језик",
+            "primary_code": "sr",
+            "subcode": null,
+            "name": "Serbian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sr-CS",
+            "native_name": "српски језик",
+            "primary_code": "sr",
+            "subcode": "CS",
+            "name": "Serbian, Cyrillic",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sr-LATN",
+            "native_name": "српски језик",
+            "primary_code": "sr",
+            "subcode": "LATN",
+            "name": "Serbian, Latin",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "srr",
+            "native_name": "Seereer",
+            "primary_code": "srr",
+            "subcode": null,
+            "name": "Serer",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ss",
+            "native_name": "SiSwati",
+            "primary_code": "ss",
+            "subcode": null,
+            "name": "Swati",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "st",
+            "native_name": "Sesotho",
+            "primary_code": "st",
+            "subcode": null,
+            "name": "Southern Sotho",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "su",
+            "native_name": "Basa Sunda",
+            "primary_code": "su",
+            "subcode": null,
+            "name": "Sundanese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sv",
+            "native_name": "svenska",
+            "primary_code": "sv",
+            "subcode": null,
+            "name": "Swedish",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sv-FI",
+            "native_name": "Svenska",
+            "primary_code": "sv",
+            "subcode": "FI",
+            "name": "Swedish",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sv-SE",
+            "native_name": "Svenska",
+            "primary_code": "sv",
+            "subcode": "SE",
+            "name": "Swedish",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "sw",
+            "native_name": "Kiswahili",
+            "primary_code": "sw",
+            "subcode": null,
+            "name": "Swahili",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "swa",
+            "native_name": "Kiswahili",
+            "primary_code": "swa",
+            "subcode": null,
+            "name": "Swahili",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ta",
+            "native_name": "தமிழ்",
+            "primary_code": "ta",
+            "subcode": null,
+            "name": "Tamil",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "taj",
+            "native_name": "Eastern Tamang",
+            "primary_code": "taj",
+            "subcode": null,
+            "name": "Eastern Tamang",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "te",
+            "native_name": "తెలుగు",
+            "primary_code": "te",
+            "subcode": null,
+            "name": "Telugu",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "tg",
+            "native_name": "тоҷикӣ, toğikī, تاجیکی‎",
+            "primary_code": "tg",
+            "subcode": null,
+            "name": "Tajik",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "th",
+            "native_name": "ไทย",
+            "primary_code": "th",
+            "subcode": null,
+            "name": "Thai",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "thl",
+            "native_name": "Dangaura Tharu",
+            "primary_code": "thl",
+            "subcode": null,
+            "name": "Dangaura Tharu",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ti",
+            "native_name": "ትግርኛ",
+            "primary_code": "ti",
+            "subcode": null,
+            "name": "Tigrinya",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "tir",
+            "native_name": "ትግርኛ",
+            "primary_code": "tir",
+            "subcode": null,
+            "name": "Tigrinya",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "tk",
+            "native_name": "Türkmen, Түркмен",
+            "primary_code": "tk",
+            "subcode": null,
+            "name": "Turkmen",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "tl",
+            "native_name": "Wikang Tagalog",
+            "primary_code": "tl",
+            "subcode": null,
+            "name": "Tagalog",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "tn",
+            "native_name": "Setswana",
+            "primary_code": "tn",
+            "subcode": null,
+            "name": "Tswana",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "to",
+            "native_name": "faka Tonga",
+            "primary_code": "to",
+            "subcode": null,
+            "name": "Tonga (Tonga Islands)",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "tpi",
+            "native_name": "Tok Pisin",
+            "primary_code": "tpi",
+            "subcode": null,
+            "name": "Tok Pisin",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "tr",
+            "native_name": "Türkçe",
+            "primary_code": "tr",
+            "subcode": null,
+            "name": "Turkish",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ts",
+            "native_name": "Xitsonga",
+            "primary_code": "ts",
+            "subcode": null,
+            "name": "Tsonga",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "tsn",
+            "native_name": "Setswana",
+            "primary_code": "tsn",
+            "subcode": null,
+            "name": "Tswana",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "tt",
+            "native_name": "татарча, tatarça, تاتارچا‎",
+            "primary_code": "tt",
+            "subcode": null,
+            "name": "Tatar",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "tum",
+            "native_name": "chiTumbuka",
+            "primary_code": "tum",
+            "subcode": null,
+            "name": "Tumbuka",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "tuv",
+            "native_name": "Ng’aturkana, Ng'aturkana",
+            "primary_code": "tuv",
+            "subcode": null,
+            "name": "Turkana; Turkwana; Buma; Bume",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "tw",
+            "native_name": "Twi",
+            "primary_code": "tw",
+            "subcode": null,
+            "name": "Twi",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ty",
+            "native_name": "Reo Tahiti",
+            "primary_code": "ty",
+            "subcode": null,
+            "name": "Tahitian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ug",
+            "native_name": "Uyƣurqə, ئۇيغۇرچە‎",
+            "primary_code": "ug",
+            "subcode": null,
+            "name": "Uighur; Uyghur",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "uk",
+            "native_name": "українська",
+            "primary_code": "uk",
+            "subcode": null,
+            "name": "Ukrainian",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "und",
+            "native_name": "Undetermined",
+            "primary_code": "und",
+            "subcode": null,
+            "name": "Undetermined",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ur",
+            "native_name": "اردو",
+            "primary_code": "ur",
+            "subcode": null,
+            "name": "Urdu",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "ur-PK",
+            "native_name": "Urdu",
+            "primary_code": "ur",
+            "subcode": "PK",
+            "name": "Urdu",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "uz",
+            "native_name": "zbek, Ўзбек, أۇزبېك‎",
+            "primary_code": "uz",
+            "subcode": null,
+            "name": "Uzbek",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "ve",
+            "native_name": "Tshivenḓa, Tshivenda",
+            "primary_code": "ve",
+            "subcode": null,
+            "name": "Venda",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "vi",
+            "native_name": "Tiếng Việt",
+            "primary_code": "vi",
+            "subcode": null,
+            "name": "Vietnamese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "vo",
+            "native_name": "Volapük",
+            "primary_code": "vo",
+            "subcode": null,
+            "name": "Volapük",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "wa",
+            "native_name": "Walon",
+            "primary_code": "wa",
+            "subcode": null,
+            "name": "Walloon",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "wal",
+            "native_name": "Wolaytta",
+            "primary_code": "wal",
+            "subcode": null,
+            "name": "Wolaytta; Borodda; Uba; Ometo",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "wo",
+            "native_name": "Wollof",
+            "primary_code": "wo",
+            "subcode": null,
+            "name": "Wolof",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "wol",
+            "native_name": "Wollof",
+            "primary_code": "wol",
+            "subcode": null,
+            "name": "Wolof",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "xh",
+            "native_name": "isiXhosa",
+            "primary_code": "xh",
+            "subcode": null,
+            "name": "Xhosa",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "xho",
+            "native_name": "isiXhosa",
+            "primary_code": "xho",
+            "subcode": null,
+            "name": "Xhosa",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "xki",
+            "native_name": "Swahili Lugha ya ishara",
+            "primary_code": "xki",
+            "subcode": null,
+            "name": "Kenyan Sign Language",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "xog",
+            "native_name": "Lusoga, Olusoga",
+            "primary_code": "xog",
+            "subcode": null,
+            "name": "Soga",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "yao",
+            "native_name": "Yao",
+            "primary_code": "yao",
+            "subcode": null,
+            "name": "Yao",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "yi",
+            "native_name": "ייִדיש",
+            "primary_code": "yi",
+            "subcode": null,
+            "name": "Yiddish",
+            "text_direction": "rtl"
+        },
+        {
+            "id": "yo",
+            "native_name": "Yorùbá",
+            "primary_code": "yo",
+            "subcode": null,
+            "name": "Yoruba",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "yor",
+            "native_name": "Yorùbá",
+            "primary_code": "yor",
+            "subcode": null,
+            "name": "Yoruba",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "za",
+            "native_name": "Saɯ cueŋƅ, Saw cuengh",
+            "primary_code": "za",
+            "subcode": null,
+            "name": "Zhuang; Chuang",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "zh",
+            "native_name": "中文",
+            "primary_code": "zh",
+            "subcode": null,
+            "name": "Chinese",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "zh-CN",
+            "native_name": "中文（中国）",
+            "primary_code": "zh",
+            "subcode": "CN",
+            "name": "Chinese (China)",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "zh-Hans",
+            "native_name": "中文（简体）",
+            "primary_code": "zh",
+            "subcode": "Hans",
+            "name": "Chinese (Simplified)",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "zh-Hans-CN",
+            "native_name": "中文（简体，中国）",
+            "primary_code": "zh",
+            "subcode": "Hans-CN",
+            "name": "Chinese (Simplified, China)",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "zh-Hans-TW",
+            "native_name": "中文（简体，台湾）",
+            "primary_code": "zh",
+            "subcode": "Hans-TW",
+            "name": "Chinese (Simplified, Taiwan)",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "zh-Hant",
+            "native_name": "中文（繁體）",
+            "primary_code": "zh",
+            "subcode": "Hant",
+            "name": "Chinese (Traditional)",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "zh-Hant-CN",
+            "native_name": "中文（繁體, 中國）",
+            "primary_code": "zh",
+            "subcode": "Hant-CN",
+            "name": "Chinese (Traditional, China)",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "zh-Hant-TW",
+            "native_name": "中文（繁體, 台灣）",
+            "primary_code": "zh",
+            "subcode": "Hant-TW",
+            "name": "Chinese (Traditional, Taiwan)",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "zh-TW",
+            "native_name": "漢語 (臺灣)",
+            "primary_code": "zh",
+            "subcode": "TW",
+            "name": "Chinese, Taiwan",
+            "text_direction": "ltr"
+        },
+        {
+            "id": "zul",
+            "native_name": "isiZulu",
+            "primary_code": "zul",
+            "subcode": null,
+            "name": "Zulu",
+            "text_direction": "ltr"
+        }
+    ]
+}

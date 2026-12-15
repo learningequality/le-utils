@@ -25,7 +25,7 @@ SCHEMA = {
         "description": {"type": "string", "description": "The description of the topic"},
         "language": {
             "type": "string",
-            "description": "Language code from https://github.com/learningequality/le-utils/blob/main/le_utils/resources/languagelookup.json",
+            "description": "Language code from https://github.com/learningequality/le-utils/blob/main/spec/constants-languages.json",
             "pattern": "^[a-z]{2,3}(?:-[a-zA-Z]+)*$",
         },
         "level": {"type": "integer", "description": "The level of the ancestor, where the root is 0 and the parent is the highest level"},

@@ -220,6 +220,7 @@ test = [
     { name = "jsonschema" },
     { name = "pytest", version = "7.0.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.7'" },
     { name = "pytest", version = "7.4.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.7'" },
+    { name = "ruff", marker = "python_full_version >= '3.8'" },
 ]
 
 [package.metadata]
@@ -234,6 +235,7 @@ dev = [
 test = [
     { name = "jsonschema", specifier = "==3.2.0" },
     { name = "pytest", specifier = ">=6.2.5,<8" },
+    { name = "ruff", marker = "python_full_version >= '3.8'" },
 ]
 
 [[package]]
