@@ -63,6 +63,7 @@ SCHEMA = {
                 "imscp_zip",
                 "bloompub",
                 "qti_v2",
+                "perseus_article",
             ],
         },
         "file": {
