@@ -13,12 +13,15 @@ To find out how to contribute, visit [Contributing to our open code base](https:
 
 Constants
 =========
-The Python files in the [le_utils/constants/](./le_utils/constants) are used to
-define constants (usually in `ALL_CAPS` form) to be used from Python code.
-The same constants and naming conventions are also provided in JSON format in the
-folder [le_utils/resources/](le_utils/resources) for use in frontend code.
-This means, adding a new constant may require editing multiple files: the Python
-constant-defining file, the JSON-file, and any associated tests.
+The Python modules in [le_utils/constants/](https://github.com/learningequality/le-utils/tree/main/le_utils/constants)
+define constants (usually in `ALL_CAPS` form) for Python code, and the generated modules in
+[js/](https://github.com/learningequality/le-utils/tree/main/js) provide them for frontend code.
+Most of these modules are generated from the files in
+[spec/](https://github.com/learningequality/le-utils/tree/main/spec):
+to add a constant, edit its `spec/` file and run `make build`.
+To add a language, run `make add-language`, which updates the spec and regenerates the modules.
+`exercises.py`, `file_types.py` and `roles.py` are not generated; edit them directly.
+For label changes, see [Metadata labels](https://github.com/learningequality/le-utils#metadata-labels).
 
 
 Languages
@@ -143,8 +146,10 @@ File formats (extensions)
 These are low-level constant that represents what type of file and are essentially
 synonymous with file extensions. The file format `MP4` is simply a convenient
 proxy for the file extension `mp4`.
-See [file_formats.py](https://github.com/learningequality/le-utils/blob/master/le_utils/constants/file_formats.py)
-and [resourcces/formatlookup.json](https://github.com/nucleogenesis/le-utils/blob/master/le_utils/resources/formatlookup.json).
+File formats are defined in
+[spec/constants-file_formats.json](https://github.com/learningequality/le-utils/blob/main/spec/constants-file_formats.json),
+from which [constants/file_formats.py](https://github.com/learningequality/le-utils/blob/main/le_utils/constants/file_formats.py)
+and [js/FileFormats.js](https://github.com/learningequality/le-utils/blob/main/js/FileFormats.js) are generated.
 
 
 

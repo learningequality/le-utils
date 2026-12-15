@@ -26,9 +26,6 @@ Download = "https://github.com/learningequality/le-utils/releases"
 [tool.setuptools.packages.find]
 include = ["le_utils*"]
 
-[tool.setuptools.package-data]
-le_utils = ["resources/*.json"]
-
 [tool.setuptools_scm]
 
 [dependency-groups]
