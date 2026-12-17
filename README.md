@@ -77,6 +77,8 @@ Language(native_name='English', primary_code='en', subcode=None, name='English',
 Use `getlang_by_native_name` to look up a language by its native name,
 e.g., look for 'Français' to find French.
 
+Name lookups never return a code in `DEPRECATED_CODES`.
+
 
 #### Useful links
 

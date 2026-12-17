@@ -70,14 +70,15 @@ def _simplify(name):
 
 
 def _name_lookup(names, separator):
+    preferred = set(DEPRECATED_CODES.values())
     lookup = {}
-    for lang in LANGUAGELIST:
+    for lang in sorted(LANGUAGELIST, key=lambda lang: lang.code in preferred):
         lookup[separator.join(names(lang))] = lang
     for lang in list(lookup.values()):
         for name in names(lang):
             lookup.setdefault(name, lang)
             lookup.setdefault(_simplify(name), lang)
-    return lookup
+    return {key: getlang(lang.code) for key, lang in lookup.items()}
 
 
 _LANGUAGE_NAME_LOOKUP = _name_lookup(lambda lang: [lang.name] + lang.alt_names, "; ")
