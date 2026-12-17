@@ -43,6 +43,10 @@ Unreleased
   - `languages.getlang_by_name` and `getlang_by_native_name` still accept the former joined names
   - `languages.getlang_by_native_name` no longer accepts `ie`'s former "Originally called Occidental; then Interlingue after WWII" or `sd`'s former "سنڌي، سندھی‎"; use "Interlingue", "Occidental", "سنڌي" or "سندھی‎"
   - `languages.getlang_by_native_name("Español (España)")` returns `es-ES`, not `es`
+  - `languages.getlang_by_name("Chinese, Simplified")` and `getlang_by_native_name("中文 (简体)")` return `zh-Hans`, not `zh`
+  - `languages.getlang_by_name("Chinese, Traditional")` and `getlang_by_native_name("中文 (繁體)")` return `zh-Hant`, not `zh`
+  - `languages.getlang_by_name("Portuguese, Brazilian")` returns `pt-BR`, not `pt`
+  - `languages.getlang_by_native_name` now accepts "Português brasileiro" (`pt-BR`), "Português de Portugal" (`pt`), "български" (`bg`), "فارسى" (`fa`), "Русский" (`ru`), "Српски" and "Srpski" (`sr`), and "کوردی" (`ku`)
   - `languages.Language.first_native_name` equals `native_name`
   - Added Tetun (`tet`)
 
