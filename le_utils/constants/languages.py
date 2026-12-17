@@ -647,10 +647,11 @@ def getlang(code, default=None):
     """
     Try to lookup a Language object for `code` in internal representation defined
     in spec/constants-languages.json.
-    Returns None if lookup by internal representation fails.
+    Returns the record of the preferred code for a key of DEPRECATED_CODES,
+    or None if lookup by internal representation fails.
     """
-    return _LANGLOOKUP.get(code) or None
-    # should this be   return _LANGLOOKUP.get(code) or _LANGLOOKUP[default]  ???
+    return _LANGLOOKUP.get(DEPRECATED_CODES.get(code, code))
+    # should this be   return _LANGLOOKUP.get(DEPRECATED_CODES.get(code, code)) or _LANGLOOKUP[default]  ???
 
 
 # NOTES ON INTERNAL REPRESENTATION FOR LANGUAGE CODES

@@ -51,6 +51,8 @@ Language(native_name='English', primary_code='en', subcode=None, name='English',
 ```
 The function `getlang` will return `None` if the lookup fails. In such cases, you
 can try the name lookup methods defined below.
+A code in `DEPRECATED_CODES` (e.g. `sw`) stays valid for stored content, but
+`getlang` returns its preferred code's record (e.g. `swa`).
 
 Once you've successfully looked up the language object, you can obtain the internal
 representation language code from the language object's `code` attribute:

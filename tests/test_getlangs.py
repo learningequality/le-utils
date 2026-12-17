@@ -56,6 +56,12 @@ def test_alternative_names_are_split_into_lists():
     assert lang_obj.alt_native_names == ["Dinékʼehǰí"]
 
 
+@pytest.mark.parametrize("deprecated,preferred", sorted(languages.DEPRECATED_CODES.items()))
+def test_deprecated_code_returns_preferred_record(deprecated, preferred):
+    assert languages.getlang(deprecated).code == preferred
+    assert languages.getlang(preferred).code == preferred
+
+
 def test_unknown_code():
     lang_obj = languages.getlang("unknownd-code")
     assert lang_obj is None, "Unknown lang code returned non-None"
