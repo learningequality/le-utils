@@ -245,6 +245,11 @@ def test_mapping_maps_keys_to_constant_values(tmp_path):
     assert namespace["MAPPING"] == {"a": "mp4", "b": "mp4", "c": "avi"}
 
 
+def test_mapping_maps_keys_to_record_ids(tmp_path):
+    namespace = write_and_exec(tmp_path, spec(records=[mp4_record(), WEBM], mappings={"MAPPING": {"webm": ["a"]}}))
+    assert namespace["MAPPING"] == {"a": "webm"}
+
+
 def test_generate_list_yields_records(tmp_path):
     namespace = write_and_exec(tmp_path, spec())
     records = list(namespace["generate_list"]({"webm": {"mimetype": "video/webm"}}))
@@ -409,6 +414,12 @@ def test_js_records_lead_with_id_property(tmp_path):
 def test_js_exports_mappings(tmp_path):
     valid_spec = spec(constants={"AVI": "avi"}, mappings={"MAPPING": {"MP4": ["a", "b"], "AVI": ["c-d"]}})
     assert import_js(tmp_path, valid_spec, "{ MAPPING }", "MAPPING") == {"a": "mp4", "b": "mp4", "c-d": "avi"}
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="node is not installed")
+def test_js_exports_mappings_to_record_ids(tmp_path):
+    valid_spec = spec(records=[mp4_record(), WEBM], mappings={"MAPPING": {"webm": ["a"]}})
+    assert import_js(tmp_path, valid_spec, "{ MAPPING }", "MAPPING") == {"a": "webm"}
 
 
 @pytest.mark.skipif(shutil.which("ruff") is None, reason="ruff is not installed")
