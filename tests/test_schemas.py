@@ -9,6 +9,7 @@ import pytest
 from le_utils.constants import completion_criteria
 from le_utils.constants import embed_content_request
 from le_utils.constants import embed_topics_request
+from le_utils.constants import format_presets
 from le_utils.constants import languages
 from le_utils.constants import learning_objectives
 from le_utils.constants import mastery_criteria
@@ -60,6 +61,12 @@ def _load_language_codes():
     codes = [lang.code for lang in languages.LANGUAGELIST]
     assert len(codes) > 0, "LANGUAGELIST should not be empty"
     return codes
+
+
+def _load_preset_ids():
+    ids = [preset.id for preset in format_presets.PRESETLIST]
+    assert len(ids) > 0, "PRESETLIST should not be empty"
+    return ids
 
 
 @contextlib.contextmanager
@@ -751,6 +758,30 @@ def test_embed__content__all_language_codes_valid():
                             "language": code,
                             "content_id": test_id,
                             "channel_version": 1,
+                        },
+                    ],
+                }
+            )
+
+
+@skip_if_jsonschema_unavailable
+def test_embed__content__all_presets_valid():
+    test_id = str(uuid.uuid4())
+    for preset_id in _load_preset_ids():
+        with _assert_not_raises(jsonschema.ValidationError):
+            _validate_embed_content_request(
+                {
+                    "resources": [
+                        {
+                            "id": test_id,
+                            "channel_id": test_id,
+                            "title": "Resource title",
+                            "description": "Resource description",
+                            "text": "Resource text",
+                            "language": "en",
+                            "content_id": test_id,
+                            "channel_version": 1,
+                            "files": [{"url": "http://localhost:8000/media/1234.zip", "preset": preset_id}],
                         },
                     ],
                 }

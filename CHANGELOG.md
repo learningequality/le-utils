@@ -3,6 +3,7 @@ Release History
 
 Unreleased
 ----------
+  - `embed_content_request` schema accepts preset `kpub`
   - `file_formats` mimetype `vtt`: `.vtt` → `text/vtt`
   - `file_formats` mimetype `mp3`: `.mp3` → `audio/mpeg`
   - `file_formats` mimetype `zip`: `.zip` → `application/zip`
