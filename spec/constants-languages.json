@@ -20,6 +20,70 @@
         "LTR_LANGUAGE": "ltr",
         "RTL_LANGUAGE": "rtl"
     },
+    "mappings": {
+        "DEPRECATED_CODES": {
+            "aka": [
+                "ak"
+            ],
+            "ful": [
+                "ff"
+            ],
+            "hau": [
+                "ha"
+            ],
+            "ibo": [
+                "ig"
+            ],
+            "kon": [
+                "kg"
+            ],
+            "kik": [
+                "ki"
+            ],
+            "lin": [
+                "ln"
+            ],
+            "mlg": [
+                "mg"
+            ],
+            "nya": [
+                "ny"
+            ],
+            "oji": [
+                "oj"
+            ],
+            "que": [
+                "qu"
+            ],
+            "sna": [
+                "sn"
+            ],
+            "som": [
+                "so"
+            ],
+            "sot": [
+                "st"
+            ],
+            "swa": [
+                "sw"
+            ],
+            "tir": [
+                "ti"
+            ],
+            "tsn": [
+                "tn"
+            ],
+            "wol": [
+                "wo"
+            ],
+            "xho": [
+                "xh"
+            ],
+            "yor": [
+                "yo"
+            ]
+        }
+    },
     "records": [
         {
             "id": "aa",

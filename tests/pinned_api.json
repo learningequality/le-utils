@@ -3037,6 +3037,30 @@
     }
   },
   "languages": {
+    "DEPRECATED_CODES": {
+      "dict": {
+        "ak": "aka",
+        "ff": "ful",
+        "ha": "hau",
+        "ig": "ibo",
+        "kg": "kon",
+        "ki": "kik",
+        "ln": "lin",
+        "mg": "mlg",
+        "ny": "nya",
+        "oj": "oji",
+        "qu": "que",
+        "sn": "sna",
+        "so": "som",
+        "st": "sot",
+        "sw": "swa",
+        "ti": "tir",
+        "tn": "tsn",
+        "wo": "wol",
+        "xh": "xho",
+        "yo": "yor"
+      }
+    },
     "LANGUAGELIST": {
       "list": [
         {

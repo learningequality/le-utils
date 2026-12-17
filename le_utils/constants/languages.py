@@ -9,6 +9,29 @@ from collections import namedtuple
 LTR_LANGUAGE = "ltr"
 RTL_LANGUAGE = "rtl"
 
+DEPRECATED_CODES = {
+    "ak": "aka",
+    "ff": "ful",
+    "ha": "hau",
+    "ig": "ibo",
+    "kg": "kon",
+    "ki": "kik",
+    "ln": "lin",
+    "mg": "mlg",
+    "ny": "nya",
+    "oj": "oji",
+    "qu": "que",
+    "sn": "sna",
+    "so": "som",
+    "st": "sot",
+    "sw": "swa",
+    "ti": "tir",
+    "tn": "tsn",
+    "wo": "wol",
+    "xh": "xho",
+    "yo": "yor",
+}
+
 
 class Language(namedtuple("Language", ["native_name", "primary_code", "subcode", "name", "text_direction", "alt_names", "alt_native_names"])):
     @property

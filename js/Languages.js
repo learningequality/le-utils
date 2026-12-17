@@ -296,3 +296,26 @@ export const LANGUAGELIST = [
     { id: "zh-TW", native_name: "\u6f22\u8a9e (\u81fa\u7063)", primary_code: "zh", subcode: "TW", name: "Chinese, Taiwan", text_direction: "ltr", alt_names: [], alt_native_names: [] },
     { id: "zul", native_name: "isiZulu", primary_code: "zul", subcode: null, name: "Zulu", text_direction: "ltr", alt_names: [], alt_native_names: [] },
 ];
+
+export const DEPRECATED_CODES = {
+    "ak": "aka",
+    "ff": "ful",
+    "ha": "hau",
+    "ig": "ibo",
+    "kg": "kon",
+    "ki": "kik",
+    "ln": "lin",
+    "mg": "mlg",
+    "ny": "nya",
+    "oj": "oji",
+    "qu": "que",
+    "sn": "sna",
+    "so": "som",
+    "st": "sot",
+    "sw": "swa",
+    "ti": "tir",
+    "tn": "tsn",
+    "wo": "wol",
+    "xh": "xho",
+    "yo": "yor",
+};

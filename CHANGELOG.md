@@ -28,6 +28,8 @@ Unreleased
   - Added `format_presets.QTI_V2` (`qti_v2`)
   - Added `format_presets.PERSEUS_ARTICLE` (`perseus_article`)
   - Added `languages.Language` fields `alt_names` and `alt_native_names`
+  - Added `languages.DEPRECATED_CODES`
+  - Added `DEPRECATED_CODES` to `kolibri-constants/Languages`
   - `languages.Language` is no longer hashable
   - `languages.Language.name` and `native_name` hold one name; alternatives moved to `alt_names` and `alt_native_names`
   - `languages.getlang_by_name` and `getlang_by_native_name` still accept the former joined names
