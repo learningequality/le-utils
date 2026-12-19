@@ -35,3 +35,13 @@ def test_first_native_name():
     assert lang_obj.name == "Chinese", "Wrong name"
     assert lang_obj.native_name == "中文", "Wrong native_name"
     assert lang_obj.first_native_name == "中文", "Wrong first_native_name"
+
+
+def test_deprecated_codes_map_each_language_listed_under_two_codes_from_its_two_letter_code():
+    codes_by_name = {}
+    for lang in languages.LANGUAGELIST:
+        if not lang.subcode:
+            codes_by_name.setdefault(lang.name, set()).add(lang.code)
+    duplicated = {frozenset(codes) for codes in codes_by_name.values() if len(codes) > 1}
+    assert duplicated == {frozenset(pair) for pair in languages.DEPRECATED_CODES.items()}
+    assert all((len(deprecated), len(preferred)) == (2, 3) for deprecated, preferred in languages.DEPRECATED_CODES.items())

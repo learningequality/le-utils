@@ -56,6 +56,12 @@ def test_alternative_names_are_split_into_lists():
     assert lang_obj.alt_native_names == ["Dinékʼehǰí"]
 
 
+@pytest.mark.parametrize("deprecated,preferred", sorted(languages.DEPRECATED_CODES.items()))
+def test_deprecated_code_returns_preferred_record(deprecated, preferred):
+    assert languages.getlang(deprecated).code == preferred
+    assert languages.getlang(preferred).code == preferred
+
+
 def test_unknown_code():
     lang_obj = languages.getlang("unknownd-code")
     assert lang_obj is None, "Unknown lang code returned non-None"
@@ -96,6 +102,45 @@ def test_known_names():
     assert lang_obj.native_name == "Gàidhlig", "Wrong native_name"
 
 
+@pytest.mark.parametrize("deprecated,preferred", sorted(languages.DEPRECATED_CODES.items()))
+def test_deprecated_record_names_return_preferred_code(deprecated, preferred):
+    lang = next(lang for lang in languages.LANGUAGELIST if lang.code == deprecated)
+    resolved = {("name", name): languages.getlang_by_name(name).code for name in [lang.name] + lang.alt_names}
+    resolved.update({("native_name", name): languages.getlang_by_native_name(name).code for name in [lang.native_name] + lang.alt_native_names})
+    assert resolved == {key: preferred for key in resolved}
+
+
+TED_LANGUAGES = [
+    ("中文 (简体)", "Chinese, Simplified"),
+    ("中文 (繁體)", "Chinese, Traditional"),
+    ("Hrvatski", "Croatian"),
+    ("български", "Bulgarian"),
+    ("日本語", "Japanese"),
+    ("한국어", "Korean"),
+    ("کوردی", "Kurdish"),
+    ("فارسى", "Persian"),
+    ("Polski", "Polish"),
+    ("Português de Portugal", "Portuguese"),
+    ("Português brasileiro", "Portuguese, Brazilian"),
+    ("Română", "Romanian"),
+    ("Русский", "Russian"),
+    ("Српски, Srpski", "Serbian"),
+    ("Slovenčina", "Slovak"),
+    ("Español", "Spanish"),
+    ("Türkçe", "Turkish"),
+    ("Tiếng Việt", "Vietnamese"),
+]
+
+
+@pytest.mark.parametrize("native_name,name", TED_LANGUAGES)
+def test_ted_native_and_english_names_resolve_to_one_code(native_name, name):
+    by_name = languages.getlang_by_name(name)
+    by_native_name = languages.getlang_by_native_name(native_name)
+    assert by_name is not None
+    assert by_native_name is not None
+    assert by_native_name.code == by_name.code
+
+
 def test_unknown_name():
     lang_obj = languages.getlang_by_name("UnknoenLanguage")
     assert lang_obj is None, "UnknoenLanguage name returned non-None"
@@ -105,8 +150,7 @@ def test_language_names_with_modifier_in_bracket():
     # try to match based on language name (stuff before subcode in brackets)
     lang_obj = languages.getlang_by_name("Swahili (macrolanguage)")
     assert lang_obj is not None, "Swahili not found"
-    # Not deterministic which Swahili code will be returned
-    assert lang_obj.code == "sw" or lang_obj.code == "swa", "Wrong internal repr. code"
+    assert lang_obj.code == "swa", "Wrong internal repr. code"
     assert lang_obj.name == "Swahili", "Wrong name"
     assert lang_obj.native_name == "Kiswahili", "Wrong native_name"
     #

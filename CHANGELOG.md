@@ -29,11 +29,25 @@ Unreleased
   - Added `format_presets.QTI_V2` (`qti_v2`)
   - Added `format_presets.PERSEUS_ARTICLE` (`perseus_article`)
   - Added `languages.Language` fields `alt_names` and `alt_native_names`
+  - Added `languages.DEPRECATED_CODES`
+  - Added `DEPRECATED_CODES` to `kolibri-constants/Languages`
+  - `languages.getlang` returns the record of the preferred code for a key of `languages.DEPRECATED_CODES`, e.g. `getlang("sw").code` is `swa`
+  - `languages.getlang_by_name` and `getlang_by_native_name` never return a code in `languages.DEPRECATED_CODES`
+  - `languages.getlang_by_name("Southern Sotho")` and `getlang_by_native_name("Sesotho")` return `sot`, not `st`
+  - `languages.getlang_by_name("Igbo")` returns `ibo`, not `ig`
+  - `languages.getlang_by_name("Lingala")` returns `lin`, not `ln`
+  - `languages.getlang_by_name("Fula")` returns `ful`, not `ff`
+  - `languages.getlang_by_native_name("Malagasy fiteny")` returns `mlg`, not `mg`
+  - `languages.getlang_by_native_name("Fulfulde")` returns `ful`, not `fuv`
   - `languages.Language` is no longer hashable
   - `languages.Language.name` and `native_name` hold one name; alternatives moved to `alt_names` and `alt_native_names`
   - `languages.getlang_by_name` and `getlang_by_native_name` still accept the former joined names
   - `languages.getlang_by_native_name` no longer accepts `ie`'s former "Originally called Occidental; then Interlingue after WWII" or `sd`'s former "سنڌي، سندھی‎"; use "Interlingue", "Occidental", "سنڌي" or "سندھی‎"
   - `languages.getlang_by_native_name("Español (España)")` returns `es-ES`, not `es`
+  - `languages.getlang_by_name("Chinese, Simplified")` and `getlang_by_native_name("中文 (简体)")` return `zh-Hans`, not `zh`
+  - `languages.getlang_by_name("Chinese, Traditional")` and `getlang_by_native_name("中文 (繁體)")` return `zh-Hant`, not `zh`
+  - `languages.getlang_by_name("Portuguese, Brazilian")` returns `pt-BR`, not `pt`
+  - `languages.getlang_by_native_name` now accepts "Português brasileiro" (`pt-BR`), "Português de Portugal" (`pt`), "български" (`bg`), "فارسى" (`fa`), "Русский" (`ru`), "Српски" and "Srpski" (`sr`), and "کوردی" (`ku`)
   - `languages.Language.first_native_name` equals `native_name`
   - Added Tetun (`tet`)
 

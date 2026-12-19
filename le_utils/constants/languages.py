@@ -9,6 +9,29 @@ from collections import namedtuple
 LTR_LANGUAGE = "ltr"
 RTL_LANGUAGE = "rtl"
 
+DEPRECATED_CODES = {
+    "ak": "aka",
+    "ff": "ful",
+    "ha": "hau",
+    "ig": "ibo",
+    "kg": "kon",
+    "ki": "kik",
+    "ln": "lin",
+    "mg": "mlg",
+    "ny": "nya",
+    "oj": "oji",
+    "qu": "que",
+    "sn": "sna",
+    "so": "som",
+    "st": "sot",
+    "sw": "swa",
+    "ti": "tir",
+    "tn": "tsn",
+    "wo": "wol",
+    "xh": "xho",
+    "yo": "yor",
+}
+
 
 class Language(namedtuple("Language", ["native_name", "primary_code", "subcode", "name", "text_direction", "alt_names", "alt_native_names"])):
     @property
@@ -55,7 +78,9 @@ LANGUAGELIST = [
         alt_names=[],
         alt_native_names=["тарашкевіца", "Беларуская клясычны правапіс"],
     ),
-    Language(native_name="български език", primary_code="bg", subcode=None, name="Bulgarian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="български език", primary_code="bg", subcode=None, name="Bulgarian", text_direction="ltr", alt_names=[], alt_native_names=["български"]
+    ),
     Language(native_name="भोजपुरी", primary_code="bh", subcode=None, name="Bihari", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(
         native_name="भोजपुरी", primary_code="bho", subcode=None, name="Bhojpuri", text_direction="ltr", alt_names=["Bajpuri", "Bhojapuri"], alt_native_names=[]
@@ -140,7 +165,7 @@ LANGUAGELIST = [
     ),
     Language(native_name="eesti", primary_code="et", subcode=None, name="Estonian", text_direction="ltr", alt_names=[], alt_native_names=["eesti keel"]),
     Language(native_name="euskara", primary_code="eu", subcode=None, name="Basque", text_direction="ltr", alt_names=[], alt_native_names=["euskera"]),
-    Language(native_name="فارسی", primary_code="fa", subcode=None, name="Persian", text_direction="rtl", alt_names=[], alt_native_names=[]),
+    Language(native_name="فارسی", primary_code="fa", subcode=None, name="Persian", text_direction="rtl", alt_names=[], alt_native_names=["فارسى"]),
     Language(
         native_name="Fulfulde",
         primary_code="ff",
@@ -247,7 +272,9 @@ LANGUAGELIST = [
     Language(native_name="KiKongo", primary_code="kon", subcode=None, name="Kongo", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="Kanuri", primary_code="kr", subcode=None, name="Kanuri", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="कश्मीरी", primary_code="ks", subcode=None, name="Kashmiri", text_direction="rtl", alt_names=[], alt_native_names=["كشميري\u200e"]),
-    Language(native_name="Kurdî", primary_code="ku", subcode=None, name="Kurdish", text_direction="ltr", alt_names=[], alt_native_names=["كوردی\u200e"]),
+    Language(
+        native_name="Kurdî", primary_code="ku", subcode=None, name="Kurdish", text_direction="ltr", alt_names=[], alt_native_names=["كوردی\u200e", "کوردی"]
+    ),
     Language(native_name="коми кыв", primary_code="kv", subcode=None, name="Komi", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="Kernewek", primary_code="kw", subcode=None, name="Cornish", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="кыргыз тили", primary_code="ky", subcode=None, name="Kirghiz", text_direction="ltr", alt_names=["Kyrgyz"], alt_native_names=[]),
@@ -394,9 +421,23 @@ LANGUAGELIST = [
     Language(native_name="ਪੰਜਾਬੀ", primary_code="pnb", subcode=None, name="Punjabi", text_direction="rtl", alt_names=[], alt_native_names=[]),
     Language(native_name="دری", primary_code="prs", subcode=None, name="Dari", text_direction="rtl", alt_names=[], alt_native_names=[]),
     Language(native_name="پښتو", primary_code="ps", subcode=None, name="Pashto", text_direction="rtl", alt_names=["Pushto"], alt_native_names=[]),
-    Language(native_name="Português", primary_code="pt", subcode=None, name="Portuguese", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(
-        native_name="Português (Brasil)", primary_code="pt", subcode="BR", name="Portuguese, Brazil", text_direction="ltr", alt_names=[], alt_native_names=[]
+        native_name="Português",
+        primary_code="pt",
+        subcode=None,
+        name="Portuguese",
+        text_direction="ltr",
+        alt_names=[],
+        alt_native_names=["Português de Portugal"],
+    ),
+    Language(
+        native_name="Português (Brasil)",
+        primary_code="pt",
+        subcode="BR",
+        name="Portuguese, Brazil",
+        text_direction="ltr",
+        alt_names=["Portuguese, Brazilian"],
+        alt_native_names=["Português brasileiro"],
     ),
     Language(
         native_name="Português (Portugal)",
@@ -423,7 +464,7 @@ LANGUAGELIST = [
         alt_names=[],
         alt_native_names=[],
     ),
-    Language(native_name="русский язык", primary_code="ru", subcode=None, name="Russian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(native_name="русский язык", primary_code="ru", subcode=None, name="Russian", text_direction="ltr", alt_names=[], alt_native_names=["Русский"]),
     Language(native_name="русиньскый язык", primary_code="rue", subcode=None, name="Rusyn", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="Ikinyarwanda", primary_code="rw", subcode=None, name="Kinyarwanda", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="संस्कृतम्", primary_code="sa", subcode=None, name="Sanskrit (Saṁskṛta)", text_direction="ltr", alt_names=[], alt_native_names=[]),
@@ -452,7 +493,9 @@ LANGUAGELIST = [
     Language(native_name="Soomaaliga", primary_code="som", subcode=None, name="Somali", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="Sesotho", primary_code="sot", subcode=None, name="Southern Sotho", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="Shqip", primary_code="sq", subcode=None, name="Albanian", text_direction="ltr", alt_names=[], alt_native_names=[]),
-    Language(native_name="српски језик", primary_code="sr", subcode=None, name="Serbian", text_direction="ltr", alt_names=[], alt_native_names=[]),
+    Language(
+        native_name="српски језик", primary_code="sr", subcode=None, name="Serbian", text_direction="ltr", alt_names=[], alt_native_names=["Српски", "Srpski"]
+    ),
     Language(native_name="српски језик", primary_code="sr", subcode="CS", name="Serbian, Cyrillic", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="српски језик", primary_code="sr", subcode="LATN", name="Serbian, Latin", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="Seereer", primary_code="srr", subcode=None, name="Serer", text_direction="ltr", alt_names=[], alt_native_names=[]),
@@ -543,7 +586,13 @@ LANGUAGELIST = [
     Language(native_name="中文", primary_code="zh", subcode=None, name="Chinese", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(native_name="中文（中国）", primary_code="zh", subcode="CN", name="Chinese (China)", text_direction="ltr", alt_names=[], alt_native_names=[]),
     Language(
-        native_name="中文（简体）", primary_code="zh", subcode="Hans", name="Chinese (Simplified)", text_direction="ltr", alt_names=[], alt_native_names=[]
+        native_name="中文（简体）",
+        primary_code="zh",
+        subcode="Hans",
+        name="Chinese (Simplified)",
+        text_direction="ltr",
+        alt_names=["Chinese, Simplified"],
+        alt_native_names=["中文 (简体)"],
     ),
     Language(
         native_name="中文（简体，中国）",
@@ -564,7 +613,13 @@ LANGUAGELIST = [
         alt_native_names=[],
     ),
     Language(
-        native_name="中文（繁體）", primary_code="zh", subcode="Hant", name="Chinese (Traditional)", text_direction="ltr", alt_names=[], alt_native_names=[]
+        native_name="中文（繁體）",
+        primary_code="zh",
+        subcode="Hant",
+        name="Chinese (Traditional)",
+        text_direction="ltr",
+        alt_names=["Chinese, Traditional"],
+        alt_native_names=["中文 (繁體)"],
     ),
     Language(
         native_name="中文（繁體, 中國）",
@@ -624,10 +679,11 @@ def getlang(code, default=None):
     """
     Try to lookup a Language object for `code` in internal representation defined
     in spec/constants-languages.json.
-    Returns None if lookup by internal representation fails.
+    Returns the record of the preferred code for a key of DEPRECATED_CODES,
+    or None if lookup by internal representation fails.
     """
-    return _LANGLOOKUP.get(code) or None
-    # should this be   return _LANGLOOKUP.get(code) or _LANGLOOKUP[default]  ???
+    return _LANGLOOKUP.get(DEPRECATED_CODES.get(code, code))
+    # should this be   return _LANGLOOKUP.get(DEPRECATED_CODES.get(code, code)) or _LANGLOOKUP[default]  ???
 
 
 # NOTES ON INTERNAL REPRESENTATION FOR LANGUAGE CODES
@@ -660,14 +716,15 @@ def _simplify(name):
 
 
 def _name_lookup(names, separator):
+    preferred = set(DEPRECATED_CODES.values())
     lookup = {}
-    for lang in LANGUAGELIST:
+    for lang in sorted(LANGUAGELIST, key=lambda lang: lang.code in preferred):
         lookup[separator.join(names(lang))] = lang
     for lang in list(lookup.values()):
         for name in names(lang):
             lookup.setdefault(name, lang)
             lookup.setdefault(_simplify(name), lang)
-    return lookup
+    return {key: getlang(lang.code) for key, lang in lookup.items()}
 
 
 _LANGUAGE_NAME_LOOKUP = _name_lookup(lambda lang: [lang.name] + lang.alt_names, "; ")

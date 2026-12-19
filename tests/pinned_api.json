@@ -3037,6 +3037,30 @@
     }
   },
   "languages": {
+    "DEPRECATED_CODES": {
+      "dict": {
+        "ak": "aka",
+        "ff": "ful",
+        "ha": "hau",
+        "ig": "ibo",
+        "kg": "kon",
+        "ki": "kik",
+        "ln": "lin",
+        "mg": "mlg",
+        "ny": "nya",
+        "oj": "oji",
+        "qu": "que",
+        "sn": "sna",
+        "so": "som",
+        "st": "sot",
+        "sw": "swa",
+        "ti": "tir",
+        "tn": "tsn",
+        "wo": "wol",
+        "xh": "xho",
+        "yo": "yor"
+      }
+    },
     "LANGUAGELIST": {
       "list": [
         {
@@ -3920,7 +3944,9 @@
             [
               "alt_native_names",
               {
-                "list": []
+                "list": [
+                  "\u0431\u044a\u043b\u0433\u0430\u0440\u0441\u043a\u0438"
+                ]
               }
             ]
           ],
@@ -5837,7 +5863,9 @@
             [
               "alt_native_names",
               {
-                "list": []
+                "list": [
+                  "\u0641\u0627\u0631\u0633\u0649"
+                ]
               }
             ]
           ],
@@ -8367,7 +8395,8 @@
               "alt_native_names",
               {
                 "list": [
-                  "\u0643\u0648\u0631\u062f\u06cc\u200e"
+                  "\u0643\u0648\u0631\u062f\u06cc\u200e",
+                  "\u06a9\u0648\u0631\u062f\u06cc"
                 ]
               }
             ]
@@ -11241,7 +11270,9 @@
             [
               "alt_native_names",
               {
-                "list": []
+                "list": [
+                  "Portugu\u00eas de Portugal"
+                ]
               }
             ]
           ],
@@ -11277,13 +11308,17 @@
             [
               "alt_names",
               {
-                "list": []
+                "list": [
+                  "Portuguese, Brazilian"
+                ]
               }
             ],
             [
               "alt_native_names",
               {
-                "list": []
+                "list": [
+                  "Portugu\u00eas brasileiro"
+                ]
               }
             ]
           ],
@@ -11624,7 +11659,9 @@
             [
               "alt_native_names",
               {
-                "list": []
+                "list": [
+                  "\u0420\u0443\u0441\u0441\u043a\u0438\u0439"
+                ]
               }
             ]
           ],
@@ -12517,7 +12554,10 @@
             [
               "alt_native_names",
               {
-                "list": []
+                "list": [
+                  "\u0421\u0440\u043f\u0441\u043a\u0438",
+                  "Srpski"
+                ]
               }
             ]
           ],
@@ -14982,13 +15022,17 @@
             [
               "alt_names",
               {
-                "list": []
+                "list": [
+                  "Chinese, Simplified"
+                ]
               }
             ],
             [
               "alt_native_names",
               {
-                "list": []
+                "list": [
+                  "\u4e2d\u6587 (\u7b80\u4f53)"
+                ]
               }
             ]
           ],
@@ -15108,13 +15152,17 @@
             [
               "alt_names",
               {
-                "list": []
+                "list": [
+                  "Chinese, Traditional"
+                ]
               }
             ],
             [
               "alt_native_names",
               {
-                "list": []
+                "list": [
+                  "\u4e2d\u6587 (\u7e41\u9ad4)"
+                ]
               }
             ]
           ],

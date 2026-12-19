@@ -33,10 +33,11 @@ def getlang(code, default=None):
     """
     Try to lookup a Language object for `code` in internal representation defined
     in spec/constants-languages.json.
-    Returns None if lookup by internal representation fails.
+    Returns the record of the preferred code for a key of DEPRECATED_CODES,
+    or None if lookup by internal representation fails.
     """
-    return _LANGLOOKUP.get(code) or None
-    # should this be   return _LANGLOOKUP.get(code) or _LANGLOOKUP[default]  ???
+    return _LANGLOOKUP.get(DEPRECATED_CODES.get(code, code))
+    # should this be   return _LANGLOOKUP.get(DEPRECATED_CODES.get(code, code)) or _LANGLOOKUP[default]  ???
 
 
 # NOTES ON INTERNAL REPRESENTATION FOR LANGUAGE CODES
@@ -69,14 +70,15 @@ def _simplify(name):
 
 
 def _name_lookup(names, separator):
+    preferred = set(DEPRECATED_CODES.values())
     lookup = {}
-    for lang in LANGUAGELIST:
+    for lang in sorted(LANGUAGELIST, key=lambda lang: lang.code in preferred):
         lookup[separator.join(names(lang))] = lang
     for lang in list(lookup.values()):
         for name in names(lang):
             lookup.setdefault(name, lang)
             lookup.setdefault(_simplify(name), lang)
-    return lookup
+    return {key: getlang(lang.code) for key, lang in lookup.items()}
 
 
 _LANGUAGE_NAME_LOOKUP = _name_lookup(lambda lang: [lang.name] + lang.alt_names, "; ")

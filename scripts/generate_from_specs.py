@@ -321,19 +321,24 @@ def namedtuple_sequences(spec, constants):
 
 def namedtuple_mappings(spec, constants, defined_names):
     mappings = OrderedDict()
+    record_ids = {record["id"] for record in spec["records"]}
     for mapping_name, entries in spec.get("mappings", {}).items():
         if mapping_name in defined_names:
             raise ValueError("Mapping {} is already defined".format(mapping_name))
         mapping = mappings[mapping_name] = OrderedDict()
-        for constant, keys in entries.items():
-            if constant not in constants:
-                raise ValueError("Mapping {} references undefined constant {}".format(mapping_name, constant))
+        for target, keys in entries.items():
+            if target in constants:
+                python_value, js_value = target, constants[target]
+            elif target in record_ids:
+                python_value, js_value = repr(target), target
+            else:
+                raise ValueError("Mapping {} references undefined constant or record id {}".format(mapping_name, target))
             if not isinstance(keys, list):
-                raise ValueError("Mapping {} keys for {} are not a list".format(mapping_name, constant))
+                raise ValueError("Mapping {} keys for {} are not a list".format(mapping_name, target))
             for key in keys:
                 if key in mapping:
                     raise ValueError("Mapping {} maps {} twice".format(mapping_name, key))
-                mapping[key] = constant
+                mapping[key] = (python_value, js_value)
     return mappings
 
 
@@ -390,8 +395,8 @@ def write_python_mappings(f, mappings):
     for mapping_name, mapping in mappings.items():
         f.write("\n")
         f.write("{} = {{\n".format(mapping_name))
-        for key, constant in mapping.items():
-            f.write("    {!r}: {},\n".format(key, constant))
+        for key, (python_value, _) in mapping.items():
+            f.write("    {!r}: {},\n".format(key, python_value))
         f.write("}\n")
 
 
@@ -455,12 +460,12 @@ def js_object(pairs):
     return "{{ {} }}".format(", ".join("{}: {}".format(key, json.dumps(value)) for key, value in pairs))
 
 
-def write_js_mappings(f, mappings, constants):
+def write_js_mappings(f, mappings):
     for mapping_name, mapping in mappings.items():
         f.write("\n")
         f.write("export const {} = {{\n".format(mapping_name))
-        for key, constant in mapping.items():
-            f.write("    {}: {},\n".format(json.dumps(key), json.dumps(constants[constant])))
+        for key, (_, js_value) in mapping.items():
+            f.write("    {}: {},\n".format(json.dumps(key), json.dumps(js_value)))
         f.write("};\n")
 
 
@@ -484,7 +489,7 @@ def write_namedtuple_js_file(output_file, name, spec):
         for record in spec["records"]:
             f.write("    {},\n".format(js_object((field, record[field]) for field in fields)))
         f.write("];\n")
-        write_js_mappings(f, mappings, constants)
+        write_js_mappings(f, mappings)
 
 
 def write_labels_src_files(label_outputs):

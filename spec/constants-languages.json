@@ -20,6 +20,70 @@
         "LTR_LANGUAGE": "ltr",
         "RTL_LANGUAGE": "rtl"
     },
+    "mappings": {
+        "DEPRECATED_CODES": {
+            "aka": [
+                "ak"
+            ],
+            "ful": [
+                "ff"
+            ],
+            "hau": [
+                "ha"
+            ],
+            "ibo": [
+                "ig"
+            ],
+            "kon": [
+                "kg"
+            ],
+            "kik": [
+                "ki"
+            ],
+            "lin": [
+                "ln"
+            ],
+            "mlg": [
+                "mg"
+            ],
+            "nya": [
+                "ny"
+            ],
+            "oji": [
+                "oj"
+            ],
+            "que": [
+                "qu"
+            ],
+            "sna": [
+                "sn"
+            ],
+            "som": [
+                "so"
+            ],
+            "sot": [
+                "st"
+            ],
+            "swa": [
+                "sw"
+            ],
+            "tir": [
+                "ti"
+            ],
+            "tsn": [
+                "tn"
+            ],
+            "wol": [
+                "wo"
+            ],
+            "xho": [
+                "xh"
+            ],
+            "yor": [
+                "yo"
+            ]
+        }
+    },
     "records": [
         {
             "id": "aa",
@@ -239,7 +303,9 @@
             "name": "Bulgarian",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "български"
+            ]
         },
         {
             "id": "bh",
@@ -716,7 +782,9 @@
             "name": "Persian",
             "text_direction": "rtl",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "فارسى"
+            ]
         },
         {
             "id": "ff",
@@ -1358,7 +1426,8 @@
             "text_direction": "ltr",
             "alt_names": [],
             "alt_native_names": [
-                "كوردی‎"
+                "كوردی‎",
+                "کوردی"
             ]
         },
         {
@@ -2088,7 +2157,9 @@
             "name": "Portuguese",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Português de Portugal"
+            ]
         },
         {
             "id": "pt-BR",
@@ -2097,8 +2168,12 @@
             "subcode": "BR",
             "name": "Portuguese, Brazil",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Portuguese, Brazilian"
+            ],
+            "alt_native_names": [
+                "Português brasileiro"
+            ]
         },
         {
             "id": "pt-PT",
@@ -2183,7 +2258,9 @@
             "name": "Russian",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Русский"
+            ]
         },
         {
             "id": "rue",
@@ -2404,7 +2481,10 @@
             "name": "Serbian",
             "text_direction": "ltr",
             "alt_names": [],
-            "alt_native_names": []
+            "alt_native_names": [
+                "Српски",
+                "Srpski"
+            ]
         },
         {
             "id": "sr-CS",
@@ -3018,8 +3098,12 @@
             "subcode": "Hans",
             "name": "Chinese (Simplified)",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Chinese, Simplified"
+            ],
+            "alt_native_names": [
+                "中文 (简体)"
+            ]
         },
         {
             "id": "zh-Hans-CN",
@@ -3048,8 +3132,12 @@
             "subcode": "Hant",
             "name": "Chinese (Traditional)",
             "text_direction": "ltr",
-            "alt_names": [],
-            "alt_native_names": []
+            "alt_names": [
+                "Chinese, Traditional"
+            ],
+            "alt_native_names": [
+                "中文 (繁體)"
+            ]
         },
         {
             "id": "zh-Hant-CN",
