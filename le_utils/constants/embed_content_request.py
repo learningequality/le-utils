@@ -64,6 +64,7 @@ SCHEMA = {
                 "bloompub",
                 "qti_v2",
                 "perseus_article",
+                "kpub",
             ],
         },
         "file": {
