@@ -28,6 +28,7 @@ Unreleased
   - `languages` no longer sets the `le_utils` logger to INFO on import
   - Added `format_presets.QTI_V2` (`qti_v2`)
   - Added `format_presets.PERSEUS_ARTICLE` (`perseus_article`)
+  - Added `format_presets.LESSON_PLAN` (`lesson_plan`)
   - Added `languages.Language` fields `alt_names` and `alt_native_names`
   - Added `languages.DEPRECATED_CODES`
   - Added `DEPRECATED_CODES` to `kolibri-constants/Languages`

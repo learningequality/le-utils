@@ -31,6 +31,7 @@ def test_RENDERABLE_PRESETS_ORDER_index_is_stable():
     assert format_presets.RENDERABLE_PRESETS_ORDER.index("kpub") == 17
     assert format_presets.RENDERABLE_PRESETS_ORDER.index("qti_v2") == 18
     assert format_presets.RENDERABLE_PRESETS_ORDER.index("perseus_article") == 19
+    assert format_presets.RENDERABLE_PRESETS_ORDER.index("lesson_plan") == 20
 
 
 def test_QTI_V2_preset():
@@ -51,3 +52,13 @@ def test_PERSEUS_ARTICLE_preset():
     assert perseus_article.allowed_formats == ["perseus"]
     assert perseus_article.supplementary is False
     assert presets[format_presets.DOCUMENT].allowed_formats == ["pdf"]
+
+
+def test_LESSON_PLAN_preset():
+    presets = {preset.id: preset for preset in format_presets.PRESETLIST}
+    lesson_plan = presets[format_presets.LESSON_PLAN]
+    assert format_presets.LESSON_PLAN == "lesson_plan"
+    assert format_presets.LESSON_PLAN_READABLE == "Lesson Plan"
+    assert lesson_plan.kind == "document"
+    assert lesson_plan.allowed_formats == ["kpub"]
+    assert lesson_plan.supplementary is False

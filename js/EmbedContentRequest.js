@@ -61,7 +61,8 @@ export const SCHEMA = {
         "bloompub",
         "qti_v2",
         "perseus_article",
-        "kpub"
+        "kpub",
+        "lesson_plan"
       ]
     },
     "file": {

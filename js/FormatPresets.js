@@ -71,6 +71,8 @@ export default {
     QTI_V2_READABLE: "QTI v2 Zip",
     PERSEUS_ARTICLE: "perseus_article",
     PERSEUS_ARTICLE_READABLE: "Perseus Article",
+    LESSON_PLAN: "lesson_plan",
+    LESSON_PLAN_READABLE: "Lesson Plan",
     VIDEO_VECTOR: "vector_video",
     VIDEO_VECTOR_READABLE: "Vectorized",
 };
@@ -110,4 +112,5 @@ export const PRESETLIST = [
     { id: "kpub", readable_name: "Kolibri HTML5 Article", multi_language: false, supplementary: false, thumbnail: false, subtitle: false, display: true, order: 1, kind: "document", allowed_formats: ["kpub"], convertible_formats: [] },
     { id: "qti_v2", readable_name: "QTI v2", multi_language: false, supplementary: false, thumbnail: false, subtitle: false, display: false, order: 0, kind: "exercise", allowed_formats: ["zip"], convertible_formats: [] },
     { id: "perseus_article", readable_name: "Perseus Article", multi_language: false, supplementary: false, thumbnail: false, subtitle: false, display: true, order: 1, kind: "document", allowed_formats: ["perseus"], convertible_formats: [] },
+    { id: "lesson_plan", readable_name: "Lesson Plan", multi_language: false, supplementary: false, thumbnail: false, subtitle: false, display: true, order: 1, kind: "document", allowed_formats: ["kpub"], convertible_formats: [] },
 ];

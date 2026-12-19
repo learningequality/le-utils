@@ -514,6 +514,21 @@
             "kind": "document",
             "allowed_formats": ["perseus"],
             "convertible_formats": []
+        },
+        {
+            "constant": "LESSON_PLAN",
+            "label": "Lesson Plan",
+            "id": "lesson_plan",
+            "readable_name": "Lesson Plan",
+            "multi_language": false,
+            "supplementary": false,
+            "thumbnail": false,
+            "subtitle": false,
+            "display": true,
+            "order": 1,
+            "kind": "document",
+            "allowed_formats": ["kpub"],
+            "convertible_formats": []
         }
     ],
     "constants": {
@@ -541,7 +556,8 @@
             "BLOOMPUB",
             "KPUB_ZIP",
             "QTI_V2",
-            "PERSEUS_ARTICLE"
+            "PERSEUS_ARTICLE",
+            "LESSON_PLAN"
         ]
     },
     "choices_order": [
@@ -578,6 +594,7 @@
         "BLOOMPUB",
         "KPUB_ZIP",
         "QTI_V2",
-        "PERSEUS_ARTICLE"
+        "PERSEUS_ARTICLE",
+        "LESSON_PLAN"
     ]
 }

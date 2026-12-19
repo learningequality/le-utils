@@ -65,6 +65,7 @@ SCHEMA = {
                 "qti_v2",
                 "perseus_article",
                 "kpub",
+                "lesson_plan",
             ],
         },
         "file": {
