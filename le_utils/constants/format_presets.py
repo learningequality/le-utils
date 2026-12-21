@@ -74,6 +74,8 @@ QTI_V2 = "qti_v2"
 QTI_V2_READABLE = "QTI v2 Zip"
 PERSEUS_ARTICLE = "perseus_article"
 PERSEUS_ARTICLE_READABLE = "Perseus Article"
+LESSON_PLAN = "lesson_plan"
+LESSON_PLAN_READABLE = "Lesson Plan"
 VIDEO_VECTOR = "vector_video"
 VIDEO_VECTOR_READABLE = "Vectorized"
 
@@ -98,6 +100,7 @@ RENDERABLE_PRESETS_ORDER = [
     KPUB_ZIP,
     QTI_V2,
     PERSEUS_ARTICLE,
+    LESSON_PLAN,
 ]
 
 choices = (
@@ -135,6 +138,7 @@ choices = (
     (KPUB_ZIP, "Kolibri HTML5 Article"),
     (QTI_V2, "QTI v2 Zip"),
     (PERSEUS_ARTICLE, "Perseus Article"),
+    (LESSON_PLAN, "Lesson Plan"),
 )
 
 
@@ -605,6 +609,19 @@ PRESETLIST = [
         order=1,
         kind="document",
         allowed_formats=["perseus"],
+        convertible_formats=[],
+    ),
+    Preset(
+        id="lesson_plan",
+        readable_name="Lesson Plan",
+        multi_language=False,
+        supplementary=False,
+        thumbnail=False,
+        subtitle=False,
+        display=True,
+        order=1,
+        kind="document",
+        allowed_formats=["kpub"],
         convertible_formats=[],
     ),
 ]

@@ -767,6 +767,8 @@
     "IMSCP_ZIP_READABLE": "IMSCP Zip",
     "KPUB_ZIP": "kpub",
     "KPUB_ZIP_READABLE": "Kolibri HTML5 Article",
+    "LESSON_PLAN": "lesson_plan",
+    "LESSON_PLAN_READABLE": "Lesson Plan",
     "PRESETLIST": {
       "list": [
         {
@@ -2749,6 +2751,62 @@
           ],
           "namedtuple": "Preset",
           "properties": {}
+        },
+        {
+          "fields": [
+            [
+              "id",
+              "lesson_plan"
+            ],
+            [
+              "readable_name",
+              "Lesson Plan"
+            ],
+            [
+              "multi_language",
+              false
+            ],
+            [
+              "supplementary",
+              false
+            ],
+            [
+              "thumbnail",
+              false
+            ],
+            [
+              "subtitle",
+              false
+            ],
+            [
+              "display",
+              true
+            ],
+            [
+              "order",
+              1
+            ],
+            [
+              "kind",
+              "document"
+            ],
+            [
+              "allowed_formats",
+              {
+                "list": [
+                  "kpub"
+                ]
+              }
+            ],
+            [
+              "convertible_formats",
+              {
+                "list": []
+              }
+            ]
+          ],
+          "namedtuple": "Preset",
+          "properties": {}
         }
       ]
     },
@@ -2797,7 +2855,8 @@
         "bloompub",
         "kpub",
         "qti_v2",
-        "perseus_article"
+        "perseus_article",
+        "lesson_plan"
       ]
     },
     "SLIDESHOW_IMAGE": "slideshow_image",
@@ -3028,6 +3087,12 @@
           "tuple": [
             "perseus_article",
             "Perseus Article"
+          ]
+        },
+        {
+          "tuple": [
+            "lesson_plan",
+            "Lesson Plan"
           ]
         }
       ]
