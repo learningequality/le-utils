@@ -48,7 +48,7 @@ SCHEMA = {
             "description": "Mapping of assessment question IDs to Learning Objective IDs",
             "minProperties": 1,
             "additionalProperties": False,
-            "patternProperties": {"^[0-9a-f]{32}$": {"type": "array", "items": {"$ref": "#/definitions/learning_objective_id"}}},
+            "patternProperties": {"^([0-9a-f]{32}|K[A-Za-z0-9_-]{22})$": {"type": "array", "items": {"$ref": "#/definitions/learning_objective_id"}}},
         },
         "lesson_objectives": {
             "type": "object",

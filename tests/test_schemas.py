@@ -25,6 +25,11 @@ except ImportError:
 skip_if_jsonschema_unavailable = pytest.mark.skipif(jsonschema is None, reason="jsonschema package is unavailable")
 
 
+HEX_ITEM_ID = "1234567890abcdef1234567890abcdef"
+QTI_ITEM_ID = "KEjRWeJCrze8SNFZ4kKvN7w"
+WRONG_LENGTH_QTI_ITEM_IDS = [QTI_ITEM_ID[:-1], QTI_ITEM_ID + "A"]
+
+
 resolver = None
 if jsonschema is not None:
     # this is an example of how to include the mastery criteria schema, which is referenced by the
@@ -308,6 +313,33 @@ def test_completion_criteria__mastery_model__invalid():
                 "learner_managed": False,
             }
         )
+
+
+def _completion_criteria_with_pre_post_test(**item_ids):
+    pre_post_test = {
+        "assessment_item_ids": [HEX_ITEM_ID, QTI_ITEM_ID],
+        "version_a_item_ids": [HEX_ITEM_ID, QTI_ITEM_ID],
+        "version_b_item_ids": [HEX_ITEM_ID, QTI_ITEM_ID],
+    }
+    pre_post_test.update(item_ids)
+    return {
+        "model": "mastery",
+        "threshold": {"mastery_model": "pre_post_test", "pre_post_test": pre_post_test},
+    }
+
+
+@skip_if_jsonschema_unavailable
+def test_completion_criteria__pre_post_test__qti_item_ids__valid():
+    with _assert_not_raises(jsonschema.ValidationError):
+        _validate_completion_criteria(_completion_criteria_with_pre_post_test())
+
+
+@skip_if_jsonschema_unavailable
+@pytest.mark.parametrize("field", ["assessment_item_ids", "version_a_item_ids", "version_b_item_ids"])
+@pytest.mark.parametrize("item_id", WRONG_LENGTH_QTI_ITEM_IDS)
+def test_completion_criteria__pre_post_test__qti_item_ids__invalid(field, item_id):
+    with pytest.raises(jsonschema.ValidationError):
+        _validate_completion_criteria(_completion_criteria_with_pre_post_test(**{field: [HEX_ITEM_ID, item_id]}))
 
 
 @skip_if_jsonschema_unavailable
@@ -1036,3 +1068,27 @@ def test_learning_objectives__invalid_text_patterns():
                 "lesson_objectives": {"abcdef1234567890abcdef1234567890": [uuid.uuid4().hex]},
             }
         )
+
+
+def _learning_objectives_with(objective_id=HEX_ITEM_ID, assessment_ids=(HEX_ITEM_ID,), lesson_id=HEX_ITEM_ID):
+    return {
+        "learning_objectives": [{"id": objective_id, "text": "LO1"}],
+        "assessment_objectives": {assessment_id: [HEX_ITEM_ID] for assessment_id in assessment_ids},
+        "lesson_objectives": {lesson_id: [HEX_ITEM_ID]},
+    }
+
+
+@skip_if_jsonschema_unavailable
+def test_learning_objectives__qti_item_ids__valid():
+    with _assert_not_raises(jsonschema.ValidationError):
+        _validate_learning_objectives(_learning_objectives_with(assessment_ids=[HEX_ITEM_ID, QTI_ITEM_ID]))
+
+
+@skip_if_jsonschema_unavailable
+@pytest.mark.parametrize(
+    "ids",
+    [{"assessment_ids": [item_id]} for item_id in WRONG_LENGTH_QTI_ITEM_IDS] + [{"objective_id": QTI_ITEM_ID}, {"lesson_id": QTI_ITEM_ID}],
+)
+def test_learning_objectives__qti_item_ids__invalid(ids):
+    with pytest.raises(jsonschema.ValidationError):
+        _validate_learning_objectives(_learning_objectives_with(**ids))
