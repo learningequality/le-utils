@@ -46,7 +46,7 @@
       "minProperties": 1,
       "additionalProperties": false,
       "patternProperties": {
-        "^[0-9a-f]{32}$": {
+        "^([0-9a-f]{32}|K[A-Za-z0-9_-]{22})$": {
           "type": "array",
           "items": {
             "$ref": "#/definitions/learning_objective_id"

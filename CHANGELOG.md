@@ -51,6 +51,7 @@ Unreleased
   - `languages.getlang_by_native_name` now accepts "Português brasileiro" (`pt-BR`), "Português de Portugal" (`pt`), "български" (`bg`), "فارسى" (`fa`), "Русский" (`ru`), "Српски" and "Srpski" (`sr`), and "کوردی" (`ku`)
   - `languages.Language.first_native_name` equals `native_name`
   - Added Tetun (`tet`)
+  - `mastery_criteria` `pre_post_test` lists and `learning_objectives` `assessment_objectives` keys accept QTI item ids, e.g. `KEjRWeJCrze8SNFZ4kKvN7w`
 
 
 0.2.17 Apr 13, 2026
