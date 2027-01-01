@@ -57,6 +57,20 @@ SCHEMA = {
             "additionalProperties": False,
             "patternProperties": {"^[0-9a-f]{32}$": {"type": "array", "items": {"$ref": "#/definitions/learning_objective_id"}}},
         },
+        "exercise_objectives": {
+            "type": "object",
+            "description": "Mapping of exercise node IDs to mappings of question IDs to Learning Objective IDs",
+            "minProperties": 1,
+            "additionalProperties": False,
+            "patternProperties": {
+                "^[0-9a-f]{32}$": {
+                    "type": "object",
+                    "minProperties": 1,
+                    "additionalProperties": False,
+                    "patternProperties": {"^([0-9a-f]{32}|K[A-Za-z0-9_-]{22})$": {"type": "array", "items": {"$ref": "#/definitions/learning_objective_id"}}},
+                }
+            },
+        },
     },
     "required": ["learning_objectives", "assessment_objectives", "lesson_objectives"],
 }
