@@ -10,6 +10,7 @@ SKILL_CHECK = "skill_check"
 M_OF_N = "m_of_n"
 QUIZ = "quiz"
 PRE_POST_TEST = "pre_post_test"
+SPACED_PRACTICE = "spaced_practice"
 
 MASTERY_MODELS = (
     (DO_ALL, "Do all"),
@@ -21,6 +22,18 @@ MASTERY_MODELS = (
     (M_OF_N, "M out of N"),
     (QUIZ, "Quiz"),
     (PRE_POST_TEST, "Pre/Post Test"),
+    (SPACED_PRACTICE, "Spaced practice"),
+)
+
+RESOURCE_MASTERY_MODELS = (
+    DO_ALL,
+    NUM_CORRECT_IN_A_ROW_2,
+    NUM_CORRECT_IN_A_ROW_3,
+    NUM_CORRECT_IN_A_ROW_5,
+    NUM_CORRECT_IN_A_ROW_10,
+    SKILL_CHECK,
+    M_OF_N,
+    QUIZ,
 )
 
 IMG_PLACEHOLDER = "{☣ LOCALPATH}"

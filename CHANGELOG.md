@@ -4,6 +4,7 @@ Release History
 Unreleased
 ----------
   - `embed_content_request` schema accepts preset `kpub`
+  - `learning_objectives` schema accepts an optional `exercise_objectives` property, mapping exercise node IDs to question IDs (32-hex or QTI item ids) to learning objective IDs
   - `file_formats` mimetype `vtt`: `.vtt` → `text/vtt`
   - `file_formats` mimetype `mp3`: `.mp3` → `audio/mpeg`
   - `file_formats` mimetype `zip`: `.zip` → `application/zip`
@@ -29,6 +30,8 @@ Unreleased
   - Added `format_presets.QTI_V2` (`qti_v2`)
   - Added `format_presets.PERSEUS_ARTICLE` (`perseus_article`)
   - Added `format_presets.LESSON_PLAN` (`lesson_plan`)
+  - Added `exercises.SPACED_PRACTICE` (`spaced_practice`), included in `exercises.MASTERY_MODELS`
+  - Added `exercises.RESOURCE_MASTERY_MODELS`, the ids of the mastery models a single resource can use
   - Added `languages.Language` fields `alt_names` and `alt_native_names`
   - Added `languages.DEPRECATED_CODES`
   - Added `DEPRECATED_CODES` to `kolibri-constants/Languages`

@@ -1047,6 +1047,48 @@ def test_learning_objectives__invalid_lesson_id_pattern():
         )
 
 
+def _validate_exercise_objectives(exercise_objectives):
+    _validate_learning_objectives(
+        {
+            "learning_objectives": [{"id": uuid.uuid4().hex, "text": "LO1"}],
+            "assessment_objectives": {uuid.uuid4().hex: [uuid.uuid4().hex]},
+            "lesson_objectives": {uuid.uuid4().hex: [uuid.uuid4().hex]},
+            "exercise_objectives": exercise_objectives,
+        }
+    )
+
+
+@skip_if_jsonschema_unavailable
+def test_learning_objectives__exercise_objectives__valid():
+    with _assert_not_raises(jsonschema.ValidationError):
+        _validate_exercise_objectives(
+            {
+                uuid.uuid4().hex: {
+                    HEX_ITEM_ID: [uuid.uuid4().hex],
+                    QTI_ITEM_ID: [uuid.uuid4().hex, uuid.uuid4().hex],
+                },
+                uuid.uuid4().hex: {uuid.uuid4().hex: [uuid.uuid4().hex]},
+            }
+        )
+
+
+@skip_if_jsonschema_unavailable
+@pytest.mark.parametrize(
+    "exercise_objectives",
+    [
+        pytest.param({}, id="no exercises"),
+        pytest.param({uuid.uuid4().hex: {}}, id="exercise without questions"),
+        pytest.param({QTI_ITEM_ID: {uuid.uuid4().hex: [uuid.uuid4().hex]}}, id="QTI item ID as exercise ID"),
+        pytest.param({uuid.uuid4().hex: {WRONG_LENGTH_QTI_ITEM_IDS[0]: [uuid.uuid4().hex]}}, id="question ID too short"),
+        pytest.param({uuid.uuid4().hex: {WRONG_LENGTH_QTI_ITEM_IDS[1]: [uuid.uuid4().hex]}}, id="question ID too long"),
+        pytest.param({uuid.uuid4().hex: {uuid.uuid4().hex: [QTI_ITEM_ID]}}, id="QTI item ID as objective ID"),
+    ],
+)
+def test_learning_objectives__exercise_objectives__invalid(exercise_objectives):
+    with pytest.raises(jsonschema.ValidationError):
+        _validate_exercise_objectives(exercise_objectives)
+
+
 @skip_if_jsonschema_unavailable
 def test_learning_objectives__invalid_text_patterns():
     # Empty text after trimming whitespace
